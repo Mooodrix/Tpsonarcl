@@ -1,38 +1,7 @@
 
-?com.simplecity.amp_library.model.BaseFileObject#canReadWrite()ZP
-Fapp\src\main\java\com\simplecity\amp_library\model\BaseFileObject.java ("1*ô
-1 (†
-ƒ
-0 (4
-%0java.lang.String"__id*Y
-
-__unknown_file (=*;1
-/com.simplecity.amp_library.model.BaseFileObject"
-path.,
-+ (/
-%1java.io.File"java.io.File¥
-¢
-' (5
-%2"(java.io.File#<init>(Ljava/lang/String;)V*0
-
-__unknown_file (
-
-%1java.io.File*4
-
-__unknown_file (
-
-%0java.lang.Stringæ
-ã
- (6
-%3boolean"Icom.simplecity.amp_library.utils.FileHelper#canReadWrite(Ljava/io/File;)Z*K
-
-__unknown_file (/"-
-+com.simplecity.amp_library.utils.FileHelper*0
-
-__unknown_file (
-
-%1java.io.File"
- (7
-
-%3booleanB31
-/com.simplecity.amp_library.model.BaseFileObjectHX
+Dcom.simplecity.amp_library.ui.modelviews.GenreView#getLayoutResId()IS
+Iapp\src\main\java\com\simplecity\amp_library\ui\modelviews\GenreView.java; ;("1*!
+1< <("
+< <(,
+""B64
+2com.simplecity.amp_library.ui.modelviews.GenreViewHX

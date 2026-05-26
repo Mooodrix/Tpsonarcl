@@ -1,11 +1,11 @@
 
-acom.afollestad.aesthetic.Aesthetic#snackbarActionTextColor(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaù ù(*"startingBlock*‡
+[com.afollestad.aesthetic.Aesthetic#snackbarTextColor(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaá á($"startingBlock*‡
 startingBlock
-ù* ù(?y
+á$ á(9y
 w
 
-ø ø(
+à à(
 %2"
 __annotate*+
 
@@ -17,7 +17,7 @@ __annotate*+
 colorintv
 t
 
-ù+ ù(4
+á% á(.
 %3"
 __annotate*(
 
@@ -30,7 +30,7 @@ __annotate*(
 colorintr
 p
 
-ù9 ù(>
+á3 á(8
 colorint"__annotation*"
 
 __unknown_file (
@@ -40,30 +40,30 @@ p
 __unknown_file (
 
 %3*
-1*›
+1*”
 1
-ú ú(
+â â(
 j
 h
 
-ú ú(
+â â(
 
 %0"__id*N
 
 __unknown_file (2*0$
 "com.afollestad.aesthetic.Aesthetic"
-editorh
-f
+editora
+_
 
-ú ú(*
-%1java.lang.String"__id*:
+â â(#
+%1java.lang.String"__id*3
 
-__unknown_file (
-snackbar_action_text_color"4
+__unknown_file (
+snackbar_text_color"4
 
-û û(&$
+ã ã(&$
 "com.afollestad.aesthetic.Aesthetic:
 
-ù+ ù(>
+á% á(8
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

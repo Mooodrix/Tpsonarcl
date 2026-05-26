@@ -1,20 +1,18 @@
 
-^com.simplecity.amp_library.model.Query$Builder#build()Lcom/simplecity/amp_library/model/Query;G
-=app\src\main\java\com\simplecity\amp_library\model\Query.java9 9("1*Á
-1: :(!b`
-: :(,
-%0&com.simplecity.amp_library.model.Query"&com.simplecity.amp_library.model.Query‘
-Ž
-: :("
-%1"`com.simplecity.amp_library.model.Query#<init>(Lcom/simplecity/amp_library/model/Query$Builder;)V*J
+~com.simplecity.amp_library.model.Query$Builder#projection([Ljava/lang/String;)Lcom/simplecity/amp_library/model/Query$Builder;G
+=app\src\main\java\com\simplecity\amp_library\model\Query.java% %(!"1*Þ
+1& &(Ž
+‹
+& &(@0
+.com.simplecity.amp_library.model.Query$Builder"
+
+projection"__id*7
 
-__unknown_file (.
-,
-%0&com.simplecity.amp_library.model.Query*N
-
-__unknown_file (20
-.com.simplecity.amp_library.model.Query$Builder":
-: :(#.
-,
-%0&com.simplecity.amp_library.model.QueryB20
+__unknown_file (
+
+valjava.lang.String[]">
+' '(20
+.com.simplecity.amp_library.model.Query$Builder:%
+%" %(.
+valjava.lang.String[]B20
 .com.simplecity.amp_library.model.Query$BuilderH

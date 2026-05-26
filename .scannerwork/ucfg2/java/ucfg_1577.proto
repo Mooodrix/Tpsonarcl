@@ -1,39 +1,15 @@
 
-]com.simplecityapps.recycler_adapter.model.BaseViewModel#areContentsEqual(Ljava/lang/Object;)Zo
-elibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\model\BaseViewModel.java+ +(#"startingBlock*ˆ
-startingBlock+# +(1Œ
-‰
-* *(
-%1"
-__annotate*2
-
-__unknown_file (
-java.lang.Override*7
-
-__unknown_file (
-
-otherjava.lang.ObjectY
-W
-++ +(0
-otherjava.lang.Object"__annotation*"
-
-__unknown_file (
-
-%1*
-1*¥
-1, ,(øõ
-, ,(
-%0boolean",java.lang.Object#equals(Ljava/lang/Object;)Z*W
-
-__unknown_file (;9
-7com.simplecityapps.recycler_adapter.model.BaseViewModel*7
-
-__unknown_file (
-
-otherjava.lang.Object2equals(Ljava/lang/Object;)"
-, ,(
+Y__sonar_lambda_133$com.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivityi
+]app\src\main\java\com\simplecity\amp_library\ui\screens\search\voice\VoiceSearchActivity.java‚< ‚(|"1*%
+1
+‚F ‚(U"
 
-%0boolean:%
-+$ +(0
-otherjava.lang.ObjectB;9
-7com.simplecityapps.recycler_adapter.model.BaseViewModelHX
+‚F ‚(|
+"":$
+
+‚= ‚(?
+	!unknown!	!Unknown!:$
+
+‚@ ‚(A
+	!unknown!	!Unknown!BJH
+Fcom.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivity

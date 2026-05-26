@@ -1,11 +1,11 @@
 
 ^com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#calculateContrast(II)DU
-Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.java™ ™('"startingBlock*¬
+Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.java¡ ¡('"startingBlock*¬
 2
-   (,Ã
+¨ ¨(,Ã
 À
 
-   (D	
+¨ ¨(D	
 %5int"\com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#compositeColors(II)I*g
 
 __unknown_file (K"I
@@ -22,7 +22,7 @@ foregroundint*/
 backgroundintP
 N
 
-   (D
+¨ ¨(D
 
 foregroundint"__id*'
 
@@ -31,26 +31,26 @@ foregroundint"__id*'
 %5int*
 1*x
 3
-ž ž(_
+¦ ¦(_
 ]
 
-ž ž(-
+¦ ¦(-
 %4"	__compare*
 
-ž( ž()
+¦( ¦()
 <*
 
-ž ž('
+¦ ¦('
 ""*
 
-ž* ž(-2ÿ*
+¦* ¦(-2ÿ*
 2
 1*È
 startingBlock
-™' ™([|
+¡' ¡([|
 z
 
-™( ™(1
+¡( ¡(1
 %13"
 __annotate*(
 
@@ -64,7 +64,7 @@ __annotate*(
 foregroundintT
 R
 
-™6 ™(@
+¡6 ¡(@
 
 foregroundint"__annotation*#
 
@@ -73,7 +73,7 @@ foregroundint"__annotation*#
 %13|
 z
 
-™B ™(K
+¡B ¡(K
 %14"
 __annotate*(
 
@@ -87,7 +87,7 @@ __annotate*(
 backgroundintT
 R
 
-™P ™(Z
+¡P ¡(Z
 
 backgroundint"__annotation*#
 
@@ -96,17 +96,17 @@ backgroundint"__annotation*#
 %14*
 5*Å
 4
-› ›(Y
+£ £(Y
 W
 
-› ›(
+£ £(
 %1java.lang.String"__id*+
 
 __unknown_file (
 ColorHelper¿
 ¼
 
-œ œ(9
+¤ ¤(9
 %2java.lang.String"2java.lang.Integer#toHexString(I)Ljava/lang/String;*1
 
 __unknown_file ("
@@ -118,37 +118,37 @@ W
 backgroundint‘
 Ž
 
-› œ(9
+£ ¤(9
 %3java.lang.String"__concat*6
 
-› ›(C(&
+£ £(C(&
 $background can not be translucent: #*&
 
-œ œ(9
+¤ ¤(9
 
 %2java.lang.String*
 3*y
 5
-š š(`
+¢ ¢(`
 ^
 
-š š(.
+¢ ¢(.
 %0"	__compare*
 
-š( š(*
+¢( ¢(*
 !=*
 
-š š('
+¢ ¢('
 ""*
 
-š+ š(.2ÿ*
+¢+ ¢(.2ÿ*
 3
 4*
 1
-£& £(8—
+«& «(8—
 ”
 
-£& £(D
+«& «(D
 %6double"^com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#calculateLuminance(I)D*g
 
 __unknown_file (K"I
@@ -160,21 +160,21 @@ Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat*/
 foregroundintr
 p
 
-£& £(K
+«& «(K
 %7double"__calculate*
 
-£E £(F
+«E «(F
 +*
 
-£& £(D
+«& «(D
 
 %6double*
 
-£G £(K
+«G «(K
 ""V
 T
 
-£ £(L
+« «(L
 
 luminance1double"__id**
 
@@ -183,7 +183,7 @@ luminance1double"__id**
 %7double—
 ”
 
-¤& ¤(D
+¬& ¬(D
 %8double"^com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#calculateLuminance(I)D*g
 
 __unknown_file (K"I
@@ -195,21 +195,21 @@ Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat*/
 backgroundintr
 p
 
-¤& ¤(K
+¬& ¬(K
 %9double"__calculate*
 
-¤E ¤(F
+¬E ¬(F
 +*
 
-¤& ¤(D
+¬& ¬(D
 
 %8double*
 
-¤G ¤(K
+¬G ¬(K
 ""V
 T
 
-¤ ¤(L
+¬ ¬(L
 
 luminance2double"__id**
 
@@ -218,7 +218,7 @@ luminance2double"__id**
 %9doubleÏ
 Ì
 
-§ §(3
+¯ ¯(3
 %10double"java.lang.Math#max(DD)D*.
 
 __unknown_file ("
@@ -235,7 +235,7 @@ luminance1double*2
 luminance2doubleÏ
 Ì
 
-§6 §(V
+¯6 ¯(V
 %11double"java.lang.Math#min(DD)D*.
 
 __unknown_file ("
@@ -252,29 +252,29 @@ luminance1double*2
 luminance2double}
 {
 
-§ §(V
+¯ ¯(V
 %12double"__calculate*
 
-§4 §(5
+¯4 ¯(5
 /*
 
-§ §(3
+¯ ¯(3
 
 %10double*
 
-§6 §(V
+¯6 ¯(V
 
 %11double"
 
-§ §(W
+¯ ¯(W
 
 %12double:
 
-™( ™(A
+¡( ¡(A
 
 foregroundint:
 
-™B ™(Z
+¡B ¡(Z
 
 backgroundintBK"I
 Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompatX

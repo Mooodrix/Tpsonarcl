@@ -1,21 +1,21 @@
 
-åcom.simplecity.amp_library.ui.screens.tagger.TaggerTask#comment(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
-Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaí í("1*˝
+ècom.simplecity.amp_library.ui.screens.tagger.TaggerTask#trackTotal(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
+Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaá á( "1*É
 1
-ì ì(&†
-ù
+à à(,¶
+£
 
-ì ì(&J9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-commentText"__id*=
+à à(,M9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
+trackTotalText"__id*@
 
-__unknown_file (!
-
-commentTextjava.lang.String"I
+__unknown_file ($
+"
+trackTotalTextjava.lang.String"I
 
-î î(;9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:-
+â â(;9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:0
 
-í í(0
-commentTextjava.lang.StringB;9
+á! á(6"
+trackTotalTextjava.lang.StringB;9
 7com.simplecity.amp_library.ui.screens.tagger.TaggerTaskH

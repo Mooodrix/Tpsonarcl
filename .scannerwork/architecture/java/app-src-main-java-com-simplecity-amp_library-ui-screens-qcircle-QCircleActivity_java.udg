@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791706273*java2.B½;
+1.0Mooodrix_TpsonarclJavaFrontend"1779797021018*java2.B½;
 Y
 Tapp/src/main/java/com/simplecity/amp_library/ui/screens/qcircle/QCircleActivity.java2
 	
@@ -113,13 +113,13 @@ Ccom.simplecity.amp_library.ui.screens.qcircle.QCircleActivity.DEBUG69
 
 private70
 
-(55:5)-(55:40)71
+(55:5)-(55:47)71
 
 DEBUG72
 G
 Acom.simplecity.amp_library.ui.screens.qcircle.QCircleActivity.TAG74
 
-(56:5)-(56:50)75
+(56:5)-(56:57)75
 	
 TAG76
 T
@@ -390,7 +390,7 @@ screenName259J
 M
 73G
 737424 *
-18 8(28:5B$
+18! 8($28:5B$
 
 
 11
@@ -889,7 +889,7 @@ U
 M
 68G
 686924 *
-17 7( 28:5B$
+17" 7('28:5B$
 
 
 11
@@ -1142,7 +1142,7 @@ R
 19920019
 
 148
-14814919rí>
+14814919r«@
 
 81720*
 1 &  (2
@@ -1677,6 +1677,24 @@ R
 
 205128147*
 1ÿB ÿ(N
+
+205114147*
+1€ €(
+
+20510421*
+1€ €(
+
+205114147*
+1€ €(
+
+205114147*
+1‚ ‚(
+
+20510421*
+1‚ ‚(
+
+205114147*
+1‚ ‚(
 
 16310421*
 1‡	 ‡(

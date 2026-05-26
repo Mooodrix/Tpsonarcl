@@ -1,56 +1,16 @@
 
-Eandroid.support.design.widget.CustomCollapsingTextHelper#isClose(FF)Z[
-Oapp\src\main\java\android\support\design\widget\CustomCollapsingTextHelper.javaÇ Ç(""1*π
-1
-É É(Ñ
-Å
+Hcom.afollestad.aesthetic.AestheticBottomNavigationView$State$1#<init>()Vi
+]libraries\aesthetic\src\main\java\com\afollestad\aesthetic\AestheticBottomNavigationView.java¡? ¡(@"startingBlock*À
+startingBlock
+¡? ¡(@ä
+á
 
-É É(+
-%0float"__calculate*
-
-É É(
--*
-
-É É(
-
-valuefloat*$
-
-É  É(+
-
-targetValuefloatè
-å
-
-É É(,
-%1float"java.lang.Math#abs(F)F*.
+¡? ¡(@
+%0"Function3#<init>()V*^
 
-__unknown_file ("
-java.lang.Math*)
-
-__unknown_file (
-
-%0floatp
-n
+__unknown_file (B@
+>com.afollestad.aesthetic.AestheticBottomNavigationView$State$1"!
 
-É É(5
-%2boolean"	__compare*
-
-É- É(.
-<*
-
-É É(,
-
-%1float*
-
-É/ É(5
-"""
-
-É É(6
-
-%2boolean:
-
-Ç# Ç(/
-valuefloat:"
-
-Ç0 Ç(A
-targetValuefloatB<":
-8android.support.design.widget.CustomCollapsingTextHelperX
+¡? ¡(@
+implicit returnBB@
+>com.afollestad.aesthetic.AestheticBottomNavigationView$State$1

@@ -1,64 +1,16 @@
 
-[com.simplecity.amp_library.model.Album#compareTo(Lcom/simplecity/amp_library/model/Album;)II
-=app\src\main\java\com\simplecity\amp_library\model\Album.javaý ý("startingBlock*ü
-startingBlock
-ý ý(.¤
-¡
-
-ü ü(
-%2"
-__annotate*2
-
-__unknown_file (
-java.lang.Override*M
-
-__unknown_file (1
-/
-album&com.simplecity.amp_library.model.Album™
-–
-
-ý ý(!
-%3"
-__annotate*'
-
-__unknown_file (	
-NonNull*M
-
-__unknown_file (1
-/
-album&com.simplecity.amp_library.model.Album–
-“
-
-ý( ý(-/
-album&com.simplecity.amp_library.model.Album"__annotation*"
-
-__unknown_file (
-
-%2*"
-
-__unknown_file (
-
-%3*
-1*º
+Kcom.simplecity.amp_library.model.Album#getTagArtwork()Ljava/io/InputStream;I
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaî î($"1*â
 1
-þ þ(ÄÁ
+ï ï(º
+·
 
-þ' þ(3
-%0java.lang.String"Ecom.simplecity.amp_library.model.Album#getSortKey()Ljava/lang/String;*F
+ï* ï(:
+%0java.lang.String"Icom.simplecity.amp_library.model.Album#getArtworkPath()Ljava/lang/String;*F
 
 __unknown_file (*(
-&com.simplecity.amp_library.model.Album2getSortKey()ËÈ
+&com.simplecity.amp_library.model.Album"
 
-þ5 þ(G
-%1java.lang.String"Ecom.simplecity.amp_library.model.Album#getSortKey()Ljava/lang/String;*M
-
-__unknown_file (1
-/
-album&com.simplecity.amp_library.model.Album2getSortKey()"
-
-þ þ(I
-"":=
-
-ý ý(-/
-album&com.simplecity.amp_library.model.AlbumB*(
-&com.simplecity.amp_library.model.AlbumHX
+ï ï(<
+""B*(
+&com.simplecity.amp_library.model.AlbumH

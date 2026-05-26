@@ -1,15 +1,15 @@
 
-acom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay$NavigationEvent#isActionable()Zb
-Xapp\src\main\java\com\simplecity\amp_library\ui\screens\drawer\NavigationEventRelay.javab b(#"1*Õ
-1c c(¨
-¥
-c c(
-%0boolean"__id*ƒ
+Tcom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay#%field_initializerb
+Xapp\src\main\java\com\simplecity\amp_library\ui\screens\drawer\NavigationEventRelay.java (!"1*Æ
+1
+__unknown_file (‡
+„
+ (HNC
+Acom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay"
+relay"__id*"
 
-__unknown_file (g*eS
-Qcom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay$NavigationEvent"
-isActionable"
-c c( 
-
-%0booleanBUS
-Qcom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay$NavigationEventHX
+__unknown_file (
+"""
+ f(
+implicit returnBEC
+Acom.simplecity.amp_library.ui.screens.drawer.NavigationEventRelay

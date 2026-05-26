@@ -1,16 +1,57 @@
 
-Ncom.simplecity.amp_library.model.Album#getFolderArtwork()Ljava/io/InputStream;I
-=app\src\main\java\com\simplecity\amp_library\model\Album.javaÂ Â('"1*‚
-1
-Ê Ê(∫
-∑
+Hcom.simplecity.amp_library.model.Album#getArtworkKey()Ljava/lang/String;I
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaÕ Õ("3*≥
+2
+Œ  Œ(-ú
+ô
 
-Ê- Ê(=
-%0java.lang.String"Icom.simplecity.amp_library.model.Album#getArtworkPath()Ljava/lang/String;*F
+Œ  Œ(/
+
+%2void"7com.simplecity.amp_library.model.Album#setArtworkKey()V*F
 
 __unknown_file (*(
-&com.simplecity.amp_library.model.Album"
+&com.simplecity.amp_library.model.Album*
+1*ù
+3
+Œ Œ(Ö
+Ç
 
-Ê Ê(?
-""B*(
+Œ Œ(
+%0java.lang.String"__id*V
+
+__unknown_file (:*8(
+&com.simplecity.amp_library.model.Album"
+
+artworkKey|
+z
+
+Œ Œ(
+%1boolean"	__compare*
+
+Œ Œ(
+==*&
+
+Œ Œ(
+
+%0java.lang.String*
+
+Œ Œ(
+""*
+2
+1*ø
+1
+œ œ(Ö
+Ç
+
+œ œ(
+%3java.lang.String"__id*V
+
+__unknown_file (:*8(
+&com.simplecity.amp_library.model.Album"
+
+artworkKey"&
+
+œ œ(
+
+%3java.lang.StringB*(
 &com.simplecity.amp_library.model.AlbumH

@@ -1,21 +1,22 @@
 
-com.simplecity.amp_library.ui.screens.tagger.TaggerTask#discTotal(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
-Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaˆ ˆ("1*
+‰com.simplecity.amp_library.ui.screens.tagger.TaggerTask#year(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
+Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaı ı("1*÷
 1
-‰ ‰(*¤
-¡
+ş ş( š
+—
 
-‰ ‰(*L9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-discTotalText"__id*?
+ş ş( G9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
+
+yearText"__id*:
 
-__unknown_file (#
-!
-discTotalTextjava.lang.String"I
+__unknown_file (
+
+yearTextjava.lang.String"I
 
-Š Š(;9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:/
+ÿ ÿ(;9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:*
 
-ˆ  ˆ(4!
-discTotalTextjava.lang.StringB;9
+ı ı(*
+yearTextjava.lang.StringB;9
 7com.simplecity.amp_library.ui.screens.tagger.TaggerTaskH

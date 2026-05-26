@@ -1,11 +1,11 @@
 
-\com.afollestad.aesthetic.Aesthetic#navigationViewMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÅ Å(%"startingBlock*©
+\com.afollestad.aesthetic.Aesthetic#lightStatusBarMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java¢ ¢(%"startingBlock*Š
 startingBlock
-Å% Å(Cx
+¢% ¢(?x
 v
 
-Ä Ä(
+¡ ¡(
 %2"
 __annotate*+
 
@@ -14,22 +14,22 @@ __annotate*+
 
 __unknown_file (
 
-modeint™
-–
+modeint{
+y
 
-Å& Å(9
+¢& ¢(5
 %3"
-__annotate*K
+__annotate*.
 
-__unknown_file (/-
-+com.afollestad.aesthetic.NavigationViewMode*)
+__unknown_file (
+AutoSwitchMode*)
 
 __unknown_file (
 
 modeintq
 o
 
-Å> Å(B
+¢: ¢(>
 modeint"__annotation*"
 
 __unknown_file (
@@ -39,30 +39,30 @@ o
 __unknown_file (
 
 %3*
-1*Ž
+1*’
 1
-Æ Æ(
+£ £(
 j
 h
 
-Æ Æ(
+£ £(
 
 %0"__id*N
 
 __unknown_file (2*0$
 "com.afollestad.aesthetic.Aesthetic"
-editor[
-Y
+editor_
+]
 
-Æ Æ(#
-%1java.lang.String"__id*-
+£ £('
+%1java.lang.String"__id*1
 
-__unknown_file (
-nav_view_mode"4
+__unknown_file (
+light_status_mode"4
 
-Ç Ç(&$
+¤ ¤(&$
 "com.afollestad.aesthetic.Aesthetic:
 
-Å& Å(B
+¢& ¢(>
 modeintB&$
 "com.afollestad.aesthetic.AestheticH

@@ -1,23 +1,52 @@
 
-Vcom.simplecity.amp_library.ui.screens.miniplayer.MiniPlayerFragment#%field_initializerd
-Zapp\src\main\java\com\simplecity\amp_library\ui\screens\miniplayer\MiniPlayerFragment.java% %("1*é
-1
-__unknown_file (
-Œ
-= =(HVE
-Ccom.simplecity.amp_library.ui.screens.miniplayer.MiniPlayerFragment"
-disposables"__id*"
-
-__unknown_file (
-""—
-”
+tcom.simplecity.amp_library.ui.modelviews.FolderView$DurationTask#doInBackground([Ljava/lang/Void;)Ljava/lang/String;V
+Japp\src\main\java\com\simplecity\amp_library\ui\modelviews\FolderView.java± ±('"startingBlock*”
+startingBlock
+±' ±(7‘
+Ž
 
-Ð ù(\E
-Ccom.simplecity.amp_library.ui.screens.miniplayer.MiniPlayerFragment"
-playerViewAdapter"__id*"
+° °(
+%2"
+__annotate*2
 
-__unknown_file (
-"""
-% ú(
-implicit returnBGE
-Ccom.simplecity.amp_library.ui.screens.miniplayer.MiniPlayerFragment
+__unknown_file (
+java.lang.Override*:
+
+__unknown_file (
+
+paramsjava.lang.Void[]^
+\
+
+±0 ±(6
+paramsjava.lang.Void[]"__annotation*"
+
+__unknown_file (
+
+%2*
+1*Í
+1
+² ²(
+Š
+
+² ²(
+%0"__id*p
+
+__unknown_file (T*RB
+@com.simplecity.amp_library.ui.modelviews.FolderView$DurationTask"
+
+fileObject•
+’
+
+², ²(>
+%1"__id*x
+
+__unknown_file (\*ZB
+@com.simplecity.amp_library.ui.modelviews.FolderView$DurationTask"
+applicationContext"
+
+² ²(@
+"":*
+
+±( ±(6
+paramsjava.lang.Void[]BDB
+@com.simplecity.amp_library.ui.modelviews.FolderView$DurationTask

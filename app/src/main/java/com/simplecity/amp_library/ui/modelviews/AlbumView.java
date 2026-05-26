@@ -196,7 +196,7 @@ public class AlbumView extends MultiItemView<AlbumView.ViewHolder> implements Se
         }
 
         if (requiresSubstring) {
-            if (!TextUtils.isEmpty(string)) {
+            if (string != null && !TextUtils.isEmpty(string)) {
                 string = string.substring(0, 1).toUpperCase();
             } else {
                 string = " ";

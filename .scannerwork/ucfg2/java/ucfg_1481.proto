@@ -1,14 +1,22 @@
 
-ncom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityMedium#getUpdateCommandString()Ljava/lang/String;d
-Zapp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetConfigureActivityMedium.java (!"1*—
-1 (#b
-`
- (6
-%0java.lang.String"__id*6
+Ccom.simplecity.amp_library.ui.views.DragGripView#%field_initializerQ
+Gapp\src\main\java\com\simplecity\amp_library\ui\views\DragGripView.java ("1*±
+1
+__unknown_file (x
+v
+ ()@2
+0com.simplecity.amp_library.ui.views.DragGripView"
+
+mGravity"__id*"
 
-__unknown_file (
-appwidgetupdate_medium"$
- (7
-
-%0java.lang.StringBGE
-Ccom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityMedium
+__unknown_file (
+""x
+v
+ ($>2
+0com.simplecity.amp_library.ui.views.DragGripView"
+mColor"__id*$
+
+__unknown_file (2³æÌ™"
+ „(
+implicit returnB42
+0com.simplecity.amp_library.ui.views.DragGripView

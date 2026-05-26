@@ -1,11 +1,11 @@
 
-fcom.afollestad.aesthetic.Aesthetic#bottomNavigationIconTextMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaß ß(/"startingBlock*“
+acom.afollestad.aesthetic.Aesthetic#tabLayoutBackgroundMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaº º(*"startingBlock*‹
 startingBlock
-ß/ ß(Px
+º* º(Ex
 v
 
-Þ Þ(
+¹ ¹(
 %2"
 __annotate*+
 
@@ -14,22 +14,22 @@ __annotate*+
 
 __unknown_file (
 
-modeintƒ
-€
+modeint|
+z
 
-ß0 ß(F
+º+ º(;
 %3"
-__annotate*5
+__annotate*/
 
-__unknown_file (
-BottomNavIconTextMode*)
+__unknown_file (
+TabLayoutBgMode*)
 
 __unknown_file (
 
 modeintq
 o
 
-ßK ß(O
+º@ º(D
 modeint"__annotation*"
 
 __unknown_file (
@@ -39,30 +39,30 @@ o
 __unknown_file (
 
 %3*
-1*™
+1*“
 1
-à à(
+» »(
 j
 h
 
-à à(
+» »(
 
 %0"__id*N
 
 __unknown_file (2*0$
 "com.afollestad.aesthetic.Aesthetic"
-editorf
-d
+editor`
+^
 
-à à(.
-%1java.lang.String"__id*8
+» »((
+%1java.lang.String"__id*2
 
-__unknown_file (
-bottom_nav_icontext_mode"4
+__unknown_file (
+tab_layout_bg_mode"4
 
-á á(&$
+¼ ¼(&$
 "com.afollestad.aesthetic.Aesthetic:
 
-ß0 ß(O
+º+ º(D
 modeintB&$
 "com.afollestad.aesthetic.AestheticH

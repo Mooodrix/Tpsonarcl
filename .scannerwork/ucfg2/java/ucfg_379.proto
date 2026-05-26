@@ -1,57 +1,393 @@
 
-Hcom.simplecity.amp_library.model.Album#getArtworkKey()Ljava/lang/String;I
-=app\src\main\java\com\simplecity\amp_library\model\Album.javaÉ É("3*³
-2
-Ê  Ê(-œ
-™
-
-Ê  Ê(/
-
-%2void"7com.simplecity.amp_library.model.Album#setArtworkKey()V*F
-
-__unknown_file (*(
-&com.simplecity.amp_library.model.Album*
-1*
-3
-Ê Ê(…
-‚
-
-Ê Ê(
-%0java.lang.String"__id*V
-
-__unknown_file (:*8(
-&com.simplecity.amp_library.model.Album"
-
-artworkKey|
-z
-
-Ê Ê(
-%1boolean"	__compare*
-
-Ê Ê(
-==*&
-
-Ê Ê(
-
-%0java.lang.String*
-
-Ê Ê(
-""*
-2
-1*¿
+Ccom.simplecity.amp_library.model.Album#toString()Ljava/lang/String;I
+=app\src\main\java\com\simplecity\amp_library\model\Album.java° °("1*õ
 1
-Ë Ë(…
-‚
+± ±(a
+_
 
-Ë Ë(
-%3java.lang.String"__id*V
+± ²(
+%0java.lang.String"__concat*
+
+± ±(
+
+Album{*
+
+² ²(
+id=p
+n
+
+² ²(
+
+%1long"__id*N
+
+__unknown_file (2*0(
+&com.simplecity.amp_library.model.Album"
+idz
+x
+
+± ²(
+%2"__calculate*
+
+² ²(
++*&
+
+± ²(
+
+%0java.lang.String*
+
+² ²(
+
+
+%1longh
+f
+
+± ³(
+%3"__calculate*
+
+² ²(
++*
+
+± ²(
+
+%2*
+
+³ ³(
+
+, name='~
+|
+
+³ ³(!
+%4java.lang.String"__id*P
+
+__unknown_file (4*2(
+&com.simplecity.amp_library.model.Album"
+namet
+r
+
+± ³(!
+%5"__calculate*
+
+³ ³(
++*
+
+± ³(
+
+%3*&
+
+³ ³(!
+
+%4java.lang.Stringb
+`
+
+± ³((
+%6"__calculate*
+
+³" ³(#
++*
+
+± ³(!
+
+%5*
+
+³$ ³((
+\'j
+h
+
+± ´(
+%7"__calculate*
+
+³) ³(*
++*
+
+± ³((
+
+%6*
+
+´ ´(
+
+, artists=o
+m
+
+´ ´(&
+%8"__id*S
+
+__unknown_file (7*5(
+&com.simplecity.amp_library.model.Album"	
+artistsb
+`
+
+± ´(&
+%9"__calculate*
+
+´ ´(
++*
+
+± ´(
+
+%7*
+
+´ ´(&
+
+%8t
+r
+
+± µ(%
+%10"__calculate*
+
+´' ´((
++*
+
+± ´(&
+
+%9*%
+
+µ µ(%
+, albumArtistName='‹
+ˆ
+
+µ( µ(7
+%11java.lang.String"__id*[
+
+__unknown_file (?*=(
+&com.simplecity.amp_library.model.Album"
+albumArtistNamew
+u
+
+± µ(7
+%12"__calculate*
+
+µ& µ('
++*
+
+± µ(%
+
+%10*'
+
+µ( µ(7
+
+%11java.lang.Stringd
+b
+
+± µ(>
+%13"__calculate*
+
+µ8 µ(9
++*
+
+± µ(7
+
+%12*
+
+µ: µ(>
+\'i
+g
+
+± ¶(
+%14"__calculate*
+
+µ? µ(@
++*
+
+± µ(>
+
+%13*
+
+¶ ¶(	
+, year=r
+p
+
+¶ ¶( 
+
+%15int"__id*P
+
+__unknown_file (4*2(
+&com.simplecity.amp_library.model.Album"
+yearj
+h
+
+± ¶( 
+%16"__calculate*
+
+¶ ¶(
++*
+
+± ¶(
+
+%14*
+
+¶ ¶( 
+
+
+%15intm
+k
+
+± ·(
+%17"__calculate*
+
+¶! ¶("
++*
+
+± ¶( 
+
+%16*
+
+· ·(
+, numSongs=v
+t
+
+·  ·((
+
+%18int"__id*T
+
+__unknown_file (8*6(
+&com.simplecity.amp_library.model.Album"
+
+numSongsj
+h
+
+± ·((
+%19"__calculate*
+
+· ·(
++*
+
+± ·(
+
+%17*
+
+·  ·((
+
+
+%18into
+m
+
+± ¸(
+%20"__calculate*
+
+·) ·(*
++*
+
+± ·((
+
+%19*
+
+¸ ¸(
+, lastPlayed=y
+w
+
+¸" ¸(,
+%21long"__id*V
 
 __unknown_file (:*8(
 &com.simplecity.amp_library.model.Album"
 
-artworkKey"&
+lastPlayedk
+i
 
-Ë Ë(
-
-%3java.lang.StringB*(
+± ¸(,
+%22"__calculate*
+
+¸  ¸(!
++*
+
+± ¸(
+
+%20*
+
+¸" ¸(,
+
+%21longn
+l
+
+± ¹(
+%23"__calculate*
+
+¸- ¸(.
++*
+
+± ¸(,
+
+%22*
+
+¹ ¹(
+, dateAdded=x
+v
+
+¹! ¹(*
+%24long"__id*U
+
+__unknown_file (9*7(
+&com.simplecity.amp_library.model.Album"
+	dateAddedk
+i
+
+± ¹(*
+%25"__calculate*
+
+¹ ¹( 
++*
+
+± ¹(
+
+%23*
+
+¹! ¹(*
+
+%24longj
+h
+
+± º(
+%26"__calculate*
+
+¹+ ¹(,
++*
+
+± ¹(*
+
+%25*
+
+º º(
+
+, paths=~
+|
+
+º º("
+%27java.util.List"__id*Q
+
+__unknown_file (5*3(
+&com.simplecity.amp_library.model.Album"
+pathsu
+s
+
+± º("
+%28"__calculate*
+
+º º(
++*
+
+± º(
+
+%26*%
+
+º º("
+
+%27java.util.Listc
+a
+
+± »(
+%29"__calculate*
+
+º# º($
++*
+
+± º("
+
+%28*
+
+» »(
+}"
+
+± »(
+
+%29B*(
 &com.simplecity.amp_library.model.AlbumH

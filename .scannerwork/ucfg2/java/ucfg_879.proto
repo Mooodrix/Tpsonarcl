@@ -1,37 +1,36 @@
 
-acom.afollestad.aesthetic.Aesthetic#colorCardViewBackground(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÿ ÿ(*"startingBlock*‡
+hcom.afollestad.aesthetic.Aesthetic#bottomNavigationBackgroundMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÒ Ò(1"startingBlock*‹
 startingBlock
-ÿ* ÿ(?y
-w
+Ò1 Ò(Lx
+v
 
-þ þ(
+Ñ Ñ(
 %2"
 __annotate*+
 
 __unknown_file (
-CheckResult**
+CheckResult*)
 
-__unknown_file (
-
-colorintv
-t
+__unknown_file (
+
+modeint|
+z
 
-ÿ+ ÿ(4
+Ò2 Ò(B
 %3"
-__annotate*(
+__annotate*/
 
-__unknown_file (
-
-ColorInt**
+__unknown_file (
+BottomNavBgMode*)
 
-__unknown_file (
-
-colorintr
-p
+__unknown_file (
+
+modeintq
+o
 
-ÿ9 ÿ(>
-colorint"__annotation*"
+ÒG Ò(K
+modeint"__annotation*"
 
 __unknown_file (
 
@@ -42,11 +41,11 @@ p
 %3*
 1*“
 1
-€ €(
+Ó Ó(
 j
 h
 
-€ €(
+Ó Ó(
 
 %0"__id*N
 
@@ -55,15 +54,15 @@ h
 editor`
 ^
 
-€ €((
+Ó Ó((
 %1java.lang.String"__id*2
 
 __unknown_file (
-card_view_bg_color"4
+bottom_nav_bg_mode"4
 
- (&$
-"com.afollestad.aesthetic.Aesthetic:
+Ô Ô(&$
+"com.afollestad.aesthetic.Aesthetic:
 
-ÿ+ ÿ(>
-colorintB&$
+Ò2 Ò(K
+modeintB&$
 "com.afollestad.aesthetic.AestheticH

@@ -1,17 +1,244 @@
 
-Jcom.simplecity.amp_library.model.Song#getTagArtwork()Ljava/io/InputStream;H
-<app\src\main\java\com\simplecity\amp_library\model\Song.javaý ý($"1*¤
+1com.simplecity.amp_library.model.Song#hashCode()IH
+<app\src\main\java\com\simplecity\amp_library\model\Song.javaÏ Ï("1*Û
 1
-þ þ(}
-{
+Ð Ð(o
+m
 
-þ* þ(.
-%0java.lang.String"__id*O
+Ð Ð(
+
+%0long"__id*M
 
-__unknown_file (3*1'
-%com.simplecity.amp_library.model.Song"
-path"
+__unknown_file (1*/'
+%com.simplecity.amp_library.model.Song"
+ido
+m
 
-þ þ(0
-""B)'
-%com.simplecity.amp_library.model.SongH
+Ð" Ð($
+
+%1long"__id*M
+
+__unknown_file (1*/'
+%com.simplecity.amp_library.model.Song"
+idn
+l
+
+Ð" Ð(+
+
+%2long"__calculate*
+
+Ð% Ð((
+>>>*
+
+Ð" Ð($
+
+
+%1long*
+
+Ð) Ð(+2 t
+r
+
+Ð Ð(,
+
+%3long"__calculate*
+
+Ð Ð( 
+^*
+
+Ð Ð(
+
+
+%0long*
+
+Ð! Ð(,
+
+
+%2longM
+K
+
+Ð Ð(.
+resultint"__id*(
+
+__unknown_file (
+
+
+%3longn
+l
+
+Ñ Ñ(	
+%4int"__calculate*
+
+Ñ Ñ(
+**
+
+Ñ Ñ(2*
+
+Ñ Ñ(
+
+resultintu
+s
+
+Ñ& Ñ(.
+
+%5long"__id*S
+
+__unknown_file (7*5'
+%com.simplecity.amp_library.model.Song"
+
+artistIdu
+s
+
+Ñ2 Ñ(:
+
+%6long"__id*S
+
+__unknown_file (7*5'
+%com.simplecity.amp_library.model.Song"
+
+artistIdn
+l
+
+Ñ2 Ñ(A
+
+%7long"__calculate*
+
+Ñ; Ñ(>
+>>>*
+
+Ñ2 Ñ(:
+
+
+%6long*
+
+Ñ? Ñ(A2 t
+r
+
+Ñ& Ñ(B
+
+%8long"__calculate*
+
+Ñ/ Ñ(0
+^*
+
+Ñ& Ñ(.
+
+
+%5long*
+
+Ñ1 Ñ(B
+
+
+%7longr
+p
+
+Ñ Ñ(C	
+%9int"__calculate*
+
+Ñ Ñ(
++*
+
+Ñ Ñ(
+	
+%4int*
+
+Ñ Ñ(C
+
+
+%8longL
+J
+
+Ñ Ñ(C
+resultint"__id*'
+
+__unknown_file (
+	
+%9into
+m
+
+Ò Ò(
+
+%10int"__calculate*
+
+Ò Ò(
+**
+
+Ò Ò(2*
+
+Ò Ò(
+
+resultintu
+s
+
+Ò& Ò(-
+%11long"__id*R
+
+__unknown_file (6*4'
+%com.simplecity.amp_library.model.Song"	
+albumIdu
+s
+
+Ò1 Ò(8
+%12long"__id*R
+
+__unknown_file (6*4'
+%com.simplecity.amp_library.model.Song"	
+albumIdp
+n
+
+Ò1 Ò(?
+%13long"__calculate*
+
+Ò9 Ò(<
+>>>*
+
+Ò1 Ò(8
+
+%12long*
+
+Ò= Ò(?2 w
+u
+
+Ò& Ò(@
+%14long"__calculate*
+
+Ò. Ò(/
+^*
+
+Ò& Ò(-
+
+%11long*
+
+Ò0 Ò(@
+
+%13longu
+s
+
+Ò Ò(A
+
+%15int"__calculate*
+
+Ò Ò(
++*
+
+Ò Ò(
+
+
+%10int*
+
+Ò Ò(A
+
+%14longM
+K
+
+Ò Ò(A
+resultint"__id*(
+
+__unknown_file (
+
+
+%15int"
+
+Ó Ó(
+
+resultintB)'
+%com.simplecity.amp_library.model.SongHX

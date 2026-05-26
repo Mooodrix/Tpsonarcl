@@ -1,12 +1,12 @@
 
-]com.afollestad.aesthetic.Aesthetic#colorPrimaryDarkRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÝ Ý(&"startingBlock*‡
+Vcom.afollestad.aesthetic.Aesthetic#colorPrimary(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÁ Á("startingBlock*‡
 startingBlock
-Ý& Ý(;y
+Á Á(4y
 w
 
-Ü Ü(
-%2"
+À À(
+%5"
 __annotate*+
 
 __unknown_file (
@@ -17,54 +17,94 @@ __annotate*+
 colorintv
 t
 
-Ý' Ý(0
-%3"
+Á  Á()
+%6"
 __annotate*(
 
 __unknown_file (
 
-ColorRes**
+ColorInt**
 
 __unknown_file (
 
 colorintr
 p
 
-Ý5 Ý(:
+Á. Á(3
 colorint"__annotation*"
 
 __unknown_file (
 
-%2*"
+%5*"
 
 __unknown_file (
 
-%3*
-1*ƒ
+%6*
+1*Œ
 1
-Þ Þ(k
+Ã Ã(^
+\
+
+Ã Ã(0
+%0java.lang.String"__id*0
+
+__unknown_file (
+primary_color_%sk
 i
 
-Þ3 Þ(:
-%0"__id*O
+Ã6 Ã(=
+%1"__id*O
 
 __unknown_file (3*1$
 "com.afollestad.aesthetic.Aesthetic"	
-contextîë
+contextÂ
+¿
 
-Þ Þ(C
-%1"Zcom.afollestad.aesthetic.Aesthetic#colorPrimaryDark(I)Lcom/afollestad/aesthetic/Aesthetic;*B
+Ã2 Ã(>
+%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
 
-__unknown_file (&$
+__unknown_file (&"$
 "com.afollestad.aesthetic.Aesthetic*"
 
-__unknown_file (
-""2colorPrimaryDark(I)"
-
-Þ Þ(D
+__unknown_file (
 
-%1:
+%1ó
+ð
 
-Ý' Ý(:
+Ã Ã(?
+%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String*"
+
+__unknown_file (
+
+%2Q
+O
+
+Ã Ã(@
+keyjava.lang.String"__id*"
+
+__unknown_file (
+
+%3j
+h
+
+Ä Ä(
+
+%4"__id*N
+
+__unknown_file (2*0$
+"com.afollestad.aesthetic.Aesthetic"
+editor"4
+
+Å Å(&$
+"com.afollestad.aesthetic.Aesthetic:
+
+Á  Á(3
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

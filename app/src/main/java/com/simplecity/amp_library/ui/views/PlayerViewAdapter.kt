@@ -79,14 +79,14 @@ abstract class PlayerViewAdapter : PlayerView {
     }
 
     override fun shareSong(song: Song) {
-
+        throw UnsupportedOperationException()
     }
 
     override fun presentRingtonePermissionDialog() {
-
+        throw UnsupportedOperationException()
     }
 
     override fun showRingtoneSetMessage() {
-
+        throw UnsupportedOperationException()
     }
 }

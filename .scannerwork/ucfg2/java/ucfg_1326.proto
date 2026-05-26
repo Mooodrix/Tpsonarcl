@@ -1,12 +1,32 @@
 
-E__sonar_lambda_92$com.simplecity.amp_library.playback.PlaybackManagerV
-Japp\src\main\java\com\simplecity\amp_library\playback\PlaybackManager.javaÙ Ù(S"1*%
+Gcom.simplecity.amp_library.playback.PlaybackManager#getNextPosition(Z)IV
+Japp\src\main\java\com\simplecity\amp_library\playback\PlaybackManager.javaÚ Ú("1*Þ
 1
-Ù Ù($"
+Û Û(´
+±
 
-Ù Ù(S
-"":$
+Û Û(6
+%00com.simplecity.amp_library.playback.QueueManager"__id*e
+
+__unknown_file (I*G5
+3com.simplecity.amp_library.playback.PlaybackManager"
+queueManagerú÷
 
-Ù Ù(
-	!unknown!	!Unknown!B75
-3com.simplecity.amp_library.playback.PlaybackManager
+Û Û(2	
+%1int"Dcom.simplecity.amp_library.playback.QueueManager#getNextPosition(Z)I*T
+
+__unknown_file (8
+6
+%00com.simplecity.amp_library.playback.QueueManager*.
+
+__unknown_file (
+
+forceboolean2getNextPosition(Z)"
+
+Û Û(3
+	
+%1int:
+
+Ú  Ú(-
+forcebooleanB75
+3com.simplecity.amp_library.playback.PlaybackManagerX

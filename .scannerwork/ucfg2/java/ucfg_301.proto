@@ -1,18 +1,18 @@
 
-Ecom.simplecity.amp_library.ui.views.CircleImageView#getBorderWidth()IV
-Japp\src\main\java\com\simplecity\amp_library\ui\views\CircleImageView.javaé é("1*¥
+Ecom.simplecity.amp_library.ui.views.CircleImageView#getBorderColor()IV
+Japp\src\main\java\com\simplecity\amp_library\ui\views\CircleImageView.javaÄ Ä("1*¥
 1
-è è(á
+Å Å(á
 Ñ
 
-è è(	
+Å Å(	
 %0int"__id*e
 
 __unknown_file (I*G5
 3com.simplecity.amp_library.ui.views.CircleImageView"
-mBorderWidth"
+mBorderColor"
 
-è è(
+Å Å(
 	
 %0intB75
 3com.simplecity.amp_library.ui.views.CircleImageViewHX

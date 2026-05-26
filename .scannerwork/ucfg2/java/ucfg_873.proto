@@ -1,36 +1,37 @@
 
-`com.afollestad.aesthetic.Aesthetic#tabLayoutIndicatorMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java≠ ≠()"startingBlock*î
+_com.afollestad.aesthetic.Aesthetic#colorNavigationBarRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaä ä(("startingBlock*á
 startingBlock
-≠) ≠(Kx
-v
+ä( ä(=y
+w
 
-¨ ¨(
+â â(
 %2"
 __annotate*+
 
 __unknown_file (
-CheckResult*)
+CheckResult**
 
-__unknown_file (
-
-modeintÑ
-Å
+__unknown_file (
+
+colorintv
+t
 
-≠* ≠(A
+ä) ä(2
 %3"
-__annotate*6
+__annotate*(
 
-__unknown_file (
-TabLayoutIndicatorMode*)
-
-__unknown_file (
-
-modeintq
-o
+__unknown_file (
 
-≠F ≠(J
-modeint"__annotation*"
+ColorRes**
+
+__unknown_file (
+
+colorintr
+p
+
+ä7 ä(<
+colorint"__annotation*"
 
 __unknown_file (
 
@@ -39,30 +40,31 @@ o
 __unknown_file (
 
 %3*
-1*ö
+1*á
 1
-Æ Æ(
-j
-h
+ã ã(k
+i
 
-Æ Æ(
-
-%0"__id*N
+ã5 ã(<
+%0"__id*O
 
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editorg
-e
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+contextÚÔ
 
-Æ Æ(/
-%1java.lang.String"__id*9
+ã ã(E
+%1"\com.afollestad.aesthetic.Aesthetic#colorNavigationBar(I)Lcom/afollestad/aesthetic/Aesthetic;*B
 
-__unknown_file (
-tab_layout_indicator_mode"4
+__unknown_file (&$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+""2colorNavigationBar(I)"
 
-Ø Ø(&$
-"com.afollestad.aesthetic.Aesthetic:
+ã ã(F
+
+%1:
 
-≠* ≠(J
-modeintB&$
+ä) ä(<
+colorintB&$
 "com.afollestad.aesthetic.AestheticH

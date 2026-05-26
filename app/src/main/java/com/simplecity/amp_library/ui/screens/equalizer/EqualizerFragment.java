@@ -257,15 +257,6 @@ public class EqualizerFragment extends BaseFragment implements
                 public void onProgressChanged(final SeekBar seekBar, final int progress, final boolean fromUser) {
 
                     if (fromUser) {
-                        //Determine which band changed
-                        int seekbarId = seekBar.getId();
-                        int band = 0;
-                        for (int i = 0; i < eqViewElementIds.length; i++) {
-                            if (eqViewElementIds[i][1] == seekbarId) {
-                                band = i;
-                            }
-                        }
-
                         if (eqPreset != eqCustomPresetPosition) {
                             equalizerCopyToCustom();
                             if (spinnerAdapter != null && spinnerAdapter.getCount() > eqCustomPresetPosition) {

@@ -1,46 +1,102 @@
 
-Kandroid.support.design.widget.CustomCollapsingTextHelper#%field_initializerY
-Oapp\src\main\java\android\support\design\widget\CustomCollapsingTextHelper.java- -(-"1*ä
-1
-__unknown_file (ç
-ä
-E E(?T:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mExpandedTextGravity"__id*"
+Ωcom.afollestad.aesthetic.AestheticBottomNavigationView$State$1#apply(Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Boolean;)Lcom/afollestad/aesthetic/AestheticBottomNavigationView$State;i
+]libraries\aesthetic\src\main\java\com\afollestad\aesthetic\AestheticBottomNavigationView.java√ √("startingBlock*Ä
+startingBlock
+√ √(Oë
+é
+
+¬ ¬(
+%1"
+__annotate*2
 
-__unknown_file (
-""é
-ã
-F F(@U:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mCollapsedTextGravity"__id*"
+__unknown_file (
+java.lang.Override*:
 
-__unknown_file (
-""à
-Ö
-G G()Q:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mExpandedTextSize"__id* 
+__unknown_file (
+
+integerjava.lang.Integer^
+\
+
+√# √(*
+integerjava.lang.Integer"__annotation*"
 
-__unknown_file (2â
-Ü
-H H(*R:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mCollapsedTextSize"__id* 
+__unknown_file (
+
+%1í
+è
+
+¬ ¬(
+%2"
+__annotate*2
 
-__unknown_file (2á
-Ñ
-k k((P:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mExpandedSubSize"__id* 
+__unknown_file (
+java.lang.Override*;
 
-__unknown_file (22à
-Ö
-p p()Q:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mCollapsedSubSize"__id* 
+__unknown_file (
+
+integer2java.lang.Integer_
+]
+
+√4 √(<
+integer2java.lang.Integer"__annotation*"
 
-__unknown_file (2"
-, Ÿ(
-implicit returnB<:
-8android.support.design.widget.CustomCollapsingTextHelper
+__unknown_file (
+
+%2í
+è
+
+¬ ¬(
+%3"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*;
+
+__unknown_file (
+
+aBooleanjava.lang.Boolean_
+]
+
+√F √(N
+aBooleanjava.lang.Boolean"__annotation*"
+
+__unknown_file (
+
+%3*
+1*÷
+1
+ƒ ƒ(
+Ì
+
+ƒ ƒ(:B
+%0<com.afollestad.aesthetic.AestheticBottomNavigationView$State"Ücom.afollestad.aesthetic.AestheticBottomNavigationView$State#create(IIZ)Lcom/afollestad/aesthetic/AestheticBottomNavigationView$State;*\
+
+__unknown_file (@">
+<com.afollestad.aesthetic.AestheticBottomNavigationView$State*:
+
+__unknown_file (
+
+integerjava.lang.Integer*;
+
+__unknown_file (
+
+integer2java.lang.Integer*;
+
+__unknown_file (
+
+aBooleanjava.lang.Boolean"R
+
+ƒ
+ ƒ(;D
+B
+%0<com.afollestad.aesthetic.AestheticBottomNavigationView$State:*
+
+√ √(+
+integerjava.lang.Integer:+
+
+√, √(=
+integer2java.lang.Integer:+
+
+√> √(N
+aBooleanjava.lang.BooleanBB@
+>com.afollestad.aesthetic.AestheticBottomNavigationView$State$1H

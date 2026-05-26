@@ -1,13 +1,15 @@
 
->com.afollestad.aesthetic.AestheticNavigationView$1$1#<init>()Va
-Wlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\AestheticNavigationView.java[E [(F"startingBlock*¸
-startingBlock[E [(F|
-z
-[E [(F
-%0"Consumer#<init>()V*T
+Jcom.simplecity.amp_library.ui.common.Presenter#getView()Ljava/lang/Object;O
+Eapp\src\main\java\com\simplecity\amp_library\ui\common\Presenter.java ("1*›
+1 (u
+s
+ (
+%0V"__id*X
 
-__unknown_file (86
-4com.afollestad.aesthetic.AestheticNavigationView$1$1"
-[E [(F
-implicit returnB86
-4com.afollestad.aesthetic.AestheticNavigationView$1$1
+__unknown_file (<*:0
+.com.simplecity.amp_library.ui.common.Presenter"
+view"
+ (	
+
+%0VB20
+.com.simplecity.amp_library.ui.common.Presenter

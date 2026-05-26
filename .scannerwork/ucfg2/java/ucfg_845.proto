@@ -1,110 +1,16 @@
 
-Wcom.afollestad.aesthetic.Aesthetic#activityTheme(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaû û( "startingBlock*á
+.com.afollestad.aesthetic.Aesthetic$1#<init>()VU
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java€( €()"startingBlock*Æ
 startingBlock
-û  û(5y
-w
+€( €()n
+l
 
-ù ù(
-%5"
-__annotate*+
+€( €()
+%0"Consumer#<init>()V*D
 
-__unknown_file (
-CheckResult**
-
-__unknown_file (
-
-themeintv
-t
+__unknown_file ((&
+$com.afollestad.aesthetic.Aesthetic$1"!
 
-û! û(*
-%6"
-__annotate*(
-
-__unknown_file (
-
-StyleRes**
-
-__unknown_file (
-
-themeintr
-p
-
-û/ û(4
-themeint"__annotation*"
-
-__unknown_file (
-
-%5*"
-
-__unknown_file (
-
-%6*
-1*ç
-1
-ü ü(_
-]
-
-ü ü(1
-%0java.lang.String"__id*1
-
-__unknown_file (
-activity_theme_%sk
-i
-
-ü7 ü(>
-%1"__id*O
-
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-context¬
-ø
-
-ü3 ü(?
-%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
-
-__unknown_file (&"$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-
-%1Û
-
-
-ü ü(@
-%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
-
-__unknown_file ("
-java.lang.String*4
-
-__unknown_file (
-
-%0java.lang.String*"
-
-__unknown_file (
-
-%2Q
-O
-
-ü ü(A
-keyjava.lang.String"__id*"
-
-__unknown_file (
-
-%3j
-h
-
-† †(
-
-%4"__id*N
-
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editor"4
-
-° °(&$
-"com.afollestad.aesthetic.Aesthetic:
-
-û! û(4
-themeintB&$
-"com.afollestad.aesthetic.AestheticH
+€( €()
+implicit returnB(&
+$com.afollestad.aesthetic.Aesthetic$1

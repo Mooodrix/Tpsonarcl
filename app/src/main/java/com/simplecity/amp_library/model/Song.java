@@ -53,7 +53,15 @@ public class Song implements
     public int discNumber;
     public boolean isPodcast;
     public String path;
-    public long bookMark;
+    private long bookMark;
+
+    public long getBookMark() {
+        return bookMark;
+    }
+
+    public void setBookMark(long bookMark) {
+        this.bookMark = bookMark;
+    }
 
     public String albumArtistName;
 

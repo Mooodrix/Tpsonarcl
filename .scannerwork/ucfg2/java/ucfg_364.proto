@@ -1,18 +1,19 @@
 
-jcom.simplecity.amp_library.model.Album$Builder#numSongs(I)Lcom/simplecity/amp_library/model/Album$Builder;G
-=app\src\main\java\com\simplecity\amp_library\model\Album.javad d("1*Ñ
-1e e($
-
-e e($>0
-.com.simplecity.amp_library.model.Album$Builder"
-
-numSongs"__id*-
+dcom.simplecity.amp_library.model.Album$Builder#id(J)Lcom/simplecity/amp_library/model/Album$Builder;G
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaR R("1*Å
+1S S(v
+t
+S S(80
+.com.simplecity.amp_library.model.Album$Builder"
+id"__id*(
 
-__unknown_file (
-
-numSongsint">
-f f(20
-.com.simplecity.amp_library.model.Album$Builder:
-d  d(,
-numSongsintB20
+__unknown_file (
+
+
+idlong">
+T T(20
+.com.simplecity.amp_library.model.Album$Builder:
+R R(!
+
+idlongB20
 .com.simplecity.amp_library.model.Album$BuilderH

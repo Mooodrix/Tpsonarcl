@@ -1,13 +1,14 @@
 
-Hcom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$1#<init>()Vt
-jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.java{> {(?"startingBlock*Î
-startingBlock{> {(?‘
-Ž
-{> {(?
-%0"ListUpdateCallback#<init>()V*^
+Lcom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter#getItemCount()It
+jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.javaF F("1*¥
+1G G(
+
+G G(
+%0"__id*g
 
-__unknown_file (B@
->com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$1"
-{> {(?
-implicit returnBB@
->com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$1
+__unknown_file (K*I>
+<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"
+items"
+G G(
+""B@>
+<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapterHX

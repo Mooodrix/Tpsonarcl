@@ -1,7 +1,13 @@
 
-Gcom.simplecity.amp_library.ui.modelviews.PlaylistView#getLayoutResId()IV
-Lapp\src\main\java\com\simplecity\amp_library\ui\modelviews\PlaylistView.java/ /("1*!
-10 0(!"
-0 0("
-""B97
-5com.simplecity.amp_library.ui.modelviews.PlaylistViewHX
+Kcom.simplecity.amp_library.sql.providers.PlayCountContentProvider#<init>()Vb
+Xapp\src\main\java\com\simplecity\amp_library\sql\providers\PlayCountContentProvider.java (%"startingBlock*»
+startingBlock (è
+å
+ (
+%0"ContentProvider#<init>()V*a
+
+__unknown_file (EC
+Acom.simplecity.amp_library.sql.providers.PlayCountContentProvider"
+ (
+implicit returnBEC
+Acom.simplecity.amp_library.sql.providers.PlayCountContentProvider

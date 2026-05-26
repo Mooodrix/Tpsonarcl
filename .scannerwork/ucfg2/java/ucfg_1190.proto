@@ -1,118 +1,66 @@
 
-acom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#areContentsTheSame(II)Zv
-jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.javaŠ Š()"startingBlock*%
+[com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#getOldListSize()Iv
+jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.javaï ï(!"4*Y
 2
-- (4"
+ð6 ð(7C
+A
 
- (P
-""*ó
+ð6 ð(7
+%2"__id*'
+
+__unknown_file (
+	
+%4int*
+1*ê
 3
-Œ Œ('Â¿
+ð% ð(,“
+
 
-Œ Œ(8
-%0java.lang.Object"icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#getOldItem(I)Ljava/lang/Object;*i
+ð% ð(,
+%5"__id*v
 
-__unknown_file (MK
-Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback*4
-
-__unknown_file (
-
-oldItemPositionint2getOldItem(I)g
-e
+__unknown_file (Z*XK
+Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback"	
+oldList>
+<
 
-Œ Œ(9
-oldItemjava.lang.Object"__id*4
+ð% ð(3
+%2"__id*"
 
-__unknown_file (
-
-%0java.lang.ObjectÂ¿
+__unknown_file (
+
+%3*
+1*
+4
+ð ð(“
+
 
- (8
-%1java.lang.Object"icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#getNewItem(I)Ljava/lang/Object;*i
+ð ð(
+%0"__id*v
 
-__unknown_file (MK
-Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback*4
-
-__unknown_file (
-
-newItemPositionint2getNewItem(I)g
-e
+__unknown_file (Z*XK
+Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback"	
+oldLista
+_
 
- (9
-newItemjava.lang.Object"__id*4
-
-__unknown_file (
-
-%1java.lang.Object*
+ð ð("
+%1"	__compare*
+
+ð ð(
+!=*
+
+ð ð(
+
+%0*
+
+ð ð("
+""*
 2
-1*ð
-startingBlock
-Š) Š(S‹
-ˆ
-
-‰ ‰(
-%3"
-__annotate*2
-
-__unknown_file (
-java.lang.Override*4
-
-__unknown_file (
-
-oldItemPositionintX
-V
-
-Š. Š(=
-oldItemPositionint"__annotation*"
-
-__unknown_file (
-
-%3‹
-ˆ
-
-‰ ‰(
-%4"
-__annotate*2
-
-__unknown_file (
-java.lang.Override*4
-
-__unknown_file (
-
-newItemPositionintX
-V
-
-ŠC Š(R
-newItemPositionint"__annotation*"
-
-__unknown_file (
-
-%4*
-3*›
+3*%
 1
-’ ’(&êç
+ð ð(8"
 
-’ ’(H
-%2boolean"^com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#areItemsTheSame(II)Z*i
-
-__unknown_file (MK
-Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback*4
-
-__unknown_file (
-
-oldItemPositionint*4
-
-__unknown_file (
-
-newItemPositionint2areItemsTheSame(II)"
-
-’ ’(I
-
-%2boolean:$
-
-Š* Š(>
-oldItemPositionint:$
-
-Š? Š(R
-newItemPositionintBMK
+ð ð(8
+
+%2BMK
 Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallbackHX

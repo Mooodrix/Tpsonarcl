@@ -1,7 +1,39 @@
 
-Fcom.simplecity.amp_library.ui.modelviews.ArtworkView#getLayoutResId()IU
-Kapp\src\main\java\com\simplecity\amp_library\ui\modelviews\ArtworkView.javaX X("1*!
-1Y Y("
-Y Y(*
-""B86
-4com.simplecity.amp_library.ui.modelviews.ArtworkViewHX
+mcom.simplecity.amp_library.ui.modelviews.ArtworkView#getItem()Lcom/simplecity/amp_library/model/ArtworkModel;U
+Kapp\src\main\java\com\simplecity\amp_library\ui\modelviews\ArtworkView.javaB B("1*×
+1C  C($}
+{
+C  C($	
+%0int"__id*^
+
+__unknown_file (B*@6
+4com.simplecity.amp_library.ui.modelviews.ArtworkView"
+type‡
+„
+C& C(*
+%1java.io.File"__id*^
+
+__unknown_file (B*@6
+4com.simplecity.amp_library.ui.modelviews.ArtworkView"
+filepn
+C C(3
+%2-com.simplecity.amp_library.model.ArtworkModel"-com.simplecity.amp_library.model.ArtworkModel‰
+†
+C C(+
+%3"Fcom.simplecity.amp_library.model.ArtworkModel#<init>(ILjava/io/File;)V*Q
+
+__unknown_file (5
+3
+%2-com.simplecity.amp_library.model.ArtworkModel*'
+
+__unknown_file (
+	
+%0int*0
+
+__unknown_file (
+
+%1java.io.File"A
+C C(,5
+3
+%2-com.simplecity.amp_library.model.ArtworkModelB86
+4com.simplecity.amp_library.ui.modelviews.ArtworkViewH

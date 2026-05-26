@@ -45,9 +45,9 @@ public class Operators {
                         .forEach(artist -> oldAlbum.artists.add(artist));
 
                 //Add new paths
-                Stream.of(album.paths)
-                        .filter(path -> !oldAlbum.paths.contains(path))
-                        .forEach(path -> oldAlbum.paths.add(path));
+                Stream.of(album.getPaths())
+                        .filter(path -> !oldAlbum.getPaths().contains(path))
+                        .forEach(path -> oldAlbum.getPaths().add(path));
             } else {
                 //Couldn't find an existing entry for this album. Add a new one.
                 albumMap.put(album.id, album);

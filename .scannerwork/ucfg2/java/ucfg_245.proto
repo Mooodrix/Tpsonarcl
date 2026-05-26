@@ -1,93 +1,72 @@
 
 Wcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#constrain(III)IU
-Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaö ö($"6*b
+Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.java‚ ‚($"5*,
 2
-÷@ ÷(FL
-J
+‡ ‡("
 
-÷@ ÷(F	
-%1int"__id*+
-
-__unknown_file (
-
-amountint*
-1*`
-3
-÷9 ÷(=J
-H
-
-÷9 ÷(=	
-%1int"__id*)
-
-__unknown_file (
+‡ ‡(
 
-highint*
-1*’
-4
-÷) ÷(/y
+highint*’
+3
+† †(y
 w
 
-÷) ÷(6
-%3boolean"	__compare*
+† †(
+%1boolean"	__compare*
 
-÷0 ÷(1
+† †(
 >*
 
-÷) ÷(/
+† †(
 
 amountint*
 
-÷2 ÷(6
+† †(
 
 highint*
 2
-3*_
+1*+
+4
+„ „("
+
+„ „(
+
+
+lowint*‘
 5
-÷" ÷(%I
-G
-
-÷" ÷(%	
-%1int"__id*(
-
-__unknown_file (
-
-
-lowint*
-1*‘
-6
-÷ ÷(x
+ƒ ƒ(x
 v
 
-÷ ÷(
+ƒ ƒ(
 %0boolean"	__compare*
 
-÷ ÷(
+ƒ ƒ(
 <*
 
-÷ ÷(
+ƒ ƒ(
 
 amountint*
 
-÷ ÷(
+ƒ ƒ(
 
 
 lowint*
-4
-5**
+3
+4*.
 1
-÷ ÷(H"
+‰ ‰("
 
-÷ ÷(H
-	
-%1int:
+‰ ‰(
 
-ö% ö(0
+amountint:
+
+‚% ‚(0
 amountint:
 
-ö1 ö(9
+‚1 ‚(9
 
 lowint:
 
-ö: ö(B
+‚: ‚(B
 highintBK"I
 Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompatX

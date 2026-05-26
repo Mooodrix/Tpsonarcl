@@ -1,16 +1,19 @@
 
-Wcom.simplecity.amp_library.utils.SettingsManager#getDocumentTreeUri()Ljava/lang/String;S
-Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.java° °($"1*†
-1
-± ±(_
-]
-
-± ±(*
-%0java.lang.String"__id*1
+Hcom.simplecity.amp_library.utils.SettingsManager#getArtistDisplayType()IQ
+Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.javad d(#"1*É
+1e e(c
+a
+e e(-
+%0java.lang.String"__id*7
 
-__unknown_file (
-document_tree_uri"
-
-± ±(,
+__unknown_file (
+artist_display_type_newA
+?
+e/ e(F	
+%1int"__id*"
+
+__unknown_file (
+"""
+e e(H
 ""B42
-0com.simplecity.amp_library.utils.SettingsManagerH
+0com.simplecity.amp_library.utils.SettingsManagerHX

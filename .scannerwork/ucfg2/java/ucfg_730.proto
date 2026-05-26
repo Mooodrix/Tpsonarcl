@@ -1,15 +1,25 @@
 
-?__sonar_lambda_32$com.simplecity.amp_library.ShuttleApplication
-__unknown_file ("1*É
-1P
-Dapp\src\main\java\com\simplecity\amp_library\ShuttleApplication.java­+ ­(M•’
-P
-Dapp\src\main\java\com\simplecity\amp_library\ShuttleApplication.java­+ ­(M
-%0"Ycom.simplecity.amp_library.ShuttleApplication#repairMediaStoreYearFromTags()LCompletable;*=
- (1/
--com.simplecity.amp_library.ShuttleApplication2repairMediaStoreYearFromTags()"Z
-P
-Dapp\src\main\java\com\simplecity\amp_library\ShuttleApplication.java­+ ­(M
-
-%0B1/
+@com.simplecity.amp_library.ShuttleApplication#%field_initializerN
+Dapp\src\main\java\com\simplecity\amp_library\ShuttleApplication.javaE E("1*ö
+1
+__unknown_file (86
+MF M(O
+%0java.util.HashMap"java.util.HashMapf
+d
+MB M(Q
+%1"java.util.HashMap#<init>()V*5
+
+__unknown_file (
+
+%0java.util.HashMap”
+‘
+M M(RH/
+-com.simplecity.amp_library.ShuttleApplication"
+userSelectedArtwork"__id*5
+
+__unknown_file (
+
+%0java.util.HashMap"
+E û(
+implicit returnB1/
 -com.simplecity.amp_library.ShuttleApplication

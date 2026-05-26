@@ -1,18 +1,45 @@
 
-Ycom.simplecity.amp_library.utils.FileBrowser#artistNameComparator()Ljava/util/Comparator;O
-Capp\src\main\java\com\simplecity\amp_library\utils\FileBrowser.javaô ô(+"1*±
+?__sonar_lambda_177$com.simplecity.amp_library.utils.FileBrowserO
+Capp\src\main\java\com\simplecity\amp_library\utils\FileBrowser.javaÜ, Ü(`"1*∑
 1
-ö( ü(	â
-Ü
+Ü: Ü(=ç
+ä
 
-ö( ü(	
-%0"__declareFunction*_
+Ü: Ü(B
+%1java.lang.String"__id*^
 
-__unknown_file (CA
-?__sonar_lambda_180$com.simplecity.amp_library.utils.FileBrowser"
+__unknown_file (B*@
+6
+lhs/com.simplecity.amp_library.model.BaseFileObject"
+nameç
+ä
 
-ö ü(
-
-
-%0B0.
+ÜW Ü(_
+%2java.lang.String"__id*^
+
+__unknown_file (B*@
+6
+rhs/com.simplecity.amp_library.model.BaseFileObject"
+nameÍÁ
+
+Ü: Ü(`	
+%3int"9java.lang.String#compareToIgnoreCase(Ljava/lang/String;)I*4
+
+__unknown_file (
+
+%1java.lang.String*4
+
+__unknown_file (
+
+%2java.lang.String2'compareToIgnoreCase(Ljava/lang/String;)"
+
+Ü: Ü(`
+	
+%3int:D
+
+Ü- Ü(16
+lhs/com.simplecity.amp_library.model.BaseFileObject:D
+
+Ü2 Ü(56
+rhs/com.simplecity.amp_library.model.BaseFileObjectB0.
 ,com.simplecity.amp_library.utils.FileBrowser

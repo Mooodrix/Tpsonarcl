@@ -1,11 +1,11 @@
 
-ccom.afollestad.aesthetic.Aesthetic#colorIconTitleInactiveRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÄ Ä(,"startingBlock*‡
+^com.afollestad.aesthetic.Aesthetic#colorIconTitleActive(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java³ ³('"startingBlock*‡
 startingBlock
-Ä, Ä(Ay
+³' ³(<y
 w
 
-Ã Ã(
+² ²(
 %2"
 __annotate*+
 
@@ -17,20 +17,20 @@ __annotate*+
 colorintv
 t
 
-Ä- Ä(6
+³( ³(1
 %3"
 __annotate*(
 
 __unknown_file (
 
-ColorRes**
+ColorInt**
 
 __unknown_file (
 
 colorintr
 p
 
-Ä; Ä(@
+³6 ³(;
 colorint"__annotation*"
 
 __unknown_file (
@@ -40,31 +40,30 @@ p
 __unknown_file (
 
 %3*
-1*‹
+1*˜
 1
-Å Å(k
-i
+´ ´(
+j
+h
 
-Å7 Å(>
-%0"__id*O
+´ ´(
+
+%0"__id*N
 
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-contextöó
+__unknown_file (2*0$
+"com.afollestad.aesthetic.Aesthetic"
+editore
+c
 
-Å Å(G
-%1"^com.afollestad.aesthetic.Aesthetic#colorIconTitleActive(I)Lcom/afollestad/aesthetic/Aesthetic;*B
+´ ´(-
+%1java.lang.String"__id*7
 
-__unknown_file (&$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-""2colorIconTitleActive(I)"
+__unknown_file (
+icon_title_active_color"4
 
-Å Å(H
-
-%1:
+µ µ(&$
+"com.afollestad.aesthetic.Aesthetic:
 
-Ä- Ä(@
+³( ³(;
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

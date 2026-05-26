@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791707779*java2.BŠ
+1.0Mooodrix_TpsonarclJavaFrontend"1779797022527*java2.BŠ
 R
 Mapp/src/main/java/com/simplecity/amp_library/glide/fetcher/RemoteFetcher.java2
 	
@@ -37,7 +37,7 @@ full-range13
 
 uses21
 @
-:com.simplecity.amp_library.glide.fetcher.RemoteFetcher.TAG23
+:com.simplecity.amp_library.glide.fetcher.RemoteFetcher.tag23
 
 field24
 
@@ -45,7 +45,7 @@ full-range13
 
 (9:5)-(9:34)26
 	
-TAG27
+tag27
 W
 Qcom.simplecity.amp_library.glide.fetcher.RemoteFetcher#<init>(LArtworkProvider;)V29
 

@@ -1,17 +1,16 @@
 
-?com.simplecity.amp_library.utils.SettingsManager#getNumWeeks()IS
-Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.javaŒ Œ("1*}
+Fcom.simplecity.amp_library.utils.SettingsManager#getDefaultPageType()IS
+Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.javaª ª(!"1*Å
 1
-œ œ(V
-T
+º º(Z
+X
 
-œ œ(#
-%0java.lang.String"__id*(
+º º(&
+%0java.lang.String"__id*,
 
-__unknown_file (
+__unknown_file (
+default_page"
 
-numweeks"
-
-œ œ((
+º º(C
 ""B42
 0com.simplecity.amp_library.utils.SettingsManagerHX

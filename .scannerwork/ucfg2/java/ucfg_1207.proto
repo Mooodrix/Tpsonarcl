@@ -1,54 +1,102 @@
 
-Dcom.simplecity.amp_library.model.Song#getSortKey()Ljava/lang/String;H
-<app\src\main\java\com\simplecity\amp_library\model\Song.javaÏ Ï("3*¼
+7com.simplecity.amp_library.model.Song#getElapsedTime()JH
+<app\src\main\java\com\simplecity\amp_library\model\Song.javaÝ Ý("3*¥
 2
-Ñ Ñ(¥¢
+ß ß(x
+v
 
-Ñ Ñ(
+ß ß(
 
-%2void"3com.simplecity.amp_library.model.Song#setSortKey()V*E
+%1long"__id*V
 
-__unknown_file ()'
-%com.simplecity.amp_library.model.Song2setSortKey()*
-1*˜
+__unknown_file (:*8'
+%com.simplecity.amp_library.model.Song"
+elapsedTime"
+
+ß ß(
+
+
+%1long*‘
 3
-Ð Ð(€
-~
+Þ Þ(x
+v
 
-Ð Ð(
-%0java.lang.String"__id*R
+Þ Þ(
+%0boolean"__id*S
 
-__unknown_file (6*4'
-%com.simplecity.amp_library.model.Song"	
-sortKey|
-z
+__unknown_file (7*5'
+%com.simplecity.amp_library.model.Song"
 
-Ð Ð(
-%1boolean"	__compare*
-
-Ð Ð(
-==*&
-
-Ð Ð(
-
-%0java.lang.String*
-
-Ð Ð(
-""*
+isPaused*
 2
-1*º
+1*þ
 1
-Ó Ó(€
-~
+á á(x
+v
 
-Ó Ó(
-%3java.lang.String"__id*R
+á á(
+
+%2long"__id*V
 
-__unknown_file (6*4'
-%com.simplecity.amp_library.model.Song"	
-sortKey"&
+__unknown_file (:*8'
+%com.simplecity.amp_library.model.Song"
+elapsedTimes
+q
 
-Ó Ó(
-
-%3java.lang.StringB)'
-%com.simplecity.amp_library.model.SongH
+á! á(;
+
+%3long"%java.lang.System#currentTimeMillis()J*0
+
+__unknown_file ("
+java.lang.Systemt
+r
+
+á á(;
+
+%4long"__calculate*
+
+á á( 
++*
+
+á á(
+
+
+%2long*
+
+á! á(;
+
+
+%3longv
+t
+
+á> á(G
+
+%5long"__id*T
+
+__unknown_file (8*6'
+%com.simplecity.amp_library.model.Song"
+	startTimet
+r
+
+á á(G
+
+%6long"__calculate*
+
+á< á(=
+-*
+
+á á(;
+
+
+%4long*
+
+á> á(G
+
+
+%5long"
+
+á á(H
+
+
+%6longB)'
+%com.simplecity.amp_library.model.SongX

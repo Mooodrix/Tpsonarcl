@@ -1,70 +1,16 @@
 
-acom.afollestad.aesthetic.Aesthetic#colorIconTitleActiveRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java¹ ¹(*"startingBlock*‡
+1com.afollestad.aesthetic.Aesthetic$10$1#<init>()VU
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java¥I ¥(J"startingBlock*³
 startingBlock
-¹* ¹(?y
-w
+¥I ¥(Js
+q
 
-¸ ¸(
-%2"
-__annotate*+
+¥I ¥(J
+%0"BiFunction#<init>()V*G
 
-__unknown_file (
-CheckResult**
-
-__unknown_file (
-
-colorintv
-t
+__unknown_file (+)
+'com.afollestad.aesthetic.Aesthetic$10$1"!
 
-¹+ ¹(4
-%3"
-__annotate*(
-
-__unknown_file (
-
-ColorRes**
-
-__unknown_file (
-
-colorintr
-p
-
-¹9 ¹(>
-colorint"__annotation*"
-
-__unknown_file (
-
-%2*"
-
-__unknown_file (
-
-%3*
-1*‹
-1
-º º(k
-i
-
-º7 º(>
-%0"__id*O
-
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-contextöó
-
-º º(G
-%1"^com.afollestad.aesthetic.Aesthetic#colorIconTitleActive(I)Lcom/afollestad/aesthetic/Aesthetic;*B
-
-__unknown_file (&$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-""2colorIconTitleActive(I)"
-
-º º(H
-
-%1:
-
-¹+ ¹(>
-colorintB&$
-"com.afollestad.aesthetic.AestheticH
+¥I ¥(J
+implicit returnB+)
+'com.afollestad.aesthetic.Aesthetic$10$1

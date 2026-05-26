@@ -1,17 +1,42 @@
 
-~com.simplecity.amp_library.model.Album$Builder#albumArtist(Ljava/lang/String;)Lcom/simplecity/amp_library/model/Album$Builder;G
-=app\src\main\java\com\simplecity\amp_library\model\Album.java_ _(""1*Ì
-1`# `(2ù
-ö
-` `(2E0
-.com.simplecity.amp_library.model.Album$Builder"
-albumArtistName"__id*A
+Acom.simplecity.amp_library.model.Album$Builder#%field_initializerG
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaD D("1*≠
+1
+__unknown_file (<:
+H+ H(6
+%0java.util.ArrayList"java.util.ArrayListj
+h
+H' H(8
+%1"java.util.ArrayList#<init>()V*7
 
-__unknown_file (%
-#
-albumArtistNamejava.lang.String">
-a a(20
-.com.simplecity.amp_library.model.Album$Builder:/
-_# _(9#
-albumArtistNamejava.lang.StringB20
-.com.simplecity.amp_library.model.Album$BuilderH
+__unknown_file (
+
+%0java.util.ArrayListã
+à
+H H(9=0
+.com.simplecity.amp_library.model.Album$Builder"	
+artists"__id*7
+
+__unknown_file (
+
+%0java.util.ArrayList<:
+O) O(4
+%2java.util.ArrayList"java.util.ArrayListj
+h
+O% O(6
+%3"java.util.ArrayList#<init>()V*7
+
+__unknown_file (
+
+%2java.util.ArrayListâ
+Ü
+O O(7;0
+.com.simplecity.amp_library.model.Album$Builder"
+paths"__id*7
+
+__unknown_file (
+
+%2java.util.ArrayList" 
+	D î(
+implicit returnB20
+.com.simplecity.amp_library.model.Album$Builder

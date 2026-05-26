@@ -1,32 +1,226 @@
 
-qtest.com.androidnavigation.fragment.FragmentInfo$1#newArray(I)[Ltest/com/androidnavigation/fragment/FragmentInfo;b
-Xlibraries\navigation\src\main\java\test\com\androidnavigation\fragment\FragmentInfo.javaG G(&"startingBlock*ê
-startingBlockG& G(0}
-{
-F F(
-%1"
-__annotate*2
+<test.com.androidnavigation.fragment.FragmentInfo#hashCode()Ib
+Xlibraries\navigation\src\main\java\test\com\androidnavigation\fragment\FragmentInfo.java3 3("10*W
+26A 6(BC
+A
+6A 6(B
+%17"__id*(
 
-__unknown_file (
-java.lang.Override*)
+__unknown_file (
+
+
+%19int*
+1*É
+36/ 6(3u
+s
+6/ 6(3
+%20"__id*Z
 
-__unknown_file (
-
-sizeintK
+__unknown_file (>*<2
+0test.com.androidnavigation.fragment.FragmentInfo"
+args>
+<
+6/ 6(>
+%17"__id*#
+
+__unknown_file (
+
+%18*
+1*‹
+45 5(ej
+h
+5 5(e
+
+%13int"__calculate*
+5 5(
++*
+5 5(
+	
+%6int*
+5 5(e
+	
+%9intK
 I
-G+ G(/
-sizeint"__annotation*"
+5 5(e
+resultint"__id*(
 
-__unknown_file (
-
-%1*
-1*Ñ
-1H$ H((zx
-H H()8
-%02test.com.androidnavigation.fragment.FragmentInfo[]"2test.com.androidnavigation.fragment.FragmentInfo[]"F
-H H(*:
-8
-%02test.com.androidnavigation.fragment.FragmentInfo[]:
-G' G(/
-sizeintB64
-2test.com.androidnavigation.fragment.FragmentInfo$1H
+__unknown_file (
+
+
+%13intg
+e
+6 6(
+
+%14int"__calculate*
+6 6(
+**
+6 6(2*
+6 6(
+
+resultintu
+s
+6  6($
+%15"__id*Z
+
+__unknown_file (>*<2
+0test.com.androidnavigation.fragment.FragmentInfo"
+args[
+Y
+6  6(,
+%16"	__compare*
+6% 6('
+!=*
+6  6($
+
+%15*
+6( 6(,
+""*
+2
+3*[
+55c 5(dG
+E
+5c 5(d	
+%9int"__id*(
+
+__unknown_file (
+
+
+%11int*
+4*ò
+65@ 5(U™
+–
+5@ 5(U
+%12java.lang.String"__id*k
+
+__unknown_file (O*M2
+0test.com.androidnavigation.fragment.FragmentInfo"
+rootViewControllerTagyw
+5@ 5(`
+
+%10int"java.lang.String#hashCode()I*5
+
+__unknown_file (
+
+%12java.lang.String2
+hashCode()G
+E
+5@ 5(`	
+%9int"__id*(
+
+__unknown_file (
+
+
+%10int*
+4*Ú
+74 4(TJ
+H
+4 4(T
+resultint"__id*'
+
+__unknown_file (
+	
+%2intf
+d
+5 5(	
+%6int"__calculate*
+5 5(
+**
+5 5(2*
+5 5(
+
+resultint˜
+•
+5  5(5
+%7java.lang.String"__id*k
+
+__unknown_file (O*M2
+0test.com.androidnavigation.fragment.FragmentInfo"
+rootViewControllerTagt
+r
+5  5(=
+%8boolean"	__compare*
+56 5(8
+!=*$
+5  5(5
+
+%7java.lang.String*
+59 5(=
+""*
+5
+6*Z
+84R 4(SF
+D
+4R 4(S	
+%2int"__id*'
+
+__unknown_file (
+	
+%4int*
+7*é
+942 4(D”
+‘
+42 4(D
+%5java.lang.Class"__id*h
+
+__unknown_file (L*J2
+0test.com.androidnavigation.fragment.FragmentInfo"
+rootViewControllervt
+42 4(O	
+%3int"java.lang.Object#hashCode()I*3
+
+__unknown_file (
+
+%5java.lang.Class2
+hashCode()F
+D
+42 4(O	
+%2int"__id*'
+
+__unknown_file (
+	
+%3int*
+7*¢
+104 4('”
+‘
+4 4('
+%0java.lang.Class"__id*h
+
+__unknown_file (L*J2
+0test.com.androidnavigation.fragment.FragmentInfo"
+rootViewControllers
+q
+4 4(/
+%1boolean"	__compare*
+4( 4(*
+!=*#
+4 4('
+
+%0java.lang.Class*
+4+ 4(/
+""*
+8
+9*Ö
+16 6(Cb
+`
+6 6(C
+%21"__calculate*
+6 6(
++*
+6 6(
+
+
+%14int*
+6 6(C
+
+%17F
+D
+6 6(C
+resultint"__id*#
+
+__unknown_file (
+
+%21"
+7 7(
+
+resultintB42
+0test.com.androidnavigation.fragment.FragmentInfoHX

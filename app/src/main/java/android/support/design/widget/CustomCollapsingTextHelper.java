@@ -304,8 +304,8 @@ public final class CustomCollapsingTextHelper {
             if (family != null) {
                 return Typeface.create(family, Typeface.NORMAL);
             }
-        } catch (Exception e) {
-            throw new RuntimeException("Unable to read font family typeface: " + resId);
+        } catch (RuntimeException e) {
+            throw new RuntimeException("Unable to read font family typeface: " + resId, e);
         } finally {
             a.recycle();
         }

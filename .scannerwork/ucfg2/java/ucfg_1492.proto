@@ -1,7 +1,13 @@
 
-Hcom.simplecity.amp_library.ui.modelviews.SearchHeaderView#getViewType()IZ
-Papp\src\main\java\com\simplecity\amp_library\ui\modelviews\SearchHeaderView.java ("1*!
-1 ("
- (
-""B=;
-9com.simplecity.amp_library.ui.modelviews.SearchHeaderViewHX
+Mcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityMedium#<init>()Vd
+Zapp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetConfigureActivityMedium.java (*"startingBlock*÷
+startingBlock (ù
+ö
+ (
+%0"%BaseWidgetConfigureActivity#<init>()V*c
+
+__unknown_file (GE
+Ccom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityMedium"
+ (
+implicit returnBGE
+Ccom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityMedium

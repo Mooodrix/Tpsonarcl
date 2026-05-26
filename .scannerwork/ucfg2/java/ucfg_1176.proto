@@ -1,38 +1,7 @@
 
-Ocom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter#%field_initializert
-jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.java ("1*ž
-1
-__unknown_file (ˆ
-…
- ()Q>
-<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"
-enableLogging"__id* 
-
-__unknown_file (2
-Œ
-  (1V>
-<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"
-setItemsDisposable"__id*"
-
-__unknown_file (
-""<:
-%' %(2
-%0java.util.ArrayList"java.util.ArrayListj
-h
-%# %(4
-%1"java.util.ArrayList#<init>()V*7
-
-__unknown_file (
-
-%0java.util.ArrayList—
-”
-% %(5I>
-<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"
-items"__id*7
-
-__unknown_file (
-
-%0java.util.ArrayList"
- œ(
-implicit returnB@>
-<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter
+hcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLarge#getLayoutIdString()Ljava/lang/String;c
+Yapp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetConfigureActivityLarge.java ("1*!
+1 (""
+ (7
+""BFD
+Bcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLarge

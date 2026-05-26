@@ -1,154 +1,106 @@
 
-Mcom.simplecity.amp_library.model.Song#getRemoteArtworkUrl()Ljava/lang/String;H
-<app\src\main\java\com\simplecity\amp_library\model\Song.javaË Ë(%"8*æ
+Jcom.simplecity.amp_library.model.Song#getFileSizeLabel()Ljava/lang/String;H
+<app\src\main\java\com\simplecity\amp_library\model\Song.java£ £(""4*µ
 2
-Í Ï(_É
-Ä
+¶% ¶()}
+{
 
-Í Ï(_
-%11java.lang.String"__concat*&
+¶% ¶()
+%3java.lang.String"__id*O
+
+__unknown_file (3*1'
+%com.simplecity.amp_library.model.Song"
+path0.
 
-Í Ï(
+¶  ¶($
+%4java.io.File"java.io.Fileß
+§
+
+¶ ¶(*
+%5"(java.io.File#<init>(Ljava/lang/String;)V*0
+
+__unknown_file (
+
+%4java.io.File*4
+
+__unknown_file (
 
-%6java.lang.String*'
+%3java.lang.String\
+Z
 
-Ï" Ï(_
-
-%10java.lang.String"'
+¶ ¶(+
+filejava.io.File"__id*0
+
+__unknown_file (
+
+%4java.io.Filepn
 
-Í Ï(`
-
-%11java.lang.String*¥
+ß@ ß(M
+
+%6long"java.io.File#length()J*2
+
+__unknown_file (
+
+filejava.io.File2length()t
+r
+
+ß ß(N:'
+%com.simplecity.amp_library.model.Song"
+fileSizeLabel"__id*"
+
+__unknown_file (
+""*
+1*ñ
 3
-Ï" Ï(_ù
-ö
+• •(}
+{
 
-Ï" Ï(_
-%10java.lang.String"Rjava.net.URLEncoder#encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;*3
+•# •('
+%2java.lang.String"__id*O
 
-__unknown_file ("
-java.net.URLEncoder*4
-
-__unknown_file (
-
-%7java.lang.String*4
-
-__unknown_file (
-
-%9java.lang.String*
-2*∑
+__unknown_file (3*1'
+%com.simplecity.amp_library.model.Song"
+path*
+2
+1*ü
 4
-Ï? Ï(^†ù
+§ §(á
+Ñ
 
-Ï? Ï(^
-%9java.lang.String"1java.nio.charset.Charset#name()Ljava/lang/String;*<
+§ §(
+%0java.lang.String"__id*X
 
-__unknown_file ( 
-
-%8java.nio.charset.Charset2name()*
-3*ı
-5
-Í Î(fÄ
-~
+__unknown_file (<*:'
+%com.simplecity.amp_library.model.Song"
+fileSizeLabel|
+z
 
-Í Î(f
-%5java.lang.String"__concat*&
+§ §(!
+%1boolean"	__compare*
 
-Í Î( 
+§ §(
+==*&
+
+§ §(
 
-%0java.lang.String*&
+%0java.lang.String*
 
-Î# Î(f
+§ §(!
+""*
+3
+1*¡
+1
+™ ™(á
+Ñ
+
+™ ™(
+%7java.lang.String"__id*X
+
+__unknown_file (<*:'
+%com.simplecity.amp_library.model.Song"
+fileSizeLabel"&
+
+™ ™(
 
-%4java.lang.Strings
-q
-
-Í Ï(
-%6java.lang.String"__concat*&
-
-Í Î(f
-
-%5java.lang.String*
-
-Ï Ï(	
-&album=É
-Ä
-
-Ï4 Ï(=
-%7java.lang.String"__id*T
-
-__unknown_file (8*6'
-%com.simplecity.amp_library.model.Song"
-	albumName‡
-›
-
-Ï? Ï(W
-%8java.nio.charset.Charset"Njava.nio.charset.Charset#forName(Ljava/lang/String;)Ljava/nio/charset/Charset;*8
-
-__unknown_file ("
-java.nio.charset.Charset*%
-
-__unknown_file (	
-UTF-8*
-4*≥
-6
-Î# Î(fú
-ô
-
-Î# Î(f
-%4java.lang.String"Rjava.net.URLEncoder#encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;*3
-
-__unknown_file ("
-java.net.URLEncoder*4
-
-__unknown_file (
-
-%1java.lang.String*4
-
-__unknown_file (
-
-%3java.lang.String*
-5*∑
-7
-ÎF Î(e†ù
-
-ÎF Î(e
-%3java.lang.String"1java.nio.charset.Charset#name()Ljava/lang/String;*<
-
-__unknown_file ( 
-
-%2java.nio.charset.Charset2name()*
-6*ú
-8
-Í Í(Jñ
-ì
-
-Í Î( 
-%0java.lang.String"__concat*G
-
-Í Í(J97
-5https://artwork.shuttlemusicplayer.app/api/v1/artwork*
-
-Î Î( 
-
-?artist=â
-Ü
-
-Î5 Î(D
-%1java.lang.String"__id*Z
-
-__unknown_file (>*<'
-%com.simplecity.amp_library.model.Song"
-albumArtistName‡
-›
-
-ÎF Î(^
-%2java.nio.charset.Charset"Njava.nio.charset.Charset#forName(Ljava/lang/String;)Ljava/nio/charset/Charset;*8
-
-__unknown_file ("
-java.nio.charset.Charset*%
-
-__unknown_file (	
-UTF-8*
-7B)'
+%7java.lang.StringB)'
 %com.simplecity.amp_library.model.SongH

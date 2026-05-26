@@ -1,15 +1,64 @@
 
-3com.afollestad.aesthetic.ColorIsDarkState#isDark()ZZ
-Plibraries\aesthetic\src\main\java\com\afollestad\aesthetic\ColorIsDarkState.java( (("1*§
-1) )(x
-v
-) )(
-%0boolean"__id*U
+Ñcom.afollestad.aesthetic.ColorIsDarkState$1#apply(Ljava/lang/Integer;Ljava/lang/Boolean;)Lcom/afollestad/aesthetic/ColorIsDarkState;Z
+Plibraries\aesthetic\src\main\java\com\afollestad\aesthetic\ColorIsDarkState.java (#"startingBlock*Ä
+startingBlock# (Fè
+å
+ (
+%1"
+__annotate*2
 
-__unknown_file (9*7+
-)com.afollestad.aesthetic.ColorIsDarkState"
-isDark"
-) )(
-
-%0booleanB-+
-)com.afollestad.aesthetic.ColorIsDarkStateHX
+__unknown_file (
+java.lang.Override*:
+
+__unknown_file (
+
+integerjava.lang.Integer\
+Z
+, (3
+integerjava.lang.Integer"__annotation*"
+
+__unknown_file (
+
+%1ê
+ç
+ (
+%2"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*;
+
+__unknown_file (
+
+aBooleanjava.lang.Boolean]
+[
+= (E
+aBooleanjava.lang.Boolean"__annotation*"
+
+__unknown_file (
+
+%2*
+1*≤
+1 („
+‡
+ (9/
+%0)com.afollestad.aesthetic.ColorIsDarkState"_com.afollestad.aesthetic.ColorIsDarkState#create(IZ)Lcom/afollestad/aesthetic/ColorIsDarkState;*I
+
+__unknown_file (-"+
+)com.afollestad.aesthetic.ColorIsDarkState*:
+
+__unknown_file (
+
+integerjava.lang.Integer*;
+
+__unknown_file (
+
+aBooleanjava.lang.Boolean"=
+ (:1
+/
+%0)com.afollestad.aesthetic.ColorIsDarkState:(
+$ (4
+integerjava.lang.Integer:)
+5 (E
+aBooleanjava.lang.BooleanB/-
++com.afollestad.aesthetic.ColorIsDarkState$1H

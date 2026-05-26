@@ -1,21 +1,21 @@
 
- com.simplecity.amp_library.ui.screens.tagger.TaggerTask#listener(Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask$TagCompletionListener;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
-Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaú ú("1*¡
+écom.simplecity.amp_library.ui.screens.tagger.TaggerTask#discTotal(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
+Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javaë ë("1*Å
 1
-ù% ù(-‰
-·
+í í(*§
+°
 
-ù ù(-T9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-tagCompletionListener"__id*w
+í í(*L9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
+discTotalText"__id*?
 
-__unknown_file ([
-Y
-listenerMcom.simplecity.amp_library.ui.screens.tagger.TaggerTask$TagCompletionListener"I
+__unknown_file (#
+!
+discTotalTextjava.lang.String"I
 
-û û(;9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:g
+ì ì(;9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:/
 
-ú ú(=Y
-listenerMcom.simplecity.amp_library.ui.screens.tagger.TaggerTask$TagCompletionListenerB;9
+ë  ë(4!
+discTotalTextjava.lang.StringB;9
 7com.simplecity.amp_library.ui.screens.tagger.TaggerTaskH

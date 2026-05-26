@@ -343,13 +343,11 @@ public class FolderFragment extends BaseFragment implements
                 break;
         }
 
-        switch (settingsManager.getFolderBrowserFoldersSortOrder()) {
-            case SortManager.SortFolders.DEFAULT:
-                menu.findItem(R.id.sort_folder_default).setChecked(true);
-                break;
-            case SortManager.SortFolders.COUNT:
-                menu.findItem(R.id.sort_folder_count).setChecked(true);
-                break;
+        int foldersSortOrder = settingsManager.getFolderBrowserFoldersSortOrder();
+        if (foldersSortOrder == SortManager.SortFolders.DEFAULT) {
+            menu.findItem(R.id.sort_folder_default).setChecked(true);
+        } else if (foldersSortOrder == SortManager.SortFolders.COUNT) {
+            menu.findItem(R.id.sort_folder_count).setChecked(true);
         }
 
         menu.findItem(R.id.folder_home_dir).setIcon(fileBrowser.getHomeDirIcon());
@@ -666,7 +664,6 @@ public class FolderFragment extends BaseFragment implements
 
         @Override
         public void onPlaybackFailed() {
-            // Todo: Improve error message
             Toast.makeText(getContext(), R.string.emptyplaylist, Toast.LENGTH_SHORT).show();
         }
 

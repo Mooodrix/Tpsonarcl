@@ -1,12 +1,12 @@
 
-Ucom.afollestad.aesthetic.Aesthetic#colorAccent(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaé é("startingBlock*‡
+Ycom.afollestad.aesthetic.Aesthetic#colorPrimaryRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÉ É(""startingBlock*‡
 startingBlock
-é é(3y
+É" É(7y
 w
 
-è è(
-%5"
+È È(
+%2"
 __annotate*+
 
 __unknown_file (
@@ -17,94 +17,54 @@ __annotate*+
 colorintv
 t
 
-é é((
-%6"
+É# É(,
+%3"
 __annotate*(
 
 __unknown_file (
 
-ColorInt**
+ColorRes**
 
 __unknown_file (
 
 colorintr
 p
 
-é- é(2
+É1 É(6
 colorint"__annotation*"
 
 __unknown_file (
 
-%5*"
+%2*"
 
 __unknown_file (
 
-%6*
-1*‹
+%3*
+1*û
 1
-ê ê(]
-[
-
-ê ê(/
-%0java.lang.String"__id*/
-
-__unknown_file (
-accent_color_%sk
+Ê Ê(k
 i
 
-ê5 ê(<
-%1"__id*O
+Ê/ Ê(6
+%0"__id*O
 
 __unknown_file (3*1$
 "com.afollestad.aesthetic.Aesthetic"	
-contextÂ
-¿
+contextæã
 
-ê1 ê(=
-%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
+Ê Ê(?
+%1"Vcom.afollestad.aesthetic.Aesthetic#colorPrimary(I)Lcom/afollestad/aesthetic/Aesthetic;*B
 
-__unknown_file (&"$
+__unknown_file (&$
 "com.afollestad.aesthetic.Aesthetic*"
 
-__unknown_file (
+__unknown_file (
+""2colorPrimary(I)"
+
+Ê Ê(@
 
-%1ó
-ð
+%1:
 
-ê ê(>
-%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
-
-__unknown_file ("
-java.lang.String*4
-
-__unknown_file (
-
-%0java.lang.String*"
-
-__unknown_file (
-
-%2Q
-O
-
-ê ê(?
-keyjava.lang.String"__id*"
-
-__unknown_file (
-
-%3j
-h
-
-ë ë(
-
-%4"__id*N
-
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editor"4
-
-ì ì(&$
-"com.afollestad.aesthetic.Aesthetic:
-
-é é(2
+É# É(6
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

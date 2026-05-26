@@ -74,9 +74,6 @@ public class MainActivity extends BaseActivity implements
     Repository.SongsRepository songsRepository;
 
     @Inject
-    AnalyticsManager analyticsManager;
-
-    @Inject
     SettingsManager settingsManager;
 
     @Override
@@ -221,17 +218,13 @@ public class MainActivity extends BaseActivity implements
             if (id >= 0) {
                 Query query = Playlist.getQuery();
                 query.uri = ContentUris.withAppendedId(query.uri, id);
-                SqlBriteUtils.createSingle(this, (cursor) -> new Playlist(this, cursor), query, null)
+                SqlBriteUtils.createSingle(this, cursor -> new Playlist(this, cursor), query, null)
                         .subscribeOn(Schedulers.io())
                         .observeOn(AndroidSchedulers.mainThread())
                         .subscribe(
                                 playlist -> {
                                     mediaManager.playAll(songsRepository.getSongs(playlist).first(new ArrayList<>()),
-                                            () -> {
-                                                // Todo: Show playback failure toast
-                                                return Unit.INSTANCE;
-                                            });
-                                    // Make sure to process intent only once
+                                            () -> Unit.INSTANCE);
                                     setIntent(new Intent());
                                 },
                                 error -> LogUtils.logException(TAG, "Error handling playback request", error)

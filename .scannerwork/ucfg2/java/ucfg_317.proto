@@ -1,9 +1,60 @@
 
-Ycom.simplecity.amp_library.ui.widgets.BaseWidgetConfigureActivity#key()Ljava/lang/String;d
-Xapp\src\main\java\com\simplecity\amp_library\ui\widgets\BaseWidgetConfigureActivity.java∏ ∏("1*2
-1
-π π( "!
+|com.simplecity.amp_library.ui.widgets.BaseWidgetConfigureActivity$WidgetPagerAdapter#getPageTitle(I)Ljava/lang/CharSequence;d
+Xapp\src\main\java\com\simplecity\amp_library\ui\widgets\BaseWidgetConfigureActivity.java• •(("startingBlock*˙
+startingBlock
+•( •(6Ñ
+Å
 
-π π(!
-widget_activityBEC
-Acom.simplecity.amp_library.ui.widgets.BaseWidgetConfigureActivityH
+§ §(
+%2"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*-
+
+__unknown_file (
+
+positionintQ
+O
+
+•- •(5
+positionint"__annotation*"
+
+__unknown_file (
+
+%2*
+1*ë
+1
+¶ ¶(p
+n
+
+¶  ¶(,	
+%0int"__calculate*
+
+¶) ¶(*
++*
+
+¶  ¶((
+
+positionint*
+
+¶+ ¶(,2f
+d
+
+¶ ¶(-
+%1java.lang.String"__concat*
+
+¶ ¶(	
+Layout *
+
+¶ ¶(-
+	
+%0int"&
+
+¶ ¶(.
+
+%1java.lang.String:
+
+•) •(5
+positionintBXV
+Tcom.simplecity.amp_library.ui.widgets.BaseWidgetConfigureActivity$WidgetPagerAdapterH

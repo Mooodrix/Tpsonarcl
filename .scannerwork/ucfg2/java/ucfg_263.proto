@@ -1,13 +1,32 @@
 
-<test.com.androidnavigation.fragment.FragmentInfo$1#<init>()Vb
-Xlibraries\navigation\src\main\java\test\com\androidnavigation\fragment\FragmentInfo.java@T @(U"startingBlock*µ
-startingBlock@T @(Uy
-w
-@T @(U
-%0"Creator#<init>()V*R
+qtest.com.androidnavigation.fragment.FragmentInfo$1#newArray(I)[Ltest/com/androidnavigation/fragment/FragmentInfo;b
+Xlibraries\navigation\src\main\java\test\com\androidnavigation\fragment\FragmentInfo.javaG G(&"startingBlock*ê
+startingBlockG& G(0}
+{
+F F(
+%1"
+__annotate*2
 
-__unknown_file (64
-2test.com.androidnavigation.fragment.FragmentInfo$1"
-@T @(U
-implicit returnB64
-2test.com.androidnavigation.fragment.FragmentInfo$1
+__unknown_file (
+java.lang.Override*)
+
+__unknown_file (
+
+sizeintK
+I
+G+ G(/
+sizeint"__annotation*"
+
+__unknown_file (
+
+%1*
+1*Ñ
+1H$ H((zx
+H H()8
+%02test.com.androidnavigation.fragment.FragmentInfo[]"2test.com.androidnavigation.fragment.FragmentInfo[]"F
+H H(*:
+8
+%02test.com.androidnavigation.fragment.FragmentInfo[]:
+G' G(/
+sizeintB64
+2test.com.androidnavigation.fragment.FragmentInfo$1H

@@ -1,25 +1,38 @@
 
-Jcom.simplecity.amp_library.ui.screens.tagger.TaggerTask#%field_initializerX
-Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.java ("1*Ä
-1
-__unknown_file (<:
-*' *(2
-%0java.util.ArrayList"java.util.ArrayListj
-h
-*# *(4
-%1"java.util.ArrayList#<init>()V*7
+;com.simplecity.amp_library.ui.views.PlayPauseView#isPlay()ZR
+Happ\src\main\java\com\simplecity\amp_library\ui\views\PlayPauseView.java} }("3*ç
+2~# ~(+y
+w
+~# ~(+
+%2"__id*_
 
-__unknown_file (
-
-%0java.util.ArrayListñ
-ì
-* *(5H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	tempFiles"__id*7
+__unknown_file (C*A3
+1com.simplecity.amp_library.ui.views.PlayPauseView"
+
+drawable*
+1*Î
+3~ ~(y
+w
+~ ~(
+%0"__id*_
 
-__unknown_file (
-
-%0java.util.ArrayList"
- ß(
-implicit returnB;9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask
+__unknown_file (C*A3
+1com.simplecity.amp_library.ui.views.PlayPauseView"
+
+drawableY
+W
+~ ~(
+%1"	__compare*
+~ ~(
+!=*
+~ ~(
+
+%0*
+~ ~(
+""*
+2
+1*!
+1~ ~(5"
+~ ~(5
+""B53
+1com.simplecity.amp_library.ui.views.PlayPauseViewHX

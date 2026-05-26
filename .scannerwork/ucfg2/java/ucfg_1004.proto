@@ -1,15 +1,106 @@
 
-Rcom.simplecity.amp_library.sql.legacy.WhitelistFolder#toString()Ljava/lang/String;V
-Lapp\src\main\java\com\simplecity\amp_library\sql\legacy\WhitelistFolder.java" "("1*Ä
-1# #(Ž
-‹
-# #(
-%0java.lang.String"__id*a
+/com.afollestad.aesthetic.Util#isColorLight(II)ZP
+Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.javaå å("startingBlock*ì
+2
+è è(»
+¸
+
+è é(
+%1boolean".com.afollestad.aesthetic.Util#isColorLight(I)Z*=
 
-__unknown_file (E*C7
-5com.simplecity.amp_library.sql.legacy.WhitelistFolder"
-folder"$
-# #(
-
-%0java.lang.StringB97
-5com.simplecity.amp_library.sql.legacy.WhitelistFolderH
+__unknown_file (!"
+com.afollestad.aesthetic.Util*,
+
+__unknown_file (
+
+bgColorint"
+
+è é(
+
+%1boolean*x
+3
+æ æ(_
+]
+
+æ ç(
+%0"	__compare*
+
+ç ç(	
+<*
+
+æ æ(
+""*
+
+ç
+ ç(2€*
+2
+1*´
+startingBlock
+å å(Iv
+t
+
+å å('
+%3"
+__annotate*(
+
+__unknown_file (
+
+ColorInt**
+
+__unknown_file (
+
+colorintN
+L
+
+å, å(1
+colorint"__annotation*"
+
+__unknown_file (
+
+%3x
+v
+
+å3 å(<
+%4"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*,
+
+__unknown_file (
+
+bgColorintP
+N
+
+åA å(H
+bgColorint"__annotation*"
+
+__unknown_file (
+
+%4*
+3*ê
+1
+ë ë(¹
+¶
+
+ë ë(
+%2boolean".com.afollestad.aesthetic.Util#isColorLight(I)Z*=
+
+__unknown_file (!"
+com.afollestad.aesthetic.Util**
+
+__unknown_file (
+
+colorint"
+
+ë ë(
+
+%2boolean:
+
+å å(2
+colorint:
+
+å3 å(H
+bgColorintB!"
+com.afollestad.aesthetic.UtilX

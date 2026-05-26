@@ -1,241 +1,24 @@
 
-xcom.simplecity.amp_library.ui.screens.tagger.TaggerTask#build()Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
-Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.java° °("1*≥#
+ãcom.simplecity.amp_library.ui.screens.tagger.TaggerTask#lyrics(Ljava/lang/String;)Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask;Z
+Napp\src\main\java\com\simplecity\amp_library\ui\screens\tagger\TaggerTask.javañ ñ("1*˚
 1
-¢ ¢(0å
-â
+ó ó($û
+õ
 
-¢ ¢(0
-%0"__id*o
-
-__unknown_file (S*Q9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-applicationContextå
-â
-
-¢2 ¢(;
-%1boolean"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	showAlbumå
-â
-
-¢= ¢(F
-%2boolean"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	showTrackè
-å
-
-¢H ¢(M
-%3java.util.List"__id*b
-
-__unknown_file (F*D9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-pathsá
-Ñ
-
-¢O ¢(\
-%4"__id*j
-
-__unknown_file (N*L9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-documentFilesï
-í
-
-¢^ ¢(g
-%5java.lang.String"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	titleTextï
-í
-
-£ £(
-%6java.lang.String"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	albumTextñ
-ì
-
-£ £(%
-%7java.lang.String"__id*g
-
-__unknown_file (K*I9
+ó ó($I9
 7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
 
-artistTextõ
-ò
+lyricsText"__id*<
+
+__unknown_file ( 
+
 
-£' £(6
-%8java.lang.String"__id*l
-
-__unknown_file (P*N9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-albumArtistTextî
-ë
+lyricsTextjava.lang.String"I
 
-£8 £(@
-%9java.lang.String"__id*e
-
-__unknown_file (I*G9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
+ò ò(;9
+7com.simplecity.amp_library.ui.screens.tagger.TaggerTask:,
 
-yearTextñ
-ì
+ñ ñ(.
 
-£B £(K
-%10java.lang.String"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	trackTextõ
-ò
-
-£M £([
-%11java.lang.String"__id*k
-
-__unknown_file (O*M9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-trackTotalTextï
-í
-
-§ §(
-%12java.lang.String"__id*e
-
-__unknown_file (I*G9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-
-discTextö
-ó
-
-§ §('
-%13java.lang.String"__id*j
-
-__unknown_file (N*L9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-discTotalTextó
-î
-
-§) §(3
-%14java.lang.String"__id*g
-
-__unknown_file (K*I9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-
-lyricsTextò
-ï
-
-§5 §(@
-%15java.lang.String"__id*h
-
-__unknown_file (L*J9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-commentTextñ
-ì
-
-§B §(K
-%16java.lang.String"__id*f
-
-__unknown_file (J*H9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-	genreTextﬂ
-‹
-
-• •(%T
-%17Mcom.simplecity.amp_library.ui.screens.tagger.TaggerTask$TagCompletionListener"__id*r
-
-__unknown_file (V*T9
-7com.simplecity.amp_library.ui.screens.tagger.TaggerTask"
-tagCompletionListeneràÖ
-
-¢ ¢(>
-%187com.simplecity.amp_library.ui.screens.tagger.TaggerTask"7com.simplecity.amp_library.ui.screens.tagger.TaggerTask„
-‡
-
-¢ •(&
-%19"ìcom.simplecity.amp_library.ui.screens.tagger.TaggerTask#<init>(LContext;ZZLjava/util/List;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/simplecity/amp_library/ui/screens/tagger/TaggerTask$TagCompletionListener;)V*\
-
-__unknown_file (@
->
-%187com.simplecity.amp_library.ui.screens.tagger.TaggerTask*"
-
-__unknown_file (
-
-%0*+
-
-__unknown_file (
-
-%1boolean*+
-
-__unknown_file (
-
-%2boolean*2
-
-__unknown_file (
-
-%3java.util.List*"
-
-__unknown_file (
-
-%4*4
-
-__unknown_file (
-
-%5java.lang.String*4
-
-__unknown_file (
-
-%6java.lang.String*4
-
-__unknown_file (
-
-%7java.lang.String*4
-
-__unknown_file (
-
-%8java.lang.String*4
-
-__unknown_file (
-
-%9java.lang.String*5
-
-__unknown_file (
-
-%10java.lang.String*5
-
-__unknown_file (
-
-%11java.lang.String*5
-
-__unknown_file (
-
-%12java.lang.String*5
-
-__unknown_file (
-
-%13java.lang.String*5
-
-__unknown_file (
-
-%14java.lang.String*5
-
-__unknown_file (
-
-%15java.lang.String*5
-
-__unknown_file (
-
-%16java.lang.String*r
-
-__unknown_file (V
-T
-%17Mcom.simplecity.amp_library.ui.screens.tagger.TaggerTask$TagCompletionListener"N
-
-¢ •('@
->
-%187com.simplecity.amp_library.ui.screens.tagger.TaggerTaskB;9
+lyricsTextjava.lang.StringB;9
 7com.simplecity.amp_library.ui.screens.tagger.TaggerTaskH

@@ -1,11 +1,11 @@
 
-\com.afollestad.aesthetic.Aesthetic#textColorSecondary(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaè è(%"startingBlock*á
+Xcom.afollestad.aesthetic.Aesthetic#colorAccentRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java (!"startingBlock*á
 startingBlock
-è% è(:y
+! (6y
 w
 
-é é(
+Ô Ô(
 %2"
 __annotate*+
 
@@ -17,20 +17,20 @@ __annotate*+
 colorintv
 t
 
-è& è(/
+" (+
 %3"
 __annotate*(
 
 __unknown_file (
 
-ColorInt**
+ColorRes**
 
 __unknown_file (
 
 colorintr
 p
 
-è4 è(9
+0 (5
 colorint"__annotation*"
 
 __unknown_file (
@@ -40,30 +40,31 @@ p
 __unknown_file (
 
 %3*
-1*è
+1*˘
 1
-ê ê(
-j
-h
+Ò Ò(k
+i
 
-ê ê(
-
-%0"__id*N
+Ò. Ò(5
+%0"__id*O
 
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editor\
-Z
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+context‰·
 
-ê ê(*
-%1java.lang.String"__id*.
+Ò Ò(>
+%1"Ucom.afollestad.aesthetic.Aesthetic#colorAccent(I)Lcom/afollestad/aesthetic/Aesthetic;*B
 
-__unknown_file (
-secondary_text"4
+__unknown_file (&$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+""2colorAccent(I)"
 
-ë ë(&$
-"com.afollestad.aesthetic.Aesthetic:
+Ò Ò(?
+
+%1:
 
-è& è(9
+" (5
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

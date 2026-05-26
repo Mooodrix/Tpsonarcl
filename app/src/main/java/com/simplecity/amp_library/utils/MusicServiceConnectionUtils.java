@@ -61,7 +61,7 @@ public class MusicServiceConnectionUtils {
 
         @Override
         public void onServiceConnected(final ComponentName className, final IBinder service) {
-            serviceBinder = (LocalBinder) service;
+            MusicServiceConnectionUtils.serviceBinder = (LocalBinder) service;
 
             if (callback != null) {
                 callback.onServiceConnected(className, service);
@@ -73,7 +73,7 @@ public class MusicServiceConnectionUtils {
             if (callback != null) {
                 callback.onServiceDisconnected(className);
             }
-            serviceBinder = null;
+            MusicServiceConnectionUtils.serviceBinder = null;
         }
     }
 

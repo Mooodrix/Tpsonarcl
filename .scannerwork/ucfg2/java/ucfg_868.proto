@@ -1,16 +1,110 @@
 
-/com.afollestad.aesthetic.Aesthetic$10#<init>()VU
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaø? ø(@"startingBlock*¯
+Xcom.afollestad.aesthetic.Aesthetic#colorStatusBar(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaŞ Ş(!"startingBlock*‡
 startingBlock
-ø? ø(@o
-m
+Ş! Ş(6y
+w
 
-ø? ø(@
-%0"Function#<init>()V*E
+İ İ(
+%5"
+__annotate*+
 
-__unknown_file ()'
-%com.afollestad.aesthetic.Aesthetic$10"!
+__unknown_file (
+CheckResult**
+
+__unknown_file (
+
+colorintv
+t
 
-ø? ø(@
-implicit returnB)'
-%com.afollestad.aesthetic.Aesthetic$10
+Ş" Ş(+
+%6"
+__annotate*(
+
+__unknown_file (
+
+ColorInt**
+
+__unknown_file (
+
+colorintr
+p
+
+Ş0 Ş(5
+colorint"__annotation*"
+
+__unknown_file (
+
+%5*"
+
+__unknown_file (
+
+%6*
+1*
+1
+ß ß(a
+_
+
+ß ß(3
+%0java.lang.String"__id*3
+
+__unknown_file (
+status_bar_color_%sk
+i
+
+ß9 ß(@
+%1"__id*O
+
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+contextÂ
+¿
+
+ß5 ß(A
+%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
+
+__unknown_file (&"$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+
+%1ó
+ğ
+
+ß ß(B
+%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String*"
+
+__unknown_file (
+
+%2Q
+O
+
+ß ß(C
+keyjava.lang.String"__id*"
+
+__unknown_file (
+
+%3j
+h
+
+à à(
+
+%4"__id*N
+
+__unknown_file (2*0$
+"com.afollestad.aesthetic.Aesthetic"
+editor"4
+
+á á(&$
+"com.afollestad.aesthetic.Aesthetic:
+
+Ş" Ş(5
+colorintB&$
+"com.afollestad.aesthetic.AestheticH

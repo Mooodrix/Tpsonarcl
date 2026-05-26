@@ -49,8 +49,6 @@ class MediaSessionManager {
 
     private PlaybackManager playbackManager;
 
-    private PlaybackSettingsManager playbackSettingsManager;
-
     private SettingsManager settingsManager;
 
     private CompositeDisposable disposables = new CompositeDisposable();
@@ -63,7 +61,7 @@ class MediaSessionManager {
             Context context,
             QueueManager queueManager,
             PlaybackManager playbackManager,
-            PlaybackSettingsManager playbackSettingsManager,
+            final PlaybackSettingsManager playbackSettingsManager,
             SettingsManager settingsManager,
             Repository.SongsRepository songsRepository,
             Repository.AlbumsRepository albumsRepository,
@@ -75,7 +73,6 @@ class MediaSessionManager {
         this.queueManager = queueManager;
         this.playbackManager = playbackManager;
         this.settingsManager = settingsManager;
-        this.playbackSettingsManager = playbackSettingsManager;
 
         mediaIdHelper = new MediaIdHelper((ShuttleApplication) context.getApplicationContext(), songsRepository, albumsRepository, albumArtistsRepository, genresRepository, playlistsRepository);
 

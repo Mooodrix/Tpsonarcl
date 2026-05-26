@@ -1,6 +1,6 @@
 ê
 Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#<init>()V|
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt* ã("0*‚
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt* è("0*‚
 0* *(-°
 û
 , ,(2
@@ -238,150 +238,146 @@ J
 implicit return:'
 8 8(+
 contextjava.lang.ObjectBNL
-Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogHù
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH„
 kcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;}
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt= =("0*•
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt= =("0*Î
 0= =(S
 Q
-?& ?([
+>& >([
 %0java.util.List"__id*)
 
 __unknown_file (
 	<unknown>d
 b
-? ?([
+> >([
 
 songsToAddjava.util.List"__id*2
 
 __unknown_file (
 
-%0java.util.List]
-[
-A B(]
+%0java.util.ListÈ
+Ê
+? ?(.
+%1java.lang.Object"fcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#inflatePlaylistView()LView;*Z
+? ?(.NL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogX
+V
+? ?(.
 
-customViewjava.lang.Object"__id*)
-
-__unknown_file (
-	<unknown>[
+customViewjava.lang.Object"__id*$
+? ?(.
+
+%1java.lang.Object[
 Y
-C C(G
+@ @(G
 editTextjava.lang.Object"__id*)
 
 __unknown_file (
-	<unknown>ı
-Ú
-E E(
-%1java.lang.Object"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#getDisposable()Lerror/NonExistentClass;*Z
-E E(NL
-Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog\
-Z
-T T(
-activityjava.lang.Object"__id**
-T T(
+	<unknown>ô
+ñ
+A A()
+%2kotlin.Unit"ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#bindDefaultPlaylistName(LEditText;)V*Z
+A A()NL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog**
+A  A((
 
-activityjava.lang.Object[
-Y
-	V ï(*
-builderjava.lang.Object"__id*)
-
-__unknown_file (
-	<unknown>[
-Y
+editTextjava.lang.Object™
+ß
+B B(S
+%3java.lang.Object"†com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#createPlaylistDialogBuilder(LView;LEditText;Ljava/util/List;)LMaterialDialog.Builder;*Z
+B B(SNL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog*,
+B2 B(< 
+
 
-ó ó($
+customViewjava.lang.Object**
+B> B(F
+
+editTextjava.lang.Object**
+BH B(R
+
+
+songsToAddjava.util.ListU
+S
+B B(S
+builderjava.lang.Object"__id*$
+B B(S
+
+%3java.lang.ObjectY
+W
+C C($
 dialogjava.lang.Object"__id*)
 
 __unknown_file (
-	<unknown>˝˙
-
-ô ø(	x
-%2rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0û
-õ
-
-ô ø(	
-%3"|com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#<init>()V*à
-
-ô ø(	z
+	<unknown>˚¯
+E j(	x
+%4rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0ö
+ó
+E j(	
+%5"|com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#<init>()V*Ü
+E j(	z
 x
-%2rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0¡
-æ
-
-ô ø(	
-textWatcherjava.lang.Object"__id*à
-
-ô ø(	z
+%4rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0Ω
+∫
+E j(	
+textWatcherjava.lang.Object"__id*Ü
+E j(	z
 x
-%2rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0"*
-
-√ √(
+%4rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0"(
+n n(
 
 dialogjava.lang.Object:2
 =  =(;&
 savedInstanceStatejava.lang.ObjectBNL
-Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH¿
-|com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#<init>()V
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktô ø(	"0*@
-0
-ô# ô(."/
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogHº
+|com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#<init>()V}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktE j(	"0*>
+0E# E(."/
 
 __unknown_file (
 implicit returnBvt
-rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0H`‰
-¢com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#beforeTextChanged(Ljava/lang/CharSequence;III)V
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktö ö(*"0*@
-0
-ö ö("/
+rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0H`ÿ
+¢com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#beforeTextChanged(Ljava/lang/CharSequence;III)V}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktF F(*"0*>
+0F F("/
 
 __unknown_file (
-implicit return:)
-
-ö+ ö(:
-sjava.lang.CharSequence:
-
-ö< ö(F
-startint:
-
-öH ö(R
-countint:
-
-öT ö(^
+implicit return:'
+F+ F(:
+sjava.lang.CharSequence:
+F< F(F
+startint:
+FH F(R
+countint:
+FT F(^
 afterintBvt
-rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0H‘
-ûcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#onTextChanged(Ljava/lang/CharSequence;III)V
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktü ü(&"0*ª
-2
-°: £(L
-J
-
-¢ ¢(S
-	isEnabledjava.lang.Object"__id*
-
-¢N ¢(S	
-falseW
-U
+rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0H¨
+ûcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#onTextChanged(Ljava/lang/CharSequence;III)V}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktJ J(&"0*≥
+2L: N(H
+F
+M M(S
+	isEnabledjava.lang.Object"__id*
+MN M(S	
+falseU
+S
 
 __unknown_file (
-%1"__id*-
-
-¢B ¢(K
+%1"__id*+
+MB M(K
 
 	isEnabledjava.lang.Object*
-1*≤
-3
-£ π(K
-I
-
-§ §(R
-	isEnabledjava.lang.Object"__id*
-
-§N §(R
-true˘
-ˆ
-
-¶ ¶(
-%2java.lang.Object"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#getDisposable()Lerror/NonExistentClass;*\
-
-¶ ¶(NL
+1*®
+3N d(G
+E
+O O(R
+	isEnabledjava.lang.Object"__id*
+ON O(R
+trueı
+Ú
+Q Q(
+%2java.lang.Object"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#getDisposable()Lerror/NonExistentClass;*Z
+Q Q(NL
 Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogS
 Q
 
@@ -390,111 +386,175 @@ Q
 
 __unknown_file (
 	<unknown>*
-1*˝
-0
-ü ü(à
-Ö
-
-†, †(6
-%0java.lang.String"5kotlin#toString(Ljava/lang/Object;)Ljava/lang/String;*(
-
-†' †(+
+1*Û
+0J J(Ñ
+Å
+K, K(6
+%0java.lang.String"5kotlin#toString(Ljava/lang/Object;)Ljava/lang/String;*&
+K' K(+
 
-textjava.lang.ObjectY
-W
-
-† †(6
-newTextjava.lang.String"__id*&
-
-†, †(6
+textjava.lang.ObjectU
+S
+K K(6
+newTextjava.lang.String"__id*$
+K, K(6
 
 %0java.lang.String*
 2
-3*@
-1
-π ∫("/
+3*>
+1d e("/
 
 __unknown_file (
-implicit return:)
-
-ü' ü(6
-sjava.lang.CharSequence:
-
-ü8 ü(B
-startint:
-
-üD ü(O
-beforeint:
-
-üQ ü([
+implicit return:'
+J' J(6
+sjava.lang.CharSequence:
+J8 J(B
+startint:
+JD J(O
+beforeint:
+JQ J([
 countintBvt
-rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0H¯
-êcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#afterTextChanged(LEditable;)V
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktº º()"0*@
-0
-º º("/
+rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0HÚ
+êcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0#afterTextChanged(LEditable;)V}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktg g()"0*>
+0g g("/
 
 __unknown_file (
-implicit return:#
-
-º* º(5
+implicit return:!
+g* g(5
 sjava.lang.ObjectBvt
-rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0Hâ
-~com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#idForPlaylistObservable(Ljava/lang/String;)LSingle;
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt∆ ∆("0*à
+rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;$class0HÊ
+fcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#inflatePlaylistView()LView;}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktr r(#"0*(
+0q r("
+s s(S
+	<unknown>BNL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH®
+ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#bindDefaultPlaylistName(LEditText;)V}
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktv v('"0*∂
+0v v(ı
+Ú
+w w(
+%0java.lang.Object"rcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#getDisposable()Lerror/NonExistentClass;*Z
+w w(NL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog"/
+
+__unknown_file (
+implicit return:(
+v( v(:
+editTextjava.lang.ObjectBNL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogHê
+†com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#createPlaylistDialogBuilder(LView;LEditText;Ljava/util/List;)LMaterialDialog.Builder;
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktá á(+"0*é
 0
-∆ ∆(-Z
+á á(`
+^
+
+à à(
+activityjava.lang.Object"__id*,
+
+à à(
+
+activityjava.lang.Object"
+
+â ì(*
+	<unknown>:,
+
+á, á(<
+
+customViewjava.lang.Object:*
+
+á> á(P
+editTextjava.lang.Object:*
+
+áR á(i
+
+songsToAddjava.util.ListBNL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH‡
+ícom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#savePlaylist(Ljava/lang/String;Ljava/util/List;Landroid.app.Activity;)V
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktñ ñ("0*Ú
+0
+ñ ñ(Ø
+¨
+
+ó ó(%
+%0java.lang.Object"~com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#idForPlaylistObservable(Ljava/lang/String;)LSingle;*\
+
+ó ó(%NL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog*(
+
+ó  ó($
+
+namejava.lang.String"/
+
+__unknown_file (
+implicit return:&
+
+ñ ñ()
+namejava.lang.String:*
+
+ñ+ ñ(B
+
+songsToAddjava.util.List:*
+
+ñD ñ(c
+activityjava.lang.ObjectBNL
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogHâ
+~com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#idForPlaylistObservable(Ljava/lang/String;)LSingle;
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt   ("0*à
+0
+   (-Z
 X
 
-« Ã(
+À –(
 queryjava.lang.Object"__id*)
 
 __unknown_file (
 	<unknown>"
 
-Œ Œ(_
+“ “(_
 	<unknown>:&
 
-∆  ∆(,
+    (,
 namejava.lang.StringBNL
 Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH‹
 ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#makePlaylistName()Ljava/lang/String;
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt“ “("0*í
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt÷ ÷("0*í
 0
-— —(]
+’ ’(]
 [
 
-‘ ‘(O
+ÿ ÿ(O
 templatejava.lang.Object"__id*)
 
 __unknown_file (
 	<unknown>4
 2
 
-’ ’(
+Ÿ Ÿ(
 
 numint"__id*
 
-’ ’(2Z
+Ÿ Ÿ(2Z
 X
 
-◊ €(
+€ ﬂ(
 queryjava.lang.Object"__id*)
 
 __unknown_file (
 	<unknown>"
 
-Ù Ù( BNL
+¯ ¯( BNL
 Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH∞
 ccom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#show(LFragmentManager;)V
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt˜ ˜("0*@
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.kt˚ ˚("0*@
 0
-˜ ˜(."/
+˚ ˚(."/
 
 __unknown_file (
 implicit return:1
 
-˜ ˜(-#
+˚ ˚(-#
 fragmentManagerjava.lang.ObjectBNL
 Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogH◊
 ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$Companion#getTAG()Ljava/lang/String;
@@ -554,34 +614,34 @@ Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$Comp
 valuejava.lang.ObjectBXV
 Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$CompanionH`•	
 æcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$Companion#newInstance(Ljava/util/List;)Lcom/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog;
-sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktÅ Å("0*’
+sC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog.ktÖ Ö("0*’
 0
-Å Å(0≠™
+Ö Ö(0≠™
 
-Ç! Ç(7P
+Ü! Ü(7P
 %0Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog"Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogÕ
  
 
-Ç! Ç(7
+Ü! Ü(7
 %1"Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#<init>()V*`
 
-Ç! Ç(7R
+Ü! Ü(7R
 P
 %0Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog’
 “
 
-Ç Ç(7\
+Ü Ü(7\
 dialogFragmentJcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog"__id*`
 
-Ç! Ç(7R
+Ü! Ü(7R
 P
 %0Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog"l
 
-à à(!^
+å å(!^
 \
 dialogFragmentJcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog:*
 
-Å Å(/
+Ö Ö(/
 
 songsToAddjava.util.ListBX"V
 Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$CompanionH

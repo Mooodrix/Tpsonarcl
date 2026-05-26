@@ -1,22 +1,9 @@
 
-?com.simplecity.amp_library.utils.ShuttleUtils#hasMarshmallow()ZP
-Dapp\src\main\java\com\simplecity\amp_library\utils\ShuttleUtils.javaŒ Œ(("1*†
+Ycom.simplecity.amp_library.ui.modelviews.SongView$ViewHolder#toString()Ljava/lang/String;T
+Happ\src\main\java\com\simplecity\amp_library\ui\modelviews\SongView.javaå å("1*6
 1
- (_
-]
+æ æ(("%
 
- (*
-%0"	__compare*
-
-% ('
->=*
-
- ($
-""*
-
-( (*2"
-
- (+
-
-%0B1"/
--com.simplecity.amp_library.utils.ShuttleUtilsHX
+æ æ()
+SongView.ViewHolderB@>
+<com.simplecity.amp_library.ui.modelviews.SongView$ViewHolderH

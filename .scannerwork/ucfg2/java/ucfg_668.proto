@@ -1,17 +1,17 @@
 
-Acom.simplecity.amp_library.playback.MusicService#getRepeatMode()IS
-Gapp\src\main\java\com\simplecity\amp_library\playback\MusicService.javaê ê("1*•
+Ecom.simplecity.amp_library.playback.MusicService#getAudioSessionId()IS
+Gapp\src\main\java\com\simplecity\amp_library\playback\MusicService.javaˇ ˇ( "1*©
 1
-ë ë(~
-|
+Ä Ä(Å
+
 
-ë ë(
-%0"__id*b
+Ä Ä(
+%0"__id*e
 
-__unknown_file (F*D2
-0com.simplecity.amp_library.playback.MusicService"
-queueManager"
+__unknown_file (I*G2
+0com.simplecity.amp_library.playback.MusicService"
+playbackManager"
 
-ë ë('
+Ä Ä(3
 ""B42
 0com.simplecity.amp_library.playback.MusicServiceHX

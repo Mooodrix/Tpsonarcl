@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791703266*java2.B“í
+1.0Mooodrix_TpsonarclJavaFrontend"1779797018233*java2.B‘í
 N
 Ilibraries/aesthetic/src/main/java/com/afollestad/aesthetic/Aesthetic.java2
 	
@@ -355,11 +355,11 @@ Ccom.afollestad.aesthetic.Util#setTaskDescriptionColor(LActivity;I)V244
 E
 >com.afollestad.aesthetic.Aesthetic#activityTheme()LObservable;246
 +
-$com.afollestad.aesthetic.Aesthetic$4248
+$com.afollestad.aesthetic.Aesthetic$3248
 
 (183:41)-(192:18)249
 H
-Acom.afollestad.aesthetic.Aesthetic$4#accept(Ljava/lang/Integer;)V251
+Acom.afollestad.aesthetic.Aesthetic$3#accept(Ljava/lang/Integer;)V251
 
 (184:19)-(191:20)252
 F
@@ -369,11 +369,11 @@ Ccom.afollestad.aesthetic.Aesthetic#lightStatusBarMode()LObservable;256
 #
 Recovered#typeBindingLPair;0258
 +
-$com.afollestad.aesthetic.Aesthetic$1260
+$com.afollestad.aesthetic.Aesthetic$4260
 
 (198:76)-(203:18)261
 _
-Xcom.afollestad.aesthetic.Aesthetic$1#apply(Ljava/lang/Integer;Ljava/lang/Integer;)LPair;263
+Xcom.afollestad.aesthetic.Aesthetic$4#apply(Ljava/lang/Integer;Ljava/lang/Integer;)LPair;263
 
 (199:19)-(202:20)264
 
@@ -393,11 +393,11 @@ Lcom.afollestad.aesthetic.Aesthetic#invalidateStatusBar(LAppCompatActivity;)V2
 J
 Ccom.afollestad.aesthetic.Aesthetic#colorNavigationBar()LObservable;277
 +
-$com.afollestad.aesthetic.Aesthetic$6279
+$com.afollestad.aesthetic.Aesthetic$1279
 
 (219:41)-(224:18)280
 H
-Acom.afollestad.aesthetic.Aesthetic$6#accept(Ljava/lang/Integer;)V282
+Acom.afollestad.aesthetic.Aesthetic$1#accept(Ljava/lang/Integer;)V282
 
 (220:19)-(223:20)283
 P
@@ -405,11 +405,11 @@ Icom.afollestad.aesthetic.Util#setNavBarColorCompat(LAppCompatActivity;I)V285
 M
 Fcom.afollestad.aesthetic.Aesthetic#colorWindowBackground()LObservable;287
 +
-$com.afollestad.aesthetic.Aesthetic$7289
+$com.afollestad.aesthetic.Aesthetic$6289
 
 (231:41)-(236:18)290
 H
-Acom.afollestad.aesthetic.Aesthetic$7#accept(Ljava/lang/Integer;)V292
+Acom.afollestad.aesthetic.Aesthetic$6#accept(Ljava/lang/Integer;)V292
 
 (232:19)-(235:20)293
 K
@@ -451,11 +451,11 @@ Wcom.afollestad.aesthetic.Aesthetic#activityTheme(I)Lcom/afollestad/aesthetic/Ae
 
 (292:3)-(305:4)324
 +
-$com.afollestad.aesthetic.Aesthetic$8326
+$com.afollestad.aesthetic.Aesthetic$7326
 
 (299:38)-(304:14)327
 F
-?com.afollestad.aesthetic.Aesthetic$8#test(Ljava/lang/Integer;)Z329
+?com.afollestad.aesthetic.Aesthetic$7#test(Ljava/lang/Integer;)Z329
 
 (300:15)-(303:16)330
 
@@ -626,12 +626,12 @@ b
 (500:3)-(512:4)445
 /
 (Recovered#typeBindingLObservableSource;0447
-,
-%com.afollestad.aesthetic.Aesthetic$10449
++
+$com.afollestad.aesthetic.Aesthetic$8449
 
 (504:64)-(511:14)450
-Y
-Rcom.afollestad.aesthetic.Aesthetic$10#apply(Ljava/lang/Integer;)LObservableSource;452
+X
+Qcom.afollestad.aesthetic.Aesthetic$8#apply(Ljava/lang/Integer;)LObservableSource;452
 
 (505:15)-(510:16)453
 
@@ -744,12 +744,12 @@ Hcom.afollestad.aesthetic.Aesthetic#colorCardViewBackground()LObservable;534
 (619:3)-(636:4)535
 
 colorCardViewBackground536
-,
-%com.afollestad.aesthetic.Aesthetic$11538
++
+$com.afollestad.aesthetic.Aesthetic$9538
 
 (623:64)-(635:14)539
-Y
-Rcom.afollestad.aesthetic.Aesthetic$11#apply(Ljava/lang/Boolean;)LObservableSource;541
+X
+Qcom.afollestad.aesthetic.Aesthetic$9#apply(Ljava/lang/Boolean;)LObservableSource;541
 
 (624:15)-(634:16)542
 h
@@ -773,19 +773,19 @@ Kcom.afollestad.aesthetic.Aesthetic#colorIconTitle(LObservable;)LObservable;55
 3
 ,Recovered#typeBindingLActiveInactiveColors;0557
 ,
-%com.afollestad.aesthetic.Aesthetic$12559
+%com.afollestad.aesthetic.Aesthetic$10559
 
 (656:73)-(687:10)560
 Y
-Rcom.afollestad.aesthetic.Aesthetic$12#apply(Ljava/lang/Integer;)LObservableSource;562
+Rcom.afollestad.aesthetic.Aesthetic$10#apply(Ljava/lang/Integer;)LObservableSource;562
 
 (657:11)-(686:12)563
 .
-'com.afollestad.aesthetic.Aesthetic$12$1565
+'com.afollestad.aesthetic.Aesthetic$10$1565
 
 (677:74)-(685:18)566
 r
-kcom.afollestad.aesthetic.Aesthetic$12$1#apply(Ljava/lang/Integer;Ljava/lang/Integer;)LActiveInactiveColors;568
+kcom.afollestad.aesthetic.Aesthetic$10$1#apply(Ljava/lang/Integer;Ljava/lang/Integer;)LActiveInactiveColors;568
 
 (678:19)-(684:20)569
 
@@ -820,20 +820,20 @@ Bcom.afollestad.aesthetic.Aesthetic#snackbarTextColor()LObservable;589
 (712:3)-(734:4)590
 
 snackbarTextColor591
-+
-$com.afollestad.aesthetic.Aesthetic$3593
+,
+%com.afollestad.aesthetic.Aesthetic$11593
 
 (716:64)-(733:14)594
-X
-Qcom.afollestad.aesthetic.Aesthetic$3#apply(Ljava/lang/Boolean;)LObservableSource;596
+Y
+Rcom.afollestad.aesthetic.Aesthetic$11#apply(Ljava/lang/Boolean;)LObservableSource;596
 
 (717:15)-(732:16)597
--
-&com.afollestad.aesthetic.Aesthetic$3$1599
+.
+'com.afollestad.aesthetic.Aesthetic$11$1599
 
 (722:76)-(731:26)600
-Z
-Scom.afollestad.aesthetic.Aesthetic$3$1#apply(Ljava/lang/Integer;)LObservableSource;602
+[
+Tcom.afollestad.aesthetic.Aesthetic$11$1#apply(Ljava/lang/Integer;)LObservableSource;602
 
 (723:27)-(730:28)603
 b
@@ -852,12 +852,12 @@ Hcom.afollestad.aesthetic.Aesthetic#snackbarActionTextColor()LObservable;612
 (747:3)-(758:4)613
 
 snackbarActionTextColor614
-+
-$com.afollestad.aesthetic.Aesthetic$9616
+,
+%com.afollestad.aesthetic.Aesthetic$12616
 
 (751:64)-(757:14)617
-X
-Qcom.afollestad.aesthetic.Aesthetic$9#apply(Ljava/lang/Integer;)LObservableSource;619
+Y
+Rcom.afollestad.aesthetic.Aesthetic$12#apply(Ljava/lang/Integer;)LObservableSource;619
 
 (752:15)-(756:16)620
 h
@@ -921,16 +921,6 @@ U
 
 15
 350
-J
-598C
-59859910 *
-1“L €(2595:5B
-
-11
-233
-
-13
-600
 
 196
 196197126
@@ -965,20 +955,6 @@ U
 
 15
 265
-W
-291P
-291292171 *
-1È È(%2288:5B&
-
-
-11
-12
-
-13
-293
-
-15
-238
 M
 35G
 353619 *
@@ -1040,16 +1016,6 @@ U
 
 15
 503
-J
-564C
-56456510 *
-1•J ≠(2561:5B
-
-11
-233
-
-13
-566
 
 443
 443444126
@@ -1125,6 +1091,20 @@ M
 
 15
 74
+W
+451P
+451452171 *
+1˙0 ˙(52448:5B&
+
+
+11
+12
+
+13
+453
+
+15
+265
 U
 588N
 588589171 *
@@ -1168,16 +1148,16 @@ U
 15
 335
 W
-540P
-540541171 *
-1Ò0 Ò(52537:5B&
+595P
+595596171 *
+1Œ0 Œ(52592:5B&
 
 
 11
 12
 
 13
-542
+597
 
 15
 265
@@ -1309,25 +1289,15 @@ J
 13
 234
 J
-592C
-59259310 *
-1Ã@ ›(2588:5B
+247C
+24724810 *
+1∑) ¿(2223:5B
 
 11
 233
 
 13
-594
-J
-259C
-25926010 *
-1∆L À(2223:5B
-
-11
-233
-
-13
-261
+249
 J
 278C
 27827910 *
@@ -1349,15 +1319,25 @@ J
 13
 290
 J
-247C
-24724810 *
-1∑) ¿(2223:5B
+325C
+32532610 *
+1´& ∞(2245:5B
 
 11
 233
 
 13
-249
+327
+J
+259C
+25926010 *
+1∆L À(2223:5B
+
+11
+233
+
+13
+261
 J
 268C
 26826910 *
@@ -1368,6 +1348,20 @@ J
 
 13
 270
+W
+281P
+281282171 *
+1› ›(%2278:5B&
+
+
+11
+12
+
+13
+283
+
+15
+238
 U
 375N
 375376171 *
@@ -1386,15 +1380,15 @@ U
 198
 198199126
 J
-325C
-32532610 *
-1´& ∞(2245:5B
+448C
+44844910 *
+1¯@ ˇ(2253:5B
 
 11
 233
 
 13
-327
+450
 M
 79G
 798019 *
@@ -1426,15 +1420,15 @@ U
 15
 525
 J
-615C
-61561610 *
-1Ô@ ı(2611:5B
+537C
+53753810 *
+1Ô@ ˚(2533:5B
 
 11
 233
 
 13
-617
+539
 U
 360N
 360361171 *
@@ -1449,16 +1443,31 @@ U
 
 15
 363
+W
+540P
+540541171 *
+1Ò0 Ò(52537:5B&
+
+
+11
+12
+
+13
+542
+
+15
+265
 J
-448C
-44844910 *
-1¯@ ˇ(2253:5B
+558C
+55855910 *
+1êI Ø(
+2550:5B
 
 11
 233
 
 13
-450
+560
 R
 155K
 15515619 *
@@ -1474,26 +1483,25 @@ R
 15
 158
 J
-558C
-55855910 *
-1êI Ø(
-2550:5B
+615C
+61561610 *
+1Ô@ ı(2611:5B
 
 11
 233
 
 13
-560
+617
 J
-537C
-53753810 *
-1Ô@ ˚(2533:5B
+592C
+59259310 *
+1Ã@ ›(2588:5B
 
 11
 233
 
 13
-539
+594
 U
 426N
 426427171 *
@@ -1614,20 +1622,6 @@ U
 
 15
 467
-W
-262P
-262263171 *
-1»1 »(62259:5B&
-
-
-11
-12
-
-13
-264
-
-15
-265
 W
 235P
 235236171 *
@@ -1843,6 +1837,20 @@ U
 
 15
 403
+W
+567P
+567568171 *
+1ß/ ß(42564:5B&
+
+
+11
+12
+
+13
+569
+
+15
+265
 M
 95G
 959619 *
@@ -1873,6 +1881,20 @@ U
 
 15
 381
+W
+262P
+262263171 *
+1»1 »(62259:5B&
+
+
+11
+12
+
+13
+264
+
+15
+265
 
 300
 300301126
@@ -1907,6 +1929,20 @@ U
 
 15
 335
+W
+250P
+250251171 *
+1π π(%2247:5B&
+
+
+11
+12
+
+13
+252
+
+15
+238
 M
 23G
 232419 *
@@ -2020,6 +2056,20 @@ U
 
 312
 312313126
+W
+601P
+601602171 *
+1‘< ‘(A2598:5B&
+
+
+11
+12
+
+13
+603
+
+15
+265
 U
 611N
 611612171 *
@@ -2051,6 +2101,20 @@ R
 
 15
 110
+W
+328P
+328329171 *
+1≠ ≠("2325:5B&
+
+
+11
+12
+
+13
+330
+
+15
+331
 
 161
 161162126
@@ -2085,20 +2149,6 @@ U
 
 186
 186187126
-W
-567P
-567568171 *
-1ß/ ß(42564:5B&
-
-
-11
-12
-
-13
-569
-
-15
-265
 U
 607N
 607608171 *
@@ -2231,36 +2281,22 @@ M
 204
 204205126
 W
-561P
-561562171 *
-1í9 í(>2558:5B&
+618P
+618619171 *
+1Ò0 Ò(52615:5B&
 
 
 11
 12
 
 13
-563
+620
 
 15
 265
 
 484
 484485126
-W
-250P
-250251171 *
-1π π(%2247:5B&
-
-
-11
-12
-
-13
-252
-
-15
-238
 U
 431N
 431432171 *
@@ -2462,16 +2498,16 @@ R
 15
 114
 W
-451P
-451452171 *
-1˙0 ˙(52448:5B&
+561P
+561562171 *
+1í9 í(>2558:5B&
 
 
 11
 12
 
 13
-453
+563
 
 15
 265
@@ -2503,20 +2539,6 @@ U
 
 15
 614
-W
-601P
-601602171 *
-1‘< ‘(A2598:5B&
-
-
-11
-12
-
-13
-603
-
-15
-265
 
 556
 556557126
@@ -2588,6 +2610,16 @@ U
 
 528
 528529126
+J
+564C
+56456510 *
+1•J ≠(2561:5B
+
+11
+233
+
+13
+566
 U
 219N
 219220171 *
@@ -2616,20 +2648,6 @@ P
 
 15
 102
-W
-328P
-328329171 *
-1≠ ≠("2325:5B&
-
-
-11
-12
-
-13
-330
-
-15
-331
 S
 206L
 206207171 *
@@ -2644,20 +2662,6 @@ S
 
 15
 209
-W
-618P
-618619171 *
-1Ò0 Ò(52615:5B&
-
-
-11
-12
-
-13
-620
-
-15
-265
 
 128
 128129126
@@ -2849,17 +2853,27 @@ U
 
 322
 322323126
+J
+598C
+59859910 *
+1“L €(2595:5B
+
+11
+233
+
+13
+600
 W
-281P
-281282171 *
-1› ›(%2278:5B&
+291P
+291292171 *
+1È È(%2288:5B&
 
 
 11
 12
 
 13
-283
+293
 
 15
 238
@@ -2872,20 +2886,6 @@ W
 
 454
 454455126
-W
-595P
-595596171 *
-1Œ0 Œ(52592:5B&
-
-
-11
-12
-
-13
-597
-
-15
-265
 
 570
 570571126

@@ -22,7 +22,6 @@ import com.bumptech.glide.request.animation.GlideAnimation;
 import com.bumptech.glide.request.target.SimpleTarget;
 import com.simplecity.amp_library.BuildConfig;
 import com.simplecity.amp_library.R;
-import com.simplecity.amp_library.data.Repository;
 import com.simplecity.amp_library.glide.utils.GlideUtils;
 import com.simplecity.amp_library.model.Song;
 import com.simplecity.amp_library.playback.MusicService;
@@ -112,8 +111,6 @@ public class MusicNotificationHelper extends NotificationHelper {
     @SuppressLint("CheckResult")
     public void notify(
             Context context,
-            @NonNull Repository.PlaylistsRepository playlistsRepository,
-            @NonNull Repository.SongsRepository songsRepository,
             @NonNull Song song, boolean isPlaying,
             @NonNull MediaSessionCompat.Token mediaSessionToken,
             @NonNull SettingsManager settingsManager,
@@ -169,15 +166,13 @@ public class MusicNotificationHelper extends NotificationHelper {
 
     public boolean startForeground(
             Service service,
-            @NonNull Repository.PlaylistsRepository playlistsRepository,
-            @NonNull Repository.SongsRepository songsRepository,
             @NonNull Song song,
             boolean isPlaying,
             @NonNull MediaSessionCompat.Token mediaSessionToken,
             SettingsManager settingsManager,
             FavoritesPlaylistManager favoritesPlaylistManager
     ) {
-        notify(service, playlistsRepository, songsRepository, song, isPlaying, mediaSessionToken, settingsManager, favoritesPlaylistManager);
+        notify(service, song, isPlaying, mediaSessionToken, settingsManager, favoritesPlaylistManager);
         try {
             analyticsManager.dropBreadcrumb(TAG, "startForeground() called");
             Log.w(TAG, "service.startForeground called");

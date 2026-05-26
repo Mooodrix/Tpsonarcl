@@ -1,30 +1,34 @@
 
-Gcom.simplecityapps.recycler_adapter.model.BaseViewModel#getSpanSize(I)Io
-elibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\model\BaseViewModel.java0 0("startingBlock*ˆ
-startingBlock0 0()É
-Ä
-/ /(
-%0"
-__annotate*2
+Y__sonar_lambda_131$com.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivityi
+]app\src\main\java\com\simplecity\amp_library\ui\screens\search\voice\VoiceSearchActivity.javaÄ% Ö(!"1*◊
+1
+Å$ Å(/§
+°
+
+Å< Å(r
+%36"__declareFunction*y
 
-__unknown_file (
-java.lang.Override*.
+__unknown_file (][
+Y__sonar_lambda_132$com.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivity§
+°
+
+Ç< Ç(|
+%37"__declareFunction*y
 
-__unknown_file (
-
-	spanCountintP
+__unknown_file (][
+Y__sonar_lambda_133$com.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivityP
 N
-0 0((
-	spanCountint"__annotation*"
+
+É$ É(B
+	!unknown!	!Unknown!"__id*"
 
-__unknown_file (
-
-%0*
-1*-
-11 1("
-1 1(
-
-	spanCountint:
-0 0((
-	spanCountintB;9
-7com.simplecityapps.recycler_adapter.model.BaseViewModelHX
+__unknown_file (
+"""&
+
+Ñ$ Ñ(1
+
+	!unknown!	!Unknown!:$
+
+Ä% Ä(*
+	!unknown!	!Unknown!BJH
+Fcom.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivity

@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791702978*java2.Bå
+1.0Mooodrix_TpsonarclJavaFrontend"1779797017980*java2.BÄ
 J
 Eapp/src/main/java/com/simplecity/amp_library/utils/ArtworkDialog.java2
 	
@@ -22,7 +22,7 @@ Eapp/src/main/java/com/simplecity/amp_library/utils/ArtworkDialog.java2
 
 full-range13
 
-(36:1)-(210:2)14
+(36:1)-(212:2)14
 
 simple-name15
 
@@ -48,7 +48,7 @@ full-range13
 f
 `com.simplecity.amp_library.utils.ArtworkDialog#build(LContext;LArtworkProvider;)LMaterialDialog;29
 
-(44:5)-(201:6)30
+(44:5)-(141:6)30
 
 build31
 
@@ -78,47 +78,73 @@ f
 $Recovered#typeBindingLSuppressLint;049
 .
 (Recovered#typeBindingLViewModelAdapter;051
-*
-$Recovered#typeBindingLRecyclerView;053
-K
-Ecom.simplecity.amp_library.ui.views.recyclerview.SpacesItemDecoration55
-G
-Acom.simplecityapps.recycler_adapter.recyclerview.RecyclerListener57
-H
-Bcom.simplecity.amp_library.ui.modelviews.ArtworkView$GlideListener59
-:
-4com.simplecity.amp_library.ui.modelviews.ArtworkView61
+
+ViewModelAdapter53
 
 
-references62
-'
-!Recovered#typeBindingLViewModel;064
-:
-4com.simplecity.amp_library.model.UserSelectedArtwork66
-3
--com.simplecity.amp_library.ShuttleApplication68
-G
-Acom.simplecity.amp_library.ShuttleApplication.userSelectedArtwork70
-?
-9com.simplecity.amp_library.model.UserSelectedArtwork.path72
-?
-9com.simplecity.amp_library.model.UserSelectedArtwork.type74
-J
-Dcom.simplecity.amp_library.ui.modelviews.ArtworkView#setSelected(Z)V76
+references54
+i
+ccom.simplecity.amp_library.utils.ArtworkDialog#setupRecyclerView(LContext;LView;)LViewModelAdapter;56
 H
-Bcom.simplecity.amp_library.ui.modelviews.ArtworkView$ClickListener78
+Bcom.simplecity.amp_library.ui.modelviews.ArtworkView$GlideListener58
+:
+4com.simplecity.amp_library.ui.modelviews.ArtworkView60
+:
+4com.simplecity.amp_library.model.UserSelectedArtwork62
+3
+-com.simplecity.amp_library.ShuttleApplication64
+G
+Acom.simplecity.amp_library.ShuttleApplication.userSelectedArtwork66
+'
+!Recovered#typeBindingLViewModel;068
+ı
+Ócom.simplecity.amp_library.utils.ArtworkDialog#createDefaultArtworkViews(LContext;LArtworkProvider;Lcom/simplecity/amp_library/ui/modelviews/ArtworkView$GlideListener;Lcom/simplecity/amp_library/model/UserSelectedArtwork;)Ljava/util/List;70
+v
+pcom.simplecity.amp_library.utils.ArtworkDialog#bindArtworkSelectionListener(LViewModelAdapter;Ljava/util/List;)V72
+¶
+ücom.simplecity.amp_library.utils.ArtworkDialog#loadFolderArtwork(LContext;LArtworkProvider;LViewModelAdapter;Lcom/simplecity/amp_library/ui/modelviews/ArtworkView$GlideListener;Lcom/simplecity/amp_library/model/UserSelectedArtwork;Lcom/simplecity/amp_library/ui/modelviews/ArtworkView;)V74
 ,
-&Recovered#typeBindingLMaterialDialog;080
-å
-Öcom.simplecity.amp_library.utils.ArtworkDialog#getCheckedView(Ljava/util/List;)Lcom/simplecity/amp_library/ui/modelviews/ArtworkView;82
+&Recovered#typeBindingLMaterialDialog;076
 
-(203:5)-(209:6)83
-
-getCheckedView84
-
-Nullable86
-&
- Recovered#typeBindingLNullable;088J
+(143:5)-(155:6)77
+
+setupRecyclerView78
+*
+$Recovered#typeBindingLRecyclerView;080
+K
+Ecom.simplecity.amp_library.ui.views.recyclerview.SpacesItemDecoration82
+G
+Acom.simplecityapps.recycler_adapter.recyclerview.RecyclerListener84
+
+(157:5)-(176:6)85
+
+createDefaultArtworkViews86
+?
+9com.simplecity.amp_library.model.UserSelectedArtwork.path88
+?
+9com.simplecity.amp_library.model.UserSelectedArtwork.type90
+J
+Dcom.simplecity.amp_library.ui.modelviews.ArtworkView#setSelected(Z)V92
+
+(178:5)-(189:6)93
+"
+bindArtworkSelectionListener94
+H
+Bcom.simplecity.amp_library.ui.modelviews.ArtworkView$ClickListener96
+
+(191:5)-(203:6)97
+
+loadFolderArtwork98
+ç
+Öcom.simplecity.amp_library.utils.ArtworkDialog#getCheckedView(Ljava/util/List;)Lcom/simplecity/amp_library/ui/modelviews/ArtworkView;100
+
+(205:5)-(211:6)101
+
+getCheckedView102
+
+Nullable104
+'
+ Recovered#typeBindingLNullable;0106J
 
 1
 12
@@ -128,23 +154,21 @@ Bcom.simplecity.amp_library.ui.modelviews.ArtworkView$ClickListener78
 4 Z
 
 5
-5768j”
-O
-81I
-818225 *
-1Ã Ã(-28:5B$
+5768j¥	
+R
+99L
+9910025 *
+1Œ Œ(-28:5B&
 
 
 11
 12
-
-
-13
-83
-
-
-15
-84
+
+13
+101
+
+15
+102
 
 36
 363734
@@ -164,9 +188,25 @@ G
 
 15
 16
+O
+69I
+697025 *
+1ù$ ù(=28:5B$
+
+
+11
+20
+
+
+13
+85
+
+
+15
+86
 
-56
-565734
+83
+838434
 M
 28G
 282925 *
@@ -187,23 +227,42 @@ M
 39
 394034
 
-71
-717234
-
-65
-656634
-
 87
 878834
 
+61
+616234
+
+105
+10510634
+
 43
 434434
+O
+71I
+717225 *
+1≤ ≤(528:5B$
+
+
+11
+20
+
+
+13
+93
+
+
+15
+94
 
-77
-777834
+95
+959634
 
-63
-636434
+67
+676834
+
+52
+525334
 M
 17G
 171819 *
@@ -223,21 +282,37 @@ M
 
 32
 323334
+O
+73I
+737425 *
+1ø ø(*28:5B$
+
+
+11
+20
+
+
+13
+97
+
+
+15
+98
 
-54
-545534
+81
+818234
 
-75
-757634
+91
+919234
 
-60
-606134
+59
+596034
 
-73
-737434
+89
+899034
 
-58
-585934
+57
+575834
 M
 23G
 232425 *
@@ -255,11 +330,11 @@ M
 15
 16
 
-52
-525334
+79
+798034
 
-67
-676834
+63
+636434
 
 48
 484934
@@ -267,17 +342,33 @@ M
 45
 454634
 
-79
-798034
+75
+757634
 
 50
 505134
 
-69
-697034
-
-85
-858634rñ
+65
+656634
+O
+55I
+555625 *
+1è% è(628:5B$
+
+
+11
+20
+
+
+13
+77
+
+
+15
+78
+
+103
+10310434r 
 
 23827*
 1( ((
@@ -325,143 +416,314 @@ M
 285041*
 11	 1(
 
-285242*
-13$ 3(1
+285235*
+11$ 1(5
+
+28854*
+11$ 1(5
 
-285241*
-13	 3(
+285527*
+11$ 1(5
 
-285241*
-13 3(#
+285742*
+12# 2(0
 
-285242*
-14 4("
+285941*
+12	 2(
 
-285241*
-14	 4(
+285741*
+12 2("
 
-285427*
-15, 5(@
+285754*
+12 2("
 
-285627*
-19. 9(>
+285942*
+123 2(>
 
-285842*
-1?# ?(0
+286142*
+19 9(0
 
-286041*
-1?	 ?(
-
-285841*
-1? ?("
-
-285862*
-1? ?("
-
-286042*
-1?3 ?(>
+286141*
+19	 9(
+
+286135*
+193 9(Å
 
 286341*
-1F F(
+195 9(G
 
-286542*
-1H H(0
-
-286541*
-1H	 H(
-
-286535*
-1H3 H(Å
+286554*
+19j 9(}
 
 286741*
-1H5 H(G
+1: :(
+
+28854*
+1:& :(?
 
-286962*
-1Hj H(}
+286927*
+1:& :(?
 
-287162*
-1K% K()
+285942*
+1; ;(
 
-287162*
-1L5 L(9
+285941*
+1;	 ;(
 
-286042*
-1N N($
+285941*
+1;# ;(.
+
+28854*
+1<	 <(%
 
-286041*
-1N N(
+287127*
+1<	 <(%
+
+28854*
+1=	 =(
 
-286027*
-1N+ N(6
+287327*
+1=	 =(
 
-287362*
-1NK N(O
-
-286062*
-1O O($
-
-287527*
-1O O($
-
-287362*
-1S@ S(D
-
-286027*
-1T  T(+
-
-287362*
-1V@ V(D
-
-286027*
-1W  W(+
-
-287362*
-1Y@ Y(D
-
-286027*
-1Z  Z(+
-
-286042*
-1^ ^(
-
-286041*
-1^	 ^(
-
-286027*
-1^& ^(1
-
-287742*
-1a# a(+
-
-286041*
-1a	 a(
-
-287741*
-1a a("
-
-287762*
-1a a("
-
-286042*
-1a. a(9
-
-287941*
-1{ {("
+287541*
+1? ?("
 
-816035*
-1Ã Ã(
+555235*
+1è è($
 
-818547*
-1À À(
+553638*
+1è7 è(>
 
-818741*
-1À À(
+554338*
+1èH è(L
 
-816041*
-1Ã Ã(
+555241*
+1è è($
 
-816341*
-1Ã3 Ã(<
+553642*
+1è? è(F
 
-816041*
-1Õ Õ(
+553641*
+1è7 è(>
+
+554342*
+1èM è(W
+
+554341*
+1èH è(L
+
+555042*
+1ê ê(!
+
+555041*
+1ê	 ê(
+
+557942*
+1ë ë("
+
+557941*
+1ë	 ë(
+
+558127*
+1í, í(@
+
+558327*
+1ñ. ñ(>
+
+693638*
+1ù> ù(E
+
+693938*
+1ùO ù(^
+
+695738*
+1ùp ù(â
+
+696138*
+1ùô ù(¨
+
+696741*
+1ù ù("
+
+693642*
+1ùF ù(M
+
+693641*
+1ù> ù(E
+
+693942*
+1ù_ ù(n
+
+693941*
+1ùO ù(^
+
+695742*
+1ùä ù(ó
+
+695941*
+1ùp ù({
+
+695741*
+1ù| ù(â
+
+695754*
+1ù| ù(â
+
+696142*
+1ù≠ ù(¿
+
+696141*
+1ùô ù(¨
+
+696741*
+1û û(
+
+698754*
+1†- †(1
+
+698754*
+1†Y †(]
+
+695942*
+1° °($
+
+695941*
+1° °(
+
+695927*
+1°+ °(6
+
+698954*
+1°K °(O
+
+695954*
+1¢ ¢($
+
+699127*
+1¢ ¢($
+
+698954*
+1•@ •(D
+
+695927*
+1¶  ¶(+
+
+698954*
+1®@ ®(D
+
+695927*
+1©  ©(+
+
+698954*
+1´@ ´(D
+
+695927*
+1¨  ¨(+
+
+695927*
+1Æ Æ('
+
+715038*
+1≤6 ≤(F
+
+715042*
+1≤G ≤(N
+
+715041*
+1≤6 ≤(F
+
+716741*
+1≤U ≤(^
+
+719542*
+1≥# ≥(+
+
+715941*
+1≥	 ≥(
+
+719541*
+1≥ ≥("
+
+719554*
+1≥ ≥("
+
+715942*
+1≥. ≥(9
+
+733638*
+1ø+ ø(2
+
+733938*
+1ø< ø(K
+
+735038*
+1ø] ø(m
+
+735738*
+1øw ø(ê
+
+736138*
+1ø† ø(≥
+
+735938*
+1ø… ø(‘
+
+733642*
+1ø3 ø(:
+
+733641*
+1ø+ ø(2
+
+733942*
+1øL ø([
+
+733941*
+1ø< ø(K
+
+735042*
+1øn ø(u
+
+735041*
+1ø] ø(m
+
+735742*
+1øë ø(û
+
+735941*
+1øw ø(Ç
+
+735741*
+1øÉ ø(ê
+
+735754*
+1øÉ ø(ê
+
+736142*
+1ø¥ ø(«
+
+736141*
+1ø† ø(≥
+
+735942*
+1ø’ ø(ﬂ
+
+735941*
+1ø… ø(‘
+
+995935*
+1Œ Œ(
+
+9910347*
+1Õ Õ(
+
+9910541*
+1Õ Õ(
+
+995941*
+1Œ Œ(
+
+996741*
+1Œ3 Œ(<
+
+995941*
+1œ œ(

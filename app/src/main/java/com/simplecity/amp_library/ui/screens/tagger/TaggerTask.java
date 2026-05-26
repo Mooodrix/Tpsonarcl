@@ -9,6 +9,7 @@ import io.reactivex.annotations.NonNull;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
+import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.List;
 import org.jaudiotagger.audio.AudioFile;
@@ -92,76 +93,15 @@ public class TaggerTask extends AsyncTask<Object, Integer, Boolean> {
 
         boolean requiresPermission = TaggerUtils.requiresPermission(applicationContext, paths);
 
-        for (int i = 0; i < paths.size(); i++) {
-            final String path = paths.get(i);
+        boolean stopProcessing = false;
+        for (int i = 0; i < paths.size() && !stopProcessing; i++) {
             try {
-
-                File orig = new File(path);
-                AudioFile audioFile = AudioFileIO.read(orig);
-                Tag tag = audioFile.getTag();
-                if (tag == null) {
-                    break;
+                if (tagPath(i, requiresPermission)) {
+                    publishProgress(i);
+                    success = true;
+                } else {
+                    stopProcessing = true;
                 }
-
-                TagUpdate tagUpdate = new TagUpdate(tag);
-
-                tagUpdate.softSetArtist(artistText);
-                tagUpdate.softSetAlbumArtist(albumArtistText);
-                tagUpdate.softSetGenre(genreText);
-                tagUpdate.softSetYear(yearText);
-
-                if (showAlbum) {
-                    tagUpdate.softSetAlbum(albumText);
-                    tagUpdate.softSetDiscTotal(discTotalText);
-                }
-
-                if (showTrack) {
-                    tagUpdate.softSetTitle(titleText);
-                    tagUpdate.softSetTrack(trackText);
-                    tagUpdate.softSetTrackTotal(trackTotalText);
-                    tagUpdate.softSetDisc(discText);
-                    tagUpdate.softSetLyrics(lyricsText);
-                    tagUpdate.softSetComment(commentText);
-                }
-
-                File temp = null;
-                if (tagUpdate.hasChanged()) {
-
-                    if (TaggerUtils.requiresPermission(applicationContext, paths)) {
-                        temp = new File(applicationContext.getFilesDir(), orig.getName());
-                        tempFiles.add(temp);
-                        TaggerUtils.copyFile(orig, temp);
-
-                        audioFile = AudioFileIO.read(temp);
-                        tag = audioFile.getTag();
-                        if (tag == null) {
-                            break;
-                        }
-                    }
-
-                    tagUpdate.updateTag(tag);
-                    AudioFileIO.write(audioFile);
-
-                    if (requiresPermission && temp != null) {
-                        DocumentFile documentFile = documentFiles.get(i);
-                        if (documentFile != null) {
-                            ParcelFileDescriptor pfd = applicationContext.getContentResolver().openFileDescriptor(documentFile.getUri(), "w");
-                            if (pfd != null) {
-                                FileOutputStream fileOutputStream = new FileOutputStream(pfd.getFileDescriptor());
-                                TaggerUtils.copyFile(temp, fileOutputStream);
-                                pfd.close();
-                            }
-                            if (temp.delete()) {
-                                if (tempFiles.contains(temp)) {
-                                    tempFiles.remove(temp);
-                                }
-                            }
-                        }
-                    }
-                }
-
-                publishProgress(i);
-                success = true;
             } catch (CannotWriteException | IOException | CannotReadException | InvalidAudioFrameException | TagException | ReadOnlyFileException e) {
                 e.printStackTrace();
             } finally {
@@ -169,7 +109,9 @@ public class TaggerTask extends AsyncTask<Object, Integer, Boolean> {
                 if (tempFiles != null && tempFiles.size() != 0) {
                     for (int j = tempFiles.size() - 1; j >= 0; j--) {
                         File file = tempFiles.get(j);
-                        file.delete();
+                        if (!file.delete()) {
+                            file.deleteOnExit();
+                        }
                         tempFiles.remove(j);
                     }
                 }
@@ -177,6 +119,73 @@ public class TaggerTask extends AsyncTask<Object, Integer, Boolean> {
         }
 
         return success;
+    }
+
+    private boolean tagPath(int index, boolean requiresPermission) throws CannotWriteException, IOException, CannotReadException, InvalidAudioFrameException, TagException, ReadOnlyFileException {
+        final String path = paths.get(index);
+        File orig = new File(path);
+        AudioFile audioFile = AudioFileIO.read(orig);
+        Tag tag = audioFile.getTag();
+        if (tag == null) {
+            return false;
+        }
+
+        TagUpdate tagUpdate = new TagUpdate(tag);
+        tagUpdate.softSetArtist(artistText);
+        tagUpdate.softSetAlbumArtist(albumArtistText);
+        tagUpdate.softSetGenre(genreText);
+        tagUpdate.softSetYear(yearText);
+
+        if (showAlbum) {
+            tagUpdate.softSetAlbum(albumText);
+            tagUpdate.softSetDiscTotal(discTotalText);
+        }
+
+        if (showTrack) {
+            tagUpdate.softSetTitle(titleText);
+            tagUpdate.softSetTrack(trackText);
+            tagUpdate.softSetTrackTotal(trackTotalText);
+            tagUpdate.softSetDisc(discText);
+            tagUpdate.softSetLyrics(lyricsText);
+            tagUpdate.softSetComment(commentText);
+        }
+
+        if (!tagUpdate.hasChanged()) {
+            return true;
+        }
+
+        File temp = null;
+        if (TaggerUtils.requiresPermission(applicationContext, paths)) {
+            temp = new File(applicationContext.getFilesDir(), orig.getName());
+            tempFiles.add(temp);
+            TaggerUtils.copyFile(orig, temp);
+
+            audioFile = AudioFileIO.read(temp);
+            tag = audioFile.getTag();
+            if (tag == null) {
+                return false;
+            }
+        }
+
+        tagUpdate.updateTag(tag);
+        AudioFileIO.write(audioFile);
+
+        if (requiresPermission && temp != null) {
+            DocumentFile documentFile = documentFiles.get(index);
+            if (documentFile != null) {
+                try (ParcelFileDescriptor pfd = applicationContext.getContentResolver().openFileDescriptor(documentFile.getUri(), "w")) {
+                    if (pfd != null) {
+                        try (FileOutputStream fileOutputStream = new FileOutputStream(pfd.getFileDescriptor())) {
+                            TaggerUtils.copyFile(temp, fileOutputStream);
+                        }
+                    }
+                }
+                Files.delete(temp.toPath());
+                tempFiles.remove(temp);
+            }
+        }
+
+        return true;
     }
 
     @Override

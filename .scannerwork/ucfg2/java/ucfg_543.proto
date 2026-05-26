@@ -1,54 +1,25 @@
 
-5com.simplecity.amp_library.utils.AnimUtils#lerp(FFF)FK
-Aapp\src\main\java\com\simplecity\amp_library\utils\AnimUtils.java ("1*÷
-1 (m
-k
- (
-%0float"__calculate*
- (
--*
- (
-
-
-bfloat*
- (
-
-
-afloatn
-l
- (
-%1float"__calculate*
- (
-**
- (
-
-%0float*
- (
-
-
-vfloatn
-l
- (
-%2float"__calculate*
- (
-+*
- (
-
-
-afloat*
- (
-
-%1float"
- (
-
-%2float:
- (%
-
-afloat:
-& (.
-
-bfloat:
-/ (6
-
-vfloatB.",
-*com.simplecity.amp_library.utils.AnimUtilsHX
+Vcom.simplecity.amp_library.http.lastfm.LastFmTrack$Track$TrackAlbum#%field_initializerS
+Iapp\src\main\java\com\simplecity\amp_library\http\lastfm\LastFmTrack.java (&"1*Š
+1
+__unknown_file (<:
+2 (=
+%0java.util.ArrayList"java.util.ArrayListj
+h
+. (?
+%1"java.util.ArrayList#<init>()V*7
+
+__unknown_file (
+
+%0java.util.ArrayListŸ
+œ
+ (@QE
+Ccom.simplecity.amp_library.http.lastfm.LastFmTrack$Track$TrackAlbum"
+images"__id*7
+
+__unknown_file (
+
+%0java.util.ArrayList"
+ (	
+implicit returnBGE
+Ccom.simplecity.amp_library.http.lastfm.LastFmTrack$Track$TrackAlbum

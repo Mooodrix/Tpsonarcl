@@ -1,9 +1,7 @@
 
-Y__sonar_lambda_107$com.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivityg
-]app\src\main\java\com\simplecity\amp_library\ui\screens\search\voice\VoiceSearchActivity.javaM M(}"1*!
-1M' M(2"
-M' M(}
-"":"
-M M(#
-	!unknown!	!Unknown!BJH
-Fcom.simplecity.amp_library.ui.screens.search.voice.VoiceSearchActivity
+mcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivitySmall#getUpdateCommandString()Ljava/lang/String;c
+Yapp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetConfigureActivitySmall.java (!"1*!
+1 (""
+ (6
+""BFD
+Bcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivitySmall

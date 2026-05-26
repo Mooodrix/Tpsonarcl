@@ -1,68 +1,110 @@
 
-\com.afollestad.aesthetic.Aesthetic#lightStatusBarMode(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java¢ ¢(%"startingBlock*Š
+\com.afollestad.aesthetic.Aesthetic#colorNavigationBar(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaƒ ƒ(%"startingBlock*‡
 startingBlock
-¢% ¢(?x
-v
+ƒ% ƒ(:y
+w
 
-¡ ¡(
-%2"
+‚ ‚(
+%5"
 __annotate*+
 
 __unknown_file (
-CheckResult*)
+CheckResult**
 
-__unknown_file (
-
-modeint{
-y
+__unknown_file (
+
+colorintv
+t
 
-¢& ¢(5
-%3"
-__annotate*.
+ƒ& ƒ(/
+%6"
+__annotate*(
 
-__unknown_file (
-AutoSwitchMode*)
-
-__unknown_file (
-
-modeintq
-o
+__unknown_file (
 
-¢: ¢(>
-modeint"__annotation*"
+ColorInt**
+
+__unknown_file (
+
+colorintr
+p
+
+ƒ4 ƒ(9
+colorint"__annotation*"
 
 __unknown_file (
 
-%2*"
+%5*"
 
 __unknown_file (
 
-%3*
-1*’
+%6*
+1*Œ
 1
-£ £(
-j
+„ „(^
+\
+
+„ „(0
+%0java.lang.String"__id*0
+
+__unknown_file (
+nav_bar_color_%sk
+i
+
+„6 „(=
+%1"__id*O
+
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+contextÂ
+¿
+
+„2 „(>
+%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
+
+__unknown_file (&"$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+
+%1ó
+ð
+
+„ „(?
+%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String*"
+
+__unknown_file (
+
+%2Q
+O
+
+„ „(@
+keyjava.lang.String"__id*"
+
+__unknown_file (
+
+%3j
 h
 
-£ £(
+… …(
 
-%0"__id*N
+%4"__id*N
 
 __unknown_file (2*0$
 "com.afollestad.aesthetic.Aesthetic"
-editor_
-]
+editor"4
 
-£ £('
-%1java.lang.String"__id*1
-
-__unknown_file (
-light_status_mode"4
+† †(&$
+"com.afollestad.aesthetic.Aesthetic:
 
-¤ ¤(&$
-"com.afollestad.aesthetic.Aesthetic:
-
-¢& ¢(>
-modeintB&$
+ƒ& ƒ(9
+colorintB&$
 "com.afollestad.aesthetic.AestheticH

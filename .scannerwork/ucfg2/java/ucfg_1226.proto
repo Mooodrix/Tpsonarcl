@@ -1,49 +1,25 @@
 
-Ccom.simplecity.amp_library.ui.views.SnowfallView$Snowflake#snowX()FS
-Gapp\src\main\java\com\simplecity\amp_library\ui\views\SnowfallView.java◊ ◊("1*≥
+=com.simplecity.amp_library.ui.views.SnowfallView#isSnowing()ZS
+Gapp\src\main\java\com\simplecity\amp_library\ui\views\SnowfallView.javaÅ Å("1*Æ
 1
-ÿ ÿ(â
-Ü
+Ç Ç(ç
+ä
 
-ÿ ÿ(
-%0float"__id*e
+Ç Ç(
+%0java.util.List"__id*`
 
-__unknown_file (I*G<
-:com.simplecity.amp_library.ui.views.SnowfallView$Snowflake"
-snowXà
-Ö
+__unknown_file (D*B2
+0com.simplecity.amp_library.ui.views.SnowfallView"
 
-ÿ ÿ( 
-%1float"__id*d
+snowflakeswu
+
+Ç Ç($
+%1boolean"java.util.List#isEmpty()Z*2
 
-__unknown_file (H*F<
-:com.simplecity.amp_library.ui.views.SnowfallView$Snowflake"
-velXq
-o
+__unknown_file (
+
+%0java.util.List2	isEmpty()"
 
-ÿ ÿ( 
-%2"__calculate*
-
-ÿ ÿ(
-+=*
-
-ÿ ÿ( 
-
-%0float*
-
-ÿ ÿ( 
-
-%1floatÅ
-
-
-ÿ ÿ( G<
-:com.simplecity.amp_library.ui.views.SnowfallView$Snowflake"
-snowX"__id*"
-
-__unknown_file (
-
-%2"
-
-ÿ ÿ(!
-""B><
-:com.simplecity.amp_library.ui.views.SnowfallView$SnowflakeX
+Ç Ç(%
+""B42
+0com.simplecity.amp_library.ui.views.SnowfallViewHX

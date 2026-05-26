@@ -1,21 +1,47 @@
 
-ocom.simplecity.amp_library.model.Album$Builder#songPlayCount(I)Lcom/simplecity/amp_library/model/Album$Builder;I
-=app\src\main\java\com\simplecity\amp_library\model\Album.javaˆ ˆ($"1*Þ
-1
-‰ ‰(%Š
-‡
+lcom.simplecity.amp_library.model.Album$Builder#lastPlayed(J)Lcom/simplecity/amp_library/model/Album$Builder;G
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaw w(!"3*œ
+2y" y(,‡
+„
+y y(,@0
+.com.simplecity.amp_library.model.Album$Builder"
 
-‰ ‰(%C0
-.com.simplecity.amp_library.model.Album$Builder"
-songPlayCount"__id*.
+lastPlayed"__id*0
 
-__unknown_file (
-
-	playCountint"@
+__unknown_file (
+
 
-Š Š(20
+lastPlayedlong*
+1*Œ
+3x x(~
+|
+x x(,
+
+%0long"__id*^
+
+__unknown_file (B*@0
+.com.simplecity.amp_library.model.Album$Builder"
+
+lastPlayedu
+s
+x x(,
+%1boolean"	__compare*
+x x(
+>* 
+x x(
+
+
+lastPlayedlong*
+x x(,
+
+
+%0long*
+2
+1*M
+1{ {(">
+{ {(20
 .com.simplecity.amp_library.model.Album$Builder:
+w" w(1
 
-ˆ% ˆ(2
-	playCountintB20
+lastPlayedlongB20
 .com.simplecity.amp_library.model.Album$BuilderH

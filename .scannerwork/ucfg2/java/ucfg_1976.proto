@@ -1,41 +1,7 @@
 
-Rcom.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment#%field_initializer`
-Vapp\src\main\java\com\simplecity\amp_library\ui\screens\nowplaying\PlayerFragment.javaZ Z("1*ı
-1
-__unknown_file (ç
-ä
-
-ó ó(@RA
-?com.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment"
-disposables"__id*"
-
-__unknown_file (
-""ä
-á
-
-™ ™(3OA
-?com.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment"
-
-colorSet"__id*"
-
-__unknown_file (
-""Ü
-É
-
-¬ ¬(KA
-?com.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment"
-song"__id*"
-
-__unknown_file (
-""è
-å
-
-˙ º(TA
-?com.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment"
-paletteTarget"__id*"
-
-__unknown_file (
-"""
-Z Ù(
-implicit returnBCA
-?com.simplecity.amp_library.ui.screens.nowplaying.PlayerFragment
+Ncom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getWidgetLayoutId()IZ
+Papp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetProviderSmall.java* *( "1*!
+1+ +("
++ +(,
+""B=;
+9com.simplecity.amp_library.ui.widgets.WidgetProviderSmallHX

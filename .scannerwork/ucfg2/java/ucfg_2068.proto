@@ -1,18 +1,31 @@
 
-Xcom.simplecity.amp_library.utils.FileBrowser#albumNameComparator()Ljava/util/Comparator;O
-Capp\src\main\java\com\simplecity\amp_library\utils\FileBrowser.java¢ ¢(*"1*±
+?__sonar_lambda_178$com.simplecity.amp_library.utils.FileBrowserO
+Capp\src\main\java\com\simplecity\amp_library\utils\FileBrowser.javaŽ( Ž(g"1*‰
 1
-£( ¨(	‰
-†
+Ž6 Ž(9b
+`
 
-£( ¨(	
-%0"__declareFunction*_
-
-__unknown_file (CA
-?__sonar_lambda_181$com.simplecity.amp_library.utils.FileBrowser"
+Ž6 Ž(g
+%1"__calculate*
 
-£ ¨(
-
+ŽN Ž(O
+-*
+
+Ž6 Ž(M
+""*
+
+ŽP Ž(g
+"""
+
+Ž6 Ž(g
 
-%0B0.
+%1:
+
+Ž) Ž(-
+lhs
+FileObject:
+
+Ž. Ž(1
+rhs
+FileObjectB0.
 ,com.simplecity.amp_library.utils.FileBrowser

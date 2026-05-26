@@ -1,11 +1,11 @@
 
-[com.afollestad.aesthetic.Aesthetic#snackbarTextColor(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaá á($"startingBlock*‡
+ccom.afollestad.aesthetic.Aesthetic#colorIconTitleInactiveRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÄ Ä(,"startingBlock*‡
 startingBlock
-á$ á(9y
+Ä, Ä(Ay
 w
 
-à à(
+Ã Ã(
 %2"
 __annotate*+
 
@@ -17,20 +17,20 @@ __annotate*+
 colorintv
 t
 
-á% á(.
+Ä- Ä(6
 %3"
 __annotate*(
 
 __unknown_file (
 
-ColorInt**
+ColorRes**
 
 __unknown_file (
 
 colorintr
 p
 
-á3 á(8
+Ä; Ä(@
 colorint"__annotation*"
 
 __unknown_file (
@@ -40,30 +40,31 @@ p
 __unknown_file (
 
 %3*
-1*”
+1*‹
 1
-â â(
-j
-h
+Å Å(k
+i
 
-â â(
-
-%0"__id*N
+Å7 Å(>
+%0"__id*O
 
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editora
-_
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+contextöó
 
-â â(#
-%1java.lang.String"__id*3
+Å Å(G
+%1"^com.afollestad.aesthetic.Aesthetic#colorIconTitleActive(I)Lcom/afollestad/aesthetic/Aesthetic;*B
 
-__unknown_file (
-snackbar_text_color"4
+__unknown_file (&$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+""2colorIconTitleActive(I)"
 
-ã ã(&$
-"com.afollestad.aesthetic.Aesthetic:
+Å Å(H
+
+%1:
 
-á% á(8
+Ä- Ä(@
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

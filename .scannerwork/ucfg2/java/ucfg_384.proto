@@ -1,16 +1,142 @@
 
-Ncom.simplecity.amp_library.model.Album#getFolderArtworkFiles()Ljava/util/List;I
-=app\src\main\java\com\simplecity\amp_library\model\Album.javaï ï(+"1*â
-1
-ğ ğ(º
-·
+Ncom.simplecity.amp_library.model.Album#getRemoteArtworkUrl()Ljava/lang/String;I
+=app\src\main\java\com\simplecity\amp_library\model\Album.javaØ Ø(%"6*¾
+2
+Ú Ü(Xƒ
+€
 
-ğ0 ğ(@
-%0java.lang.String"Icom.simplecity.amp_library.model.Album#getArtworkPath()Ljava/lang/String;*F
+Ú Ü(X
+%11java.lang.String"__concat*&
+
+Ú Ü(
+
+%6java.lang.String*'
+
+Ü" Ü(X
+
+%10java.lang.String"'
+
+Ú Ü(Y
+
+%11java.lang.String*´
+3
+Ü" Ü(X
+š
+
+Ü" Ü(X
+%10java.lang.String"Rjava.net.URLEncoder#encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;*3
 
-__unknown_file (*(
-&com.simplecity.amp_library.model.Album"
+__unknown_file ("
+java.net.URLEncoder*4
+
+__unknown_file (
+
+%7java.lang.String*4
+
+__unknown_file (
+
+%9java.lang.String*
+2*‰
+4
+Ú Û(d€
+~
 
-ğ ğ(B
-""B*(
+Ú Û(d
+%5java.lang.String"__concat*&
+
+Ú Û( 
+
+%0java.lang.String*&
+
+Û# Û(d
+
+%4java.lang.Strings
+q
+
+Ú Ü(
+%6java.lang.String"__concat*&
+
+Ú Û(d
+
+%5java.lang.String*
+
+Ü Ü(	
+&album=~
+|
+
+Ü4 Ü(8
+%7java.lang.String"__id*P
+
+__unknown_file (4*2(
+&com.simplecity.amp_library.model.Album"
+nameX
+V
+
+Ü: Ü(P
+%8java.nio.charset.Charset"__id*"
+
+__unknown_file (
+"" 
+
+Ü: Ü(W
+%9java.lang.String"1java.nio.charset.Charset#name()Ljava/lang/String;*<
+
+__unknown_file ( 
+
+%8java.nio.charset.Charset2name()*
+3*³
+5
+Û# Û(dœ
+™
+
+Û# Û(d
+%4java.lang.String"Rjava.net.URLEncoder#encode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;*3
+
+__unknown_file ("
+java.net.URLEncoder*4
+
+__unknown_file (
+
+%1java.lang.String*4
+
+__unknown_file (
+
+%3java.lang.String*
+4*·
+6
+Ú Ú(J–
+“
+
+Ú Û( 
+%0java.lang.String"__concat*G
+
+Ú Ú(J97
+5https://artwork.shuttlemusicplayer.app/api/v1/artwork*
+
+Û Û( 
+
+?artist=Š
+‡
+
+Û5 Û(D
+%1java.lang.String"__id*[
+
+__unknown_file (?*=(
+&com.simplecity.amp_library.model.Album"
+albumArtistNameX
+V
+
+ÛF Û(\
+%2java.nio.charset.Charset"__id*"
+
+__unknown_file (
+"" 
+
+ÛF Û(c
+%3java.lang.String"1java.nio.charset.Charset#name()Ljava/lang/String;*<
+
+__unknown_file ( 
+
+%2java.nio.charset.Charset2name()*
+5B*(
 &com.simplecity.amp_library.model.AlbumH

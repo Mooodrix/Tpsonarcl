@@ -176,20 +176,11 @@ public class TaggerUtils {
             destFile.createNewFile();
         }
 
-        FileChannel source = null;
-        FileChannel destination = null;
-
-        try {
-            source = new FileInputStream(sourceFile).getChannel();
-            destination = new FileOutputStream(destFile).getChannel();
+        try (FileInputStream fileInputStream = new FileInputStream(sourceFile);
+                FileOutputStream fileOutputStream = new FileOutputStream(destFile)) {
+            FileChannel source = fileInputStream.getChannel();
+            FileChannel destination = fileOutputStream.getChannel();
             destination.transferFrom(source, 0, source.size());
-        } finally {
-            if (source != null) {
-                source.close();
-            }
-            if (destination != null) {
-                destination.close();
-            }
         }
     }
 

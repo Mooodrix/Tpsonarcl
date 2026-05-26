@@ -1,15 +1,13 @@
 
-4com.afollestad.aesthetic.BgIconColorState#bgColor()IZ
-Plibraries\aesthetic\src\main\java\com\afollestad\aesthetic\BgIconColorState.java& &("1*ù
-1' '(u
+5com.afollestad.aesthetic.BgIconColorState$1#<init>()VZ
+Plibraries\aesthetic\src\main\java\com\afollestad\aesthetic\BgIconColorState.javaM (N"startingBlock*±
+startingBlockM (Nu
 s
-' '(	
-%0int"__id*V
+M (N
+%0"BiFunction#<init>()V*K
 
-__unknown_file (:*8+
-)com.afollestad.aesthetic.BgIconColorState"	
-bgColor"
-' '(
-	
-%0intB-+
-)com.afollestad.aesthetic.BgIconColorStateX
+__unknown_file (/-
++com.afollestad.aesthetic.BgIconColorState$1"
+M (N
+implicit returnB/-
++com.afollestad.aesthetic.BgIconColorState$1

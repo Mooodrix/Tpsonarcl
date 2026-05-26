@@ -46,20 +46,7 @@ public class ArtworkDialog {
         @SuppressLint("InflateParams")
         View customView = LayoutInflater.from(context).inflate(R.layout.dialog_artwork, null);
 
-        ViewModelAdapter adapter = new ViewModelAdapter();
-
-        RecyclerView.LayoutManager layoutManager = new LinearLayoutManager(context, LinearLayoutManager.HORIZONTAL, false);
-        RecyclerView recyclerView = customView.findViewById(R.id.recyclerView);
-        recyclerView.addItemDecoration(new SpacesItemDecoration(16));
-        recyclerView.setLayoutManager(layoutManager);
-        recyclerView.setHasFixedSize(true);
-        recyclerView.setItemViewCacheSize(0);
-        recyclerView.setRecyclerListener(new RecyclerListener());
-
-        adapter.items.add(0, new ArtworkLoadingView());
-        adapter.notifyDataSetChanged();
-        recyclerView.setAdapter(adapter);
-
+        ViewModelAdapter adapter = setupRecyclerView(context, customView);
         ArtworkView.GlideListener glideListener = artworkView -> {
             int index = adapter.items.indexOf(artworkView);
             if (index != -1) {
@@ -67,58 +54,11 @@ public class ArtworkDialog {
             }
         };
 
-        List<ViewModel> viewModels = new ArrayList<>();
-
         UserSelectedArtwork userSelectedArtwork = ((ShuttleApplication) context.getApplicationContext()).userSelectedArtwork.get(artworkProvider.getArtworkKey());
-        if (userSelectedArtwork != null) {
-            File file = null;
-            if (userSelectedArtwork.path != null) {
-                file = new File(userSelectedArtwork.path);
-            }
-            ArtworkView artworkView = new ArtworkView(userSelectedArtwork.type, artworkProvider, glideListener, file, true);
-            artworkView.setSelected(true);
-            viewModels.add(artworkView);
-        }
-
-        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.MEDIA_STORE) {
-            viewModels.add(new ArtworkView(ArtworkProvider.Type.MEDIA_STORE, artworkProvider, glideListener));
-        }
-        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.TAG) {
-            viewModels.add(new ArtworkView(ArtworkProvider.Type.TAG, artworkProvider, glideListener));
-        }
-        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.REMOTE) {
-            viewModels.add(new ArtworkView(ArtworkProvider.Type.REMOTE, artworkProvider, glideListener));
-        }
-
-        //Dummy Folder ArtworkView - will be replaced or removed depending on availability of folder images
-        ArtworkView folderView = new ArtworkView(ArtworkProvider.Type.FOLDER, null, null);
-        viewModels.add(folderView);
-
-        ArtworkView.ClickListener listener = artworkView -> {
-            Stream.of(viewModels)
-                    .filter(viewModel -> viewModel instanceof ArtworkView)
-                    .forEachIndexed((i, viewModel) -> ((ArtworkView) viewModel).setSelected(viewModel == artworkView));
-            adapter.notifyItemRangeChanged(0, adapter.getItemCount(), 0);
-        };
-
-        Stream.of(viewModels)
-                .filter(viewModel -> viewModel instanceof ArtworkView)
-                .forEach(viewModel -> ((ArtworkView) viewModel).setListener(listener));
-
-        adapter.setItems(viewModels);
-
-        Observable.fromCallable(artworkProvider::getFolderArtworkFiles)
-                .subscribeOn(Schedulers.io())
-                .observeOn(AndroidSchedulers.mainThread())
-                .subscribe(files -> {
-                    adapter.removeItem(adapter.items.indexOf(folderView));
-                    if (files != null) {
-                        Stream.of(files)
-                                .filter(file -> userSelectedArtwork == null || !file.getPath().equals(userSelectedArtwork.path))
-                                .forEach(file ->
-                                        adapter.addItem(new ArtworkView(ArtworkProvider.Type.FOLDER, artworkProvider, glideListener, file, false)));
-                    }
-                }, error -> LogUtils.logException(TAG, "Error getting artwork files", error));
+        List<ViewModel> viewModels = createDefaultArtworkViews(context, artworkProvider, glideListener, userSelectedArtwork);
+        ArtworkView folderView = (ArtworkView) viewModels.get(viewModels.size() - 1);
+        bindArtworkSelectionListener(adapter, viewModels);
+        loadFolderArtwork(context, artworkProvider, adapter, glideListener, userSelectedArtwork, folderView);
 
         return new MaterialDialog.Builder(context)
                 .title(R.string.artwork_edit)
@@ -198,6 +138,68 @@ public class ArtworkDialog {
                         }, error -> LogUtils.logException(TAG, "Error picking from gallery", error)))
                 .cancelable(false)
                 .build();
+    }
+
+    private static ViewModelAdapter setupRecyclerView(Context context, View customView) {
+        ViewModelAdapter adapter = new ViewModelAdapter();
+        RecyclerView recyclerView = customView.findViewById(R.id.recyclerView);
+        recyclerView.addItemDecoration(new SpacesItemDecoration(16));
+        recyclerView.setLayoutManager(new LinearLayoutManager(context, LinearLayoutManager.HORIZONTAL, false));
+        recyclerView.setHasFixedSize(true);
+        recyclerView.setItemViewCacheSize(0);
+        recyclerView.setRecyclerListener(new RecyclerListener());
+        adapter.items.add(0, new ArtworkLoadingView());
+        adapter.notifyDataSetChanged();
+        recyclerView.setAdapter(adapter);
+        return adapter;
+    }
+
+    private static List<ViewModel> createDefaultArtworkViews(Context context, ArtworkProvider artworkProvider, ArtworkView.GlideListener glideListener, UserSelectedArtwork userSelectedArtwork) {
+        List<ViewModel> viewModels = new ArrayList<>();
+        if (userSelectedArtwork != null) {
+            File file = userSelectedArtwork.path != null ? new File(userSelectedArtwork.path) : null;
+            ArtworkView artworkView = new ArtworkView(userSelectedArtwork.type, artworkProvider, glideListener, file, true);
+            artworkView.setSelected(true);
+            viewModels.add(artworkView);
+        }
+        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.MEDIA_STORE) {
+            viewModels.add(new ArtworkView(ArtworkProvider.Type.MEDIA_STORE, artworkProvider, glideListener));
+        }
+        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.TAG) {
+            viewModels.add(new ArtworkView(ArtworkProvider.Type.TAG, artworkProvider, glideListener));
+        }
+        if (userSelectedArtwork == null || userSelectedArtwork.type != ArtworkProvider.Type.REMOTE) {
+            viewModels.add(new ArtworkView(ArtworkProvider.Type.REMOTE, artworkProvider, glideListener));
+        }
+        viewModels.add(new ArtworkView(ArtworkProvider.Type.FOLDER, null, null));
+        return viewModels;
+    }
+
+    private static void bindArtworkSelectionListener(ViewModelAdapter adapter, List<ViewModel> viewModels) {
+        ArtworkView.ClickListener listener = artworkView -> {
+            Stream.of(viewModels)
+                    .filter(viewModel -> viewModel instanceof ArtworkView)
+                    .forEachIndexed((i, viewModel) -> ((ArtworkView) viewModel).setSelected(viewModel == artworkView));
+            adapter.notifyItemRangeChanged(0, adapter.getItemCount(), 0);
+        };
+        Stream.of(viewModels)
+                .filter(viewModel -> viewModel instanceof ArtworkView)
+                .forEach(viewModel -> ((ArtworkView) viewModel).setListener(listener));
+        adapter.setItems(viewModels);
+    }
+
+    private static void loadFolderArtwork(Context context, ArtworkProvider artworkProvider, ViewModelAdapter adapter, ArtworkView.GlideListener glideListener, UserSelectedArtwork userSelectedArtwork, ArtworkView folderView) {
+        Observable.fromCallable(artworkProvider::getFolderArtworkFiles)
+                .subscribeOn(Schedulers.io())
+                .observeOn(AndroidSchedulers.mainThread())
+                .subscribe(files -> {
+                    adapter.removeItem(adapter.items.indexOf(folderView));
+                    if (files != null) {
+                        Stream.of(files)
+                                .filter(file -> userSelectedArtwork == null || !file.getPath().equals(userSelectedArtwork.path))
+                                .forEach(file -> adapter.addItem(new ArtworkView(ArtworkProvider.Type.FOLDER, artworkProvider, glideListener, file, false)));
+                    }
+                }, error -> LogUtils.logException(TAG, "Error getting artwork files", error));
     }
 
     @Nullable

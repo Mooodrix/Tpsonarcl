@@ -68,7 +68,8 @@ public class ColorHelper {
         double[] lab = new double[3];
         ColorUtilsFromCompat.colorToLAB(findFg ? fg : bg, lab);
 
-        double low = 0, high = lab[0];
+        double low = 0;
+        double high = lab[0];
         final double a = lab[1], b = lab[2];
         for (int i = 0; i < 15 && high - low > 0.00001; i++) {
             final double l = (low + high) / 2;
@@ -166,10 +167,14 @@ public class ColorHelper {
      * @return the changed color
      */
     private static int changeColorLightness(int baseColor, int amount) {
-        final double[] result = ColorUtilsFromCompat.getTempDouble3Array();
-        ColorUtilsFromCompat.colorToLAB(baseColor, result);
-        result[0] = Math.max(Math.min(100, result[0] + amount), 0);
-        return ColorUtilsFromCompat.LABToColor(result[0], result[1], result[2]);
+        try {
+            final double[] result = ColorUtilsFromCompat.getTempDouble3Array();
+            ColorUtilsFromCompat.colorToLAB(baseColor, result);
+            result[0] = Math.max(Math.min(100, result[0] + amount), 0);
+            return ColorUtilsFromCompat.LABToColor(result[0], result[1], result[2]);
+        } finally {
+            ColorUtilsFromCompat.releaseTempDouble3Array();
+        }
     }
 
     public static int resolvePrimaryColor(Context context, int backgroundColor) {
@@ -265,10 +270,13 @@ public class ColorHelper {
          */
         @FloatRange(from = 0.0, to = 1.0)
         public static double calculateLuminance(@ColorInt int color) {
-            final double[] result = getTempDouble3Array();
-            colorToXYZ(color, result);
-            // Luminance is the Y component
-            return result[1] / 100;
+            try {
+                final double[] result = getTempDouble3Array();
+                colorToXYZ(color, result);
+                return result[1] / 100;
+            } finally {
+                releaseTempDouble3Array();
+            }
         }
 
         /**
@@ -494,13 +502,23 @@ public class ColorHelper {
         static int LABToColor(@FloatRange(from = 0f, to = 100) final double l,
                 @FloatRange(from = -128, to = 127) final double a,
                 @FloatRange(from = -128, to = 127) final double b) {
-            final double[] result = getTempDouble3Array();
-            LABToXYZ(l, a, b, result);
-            return XYZToColor(result[0], result[1], result[2]);
+            try {
+                final double[] result = getTempDouble3Array();
+                LABToXYZ(l, a, b, result);
+                return XYZToColor(result[0], result[1], result[2]);
+            } finally {
+                releaseTempDouble3Array();
+            }
         }
 
         private static int constrain(int amount, int low, int high) {
-            return amount < low ? low : (amount > high ? high : amount);
+            if (amount < low) {
+                return low;
+            }
+            if (amount > high) {
+                return high;
+            }
+            return amount;
         }
 
         private static float constrain(float amount, float low, float high) {
@@ -520,6 +538,10 @@ public class ColorHelper {
                 TEMP_ARRAY.set(result);
             }
             return result;
+        }
+
+        static void releaseTempDouble3Array() {
+            TEMP_ARRAY.remove();
         }
 
         /**

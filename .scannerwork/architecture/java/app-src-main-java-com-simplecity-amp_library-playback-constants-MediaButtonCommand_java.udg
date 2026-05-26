@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791704843*java2.Bº
+1.0Mooodrix_TpsonarclJavaFrontend"1779797019638*java2.BÉ
 \
 Wapp/src/main/java/com/simplecity/amp_library/playback/constants/MediaButtonCommand.java2
 	
@@ -12,8 +12,8 @@ Wapp/src/main/java/com/simplecity/amp_library/playback/constants/MediaButtonComm
 -com.simplecity.amp_library.playback.constants7
 E
 @com.simplecity.amp_library.playback.constants.MediaButtonCommand9
-
-	interface10
+
+class10
 
 access11
 
@@ -22,7 +22,7 @@ E
 
 full-range13
 
-(3:1)-(15:2)14
+(3:1)-(18:2)14
 
 simple-name15
 
@@ -32,66 +32,76 @@ Icom.simplecity.amp_library.playback.constants.MediaButtonCommand.CMD_NAME18
 
 field19
 
-(4:5)-(4:33)20
+(5:5)-(5:53)20
 
 CMD_NAME21
 S
 Mcom.simplecity.amp_library.playback.constants.MediaButtonCommand.TOGGLE_PAUSE23
 
-(5:5)-(5:41)24
+(6:5)-(6:61)24
 
 TOGGLE_PAUSE25
 K
 Ecom.simplecity.amp_library.playback.constants.MediaButtonCommand.STOP27
 
-(6:5)-(6:26)28
+(7:5)-(7:46)28
 
 
 STOP29
 L
 Fcom.simplecity.amp_library.playback.constants.MediaButtonCommand.PAUSE31
 
-(7:5)-(7:28)32
+(8:5)-(8:48)32
 
 PAUSE33
 K
 Ecom.simplecity.amp_library.playback.constants.MediaButtonCommand.PLAY35
 
-(8:5)-(8:26)36
+(9:5)-(9:46)36
 
 
 PLAY37
 O
 Icom.simplecity.amp_library.playback.constants.MediaButtonCommand.PREVIOUS39
-
-(9:5)-(9:34)40
+
+(10:5)-(10:54)40
 
 PREVIOUS41
 K
 Ecom.simplecity.amp_library.playback.constants.MediaButtonCommand.NEXT43
 
-(10:5)-(10:26)44
+(11:5)-(11:46)44
 
 
 NEXT45
 V
 Pcom.simplecity.amp_library.playback.constants.MediaButtonCommand.TOGGLE_FAVORITE47
 
-(11:5)-(11:47)48
+(12:5)-(12:67)48
 
 TOGGLE_FAVORITE49
 X
 Rcom.simplecity.amp_library.playback.constants.MediaButtonCommand.FROM_MEDIA_BUTTON51
 
-(12:5)-(12:50)52
+(13:5)-(13:70)52
 
 FROM_MEDIA_BUTTON53
 U
 Ocom.simplecity.amp_library.playback.constants.MediaButtonCommand.FORCE_PREVIOUS55
 
-(14:5)-(14:37)56
+(14:5)-(14:57)56
 
-FORCE_PREVIOUS57J
+FORCE_PREVIOUS57
+P
+Jcom.simplecity.amp_library.playback.constants.MediaButtonCommand#<init>()V59
+
+method60
+
+private61
+
+(16:5)-(17:6)62
+
+calls63J
 
 1
 12
@@ -101,11 +111,27 @@ Ocom.simplecity.amp_library.playback.constants.MediaButtonCommand.FORCE_PREVIOUS
 4 Z
 
 5
-5768jß
+5768j®
+M
+58G
+585960 *
+1 (28:5B$
+
+
+11
+61
+
+
+13
+62
+
+
+15
+16
 M
 22G
 222319 *
-1 (28:5B$
+1  (,28:5B$
 
 
 11
@@ -121,7 +147,7 @@ M
 M
 30G
 303119 *
-1 (28:5B$
+1  (%28:5B$
 
 
 11
@@ -137,7 +163,7 @@ M
 M
 54G
 545519 *
-1 (28:5B$
+1  (.28:5B$
 
 
 11
@@ -153,7 +179,7 @@ M
 G
 8B
 8910 *
-1 ($:5B$
+1 (&:5B$
 
 
 11
@@ -169,7 +195,7 @@ G
 M
 50G
 505119 *
-1 (28:5B$
+1  (128:5B$
 
 
 11
@@ -185,7 +211,9 @@ M
 M
 38G
 383919 *
-1	 	(28:5B$
+1
+  
+((28:5B$
 
 
 11
@@ -201,9 +229,7 @@ M
 M
 42G
 424319 *
-1
- 
-(28:5B$
+1  ($28:5B$
 
 
 11
@@ -219,7 +245,7 @@ M
 M
 34G
 343519 *
-1 (28:5B$
+1	  	($28:5B$
 
 
 11
@@ -235,7 +261,7 @@ M
 M
 26G
 262719 *
-1 (28:5B$
+1  ($28:5B$
 
 
 11
@@ -251,7 +277,7 @@ M
 M
 46G
 464719 *
-1 (28:5B$
+1  (/28:5B$
 
 
 11
@@ -267,7 +293,7 @@ M
 M
 17G
 171819 *
-1 (28:5B$
+1  ((28:5B$
 
 
 11
@@ -279,4 +305,7 @@ M
 
 
 15
-21
+21r
+
+58863*
+1 (

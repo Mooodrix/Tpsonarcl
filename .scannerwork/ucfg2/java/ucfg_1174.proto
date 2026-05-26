@@ -1,14 +1,19 @@
 
-acom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLarge#screenName()Ljava/lang/String;c
-Yapp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetConfigureActivityLarge.java ("1*ù
-1 (h
-f
- (
-%0java.lang.String"__id*<
+Acom.simplecity.amp_library.ui.screens.main.MainActivity#<init>()VX
+Napp\src\main\java\com\simplecity\amp_library\ui\screens\main\MainActivity.java4 4("startingBlock*ô
+startingBlock4 4(∂
+≥
+4 4(
+%0"Jcom.simplecity.amp_library.ui.screens.main.MainActivity#%field_initializer*W
 
-__unknown_file ( 
-WidgetConfigureActivityLarge"$
- (
-
-%0java.lang.StringBFD
-Bcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLarge
+__unknown_file (;9
+7com.simplecity.amp_library.ui.screens.main.MainActivityß
+§
+4 4(
+%1";com.simplecity.amp_library.ui.common.BaseActivity#<init>()V*W
+
+__unknown_file (;9
+7com.simplecity.amp_library.ui.screens.main.MainActivity"
+4 4(
+implicit returnB;9
+7com.simplecity.amp_library.ui.screens.main.MainActivity

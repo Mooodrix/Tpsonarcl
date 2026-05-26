@@ -126,13 +126,13 @@ public class TaggerDialog extends DialogFragment {
             albumArtist = (AlbumArtist) model;
 
             originalSongPaths = Stream.of(albumArtist.albums)
-                    .flatMap(value -> Stream.of(value.paths))
+                    .flatMap(value -> Stream.of(value.getPaths()))
                     .toList();
             showAlbum = false;
             showTrack = false;
         } else if (model instanceof Album) {
             album = (Album) model;
-            originalSongPaths = album.paths;
+            originalSongPaths = album.getPaths();
             showTrack = false;
         } else if (model instanceof Song) {
             song = (Song) model;

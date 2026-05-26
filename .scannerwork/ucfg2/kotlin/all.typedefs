@@ -358,12 +358,16 @@ Lcom.simplecity.amp_library.ui.screens.album.list.AlbumListFragment$Companionj
 =com.simplecity.amp_library.utils.playlists.PlaylistMenuHelperjava.lang.Objectà
 createPlaylistMenu(LSubMenu;)gcom.simplecity.amp_library.utils.playlists.PlaylistMenuHelper#createPlaylistMenu(LSubMenu;)LDisposable;ã
 createPlaylistMenu(LSubMenu;Z)icom.simplecity.amp_library.utils.playlists.PlaylistMenuHelper#createPlaylistMenu(LSubMenu;Z)LCompletable;ô
-%createUpdatingPlaylistMenu(LSubMenu;)pcom.simplecity.amp_library.utils.playlists.PlaylistMenuHelper#createUpdatingPlaylistMenu(LSubMenu;)LCompletable;ò
-Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogjava.lang.Object≠
-+idForPlaylistObservable(Ljava/lang/String;)~com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#idForPlaylistObservable(Ljava/lang/String;)LSingle;Ö
+%createUpdatingPlaylistMenu(LSubMenu;)pcom.simplecity.amp_library.utils.playlists.PlaylistMenuHelper#createUpdatingPlaylistMenu(LSubMenu;)LCompletable;˜
+Jcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialogjava.lang.Objectñ
+#bindDefaultPlaylistName(LEditText;)ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#bindDefaultPlaylistName(LEditText;)V‚
+=createPlaylistDialogBuilder(LView;LEditText;Ljava/util/List;)†com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#createPlaylistDialogBuilder(LView;LEditText;Ljava/util/List;)LMaterialDialog.Builder;≠
++idForPlaylistObservable(Ljava/lang/String;)~com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#idForPlaylistObservable(Ljava/lang/String;)LSingle;
+inflatePlaylistView()fcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#inflatePlaylistView()LView;Ö
 makePlaylistName()ocom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#makePlaylistName()Ljava/lang/String;v
 onAttach(LContext;)_com.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onAttach(LContext;)Vá
-onCreateDialog(LBundle;)kcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;~
+onCreateDialog(LBundle;)kcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#onCreateDialog(LBundle;)LDialog;›
+FsavePlaylist(Ljava/lang/String;Ljava/util/List;Landroid.app.Activity;)ícom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#savePlaylist(Ljava/lang/String;Ljava/util/List;Landroid.app.Activity;)V~
 show(LFragmentManager;)ccom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog#show(LFragmentManager;)VÀ
 Tcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$Companionjava.lang.Object‡
 newInstance(Ljava/util/List;)æcom.simplecity.amp_library.ui.screens.playlist.dialog.CreatePlaylistDialog$Companion#newInstance(Ljava/util/List;)Lcom/simplecity/amp_library/ui/screens/playlist/dialog/CreatePlaylistDialog;õ
@@ -767,11 +771,7 @@ AlistPlaylists(Ljava/lang/String;Lkotlin/jvm/functions/Function1;)wcom.simpleci
 MlistSongs(Ljava/lang/String;Ljava/lang/Long;Lkotlin/jvm/functions/Function1;)Écom.simplecity.amp_library.androidauto.MediaIdHelper#listSongs(Ljava/lang/String;Ljava/lang/Long;Lkotlin/jvm/functions/Function1;)V±
  parseMediaId(Ljava/lang/String;)åcom.simplecity.amp_library.androidauto.MediaIdHelper#parseMediaId(Ljava/lang/String;)Lcom/simplecity/amp_library/androidauto/MediaIdWrapper;Ç
 toMediaItem(Ljava/lang/String;)_com.simplecity.amp_library.androidauto.MediaIdHelper#toMediaItem(Ljava/lang/String;)LMediaItem;O
-;com.simplecity.amp_library.data.Repository$GenresRepositoryjava.lang.Object:
-kotlin.Throwablejava.io.Serializablejava.lang.Object*
-java.lang.Exceptionjava.lang.Throwable1
-java.lang.RuntimeExceptionjava.lang.Exception=
-java.lang.IllegalStateExceptionjava.lang.RuntimeException#
+;com.simplecity.amp_library.data.Repository$GenresRepositoryjava.lang.Object#
 kotlin.Functionjava.lang.Object#
 kotlin.Function1kotlin.FunctionU
 Acom.simplecity.amp_library.ui.screens.songs.list.SongListContractjava.lang.Objectê
@@ -904,7 +904,11 @@ DremoveFromPlaylist(LPlaylist;LSong;Lkotlin/jvm/functions/Function1;)ãcom.simp
 showUpgradeDialog()Jcom.simplecity.amp_library.ui.views.PlayerViewAdapter#showUpgradeDialog()V]
 shuffleChanged(I)Hcom.simplecity.amp_library.ui.views.PlayerViewAdapter#shuffleChanged(I)Va
 totalTimeChanged(J)Jcom.simplecity.amp_library.ui.views.PlayerViewAdapter#totalTimeChanged(J)Vk
-trackInfoChanged(LSong;)Ocom.simplecity.amp_library.ui.views.PlayerViewAdapter#trackInfoChanged(LSong;)VB
+trackInfoChanged(LSong;)Ocom.simplecity.amp_library.ui.views.PlayerViewAdapter#trackInfoChanged(LSong;)V:
+kotlin.Throwablejava.io.Serializablejava.lang.Object*
+java.lang.Exceptionjava.lang.Throwable1
+java.lang.RuntimeExceptionjava.lang.ExceptionE
+'java.lang.UnsupportedOperationExceptionjava.lang.RuntimeExceptionB
 .com.simplecity.amp_library.di.app.AppComponentjava.lang.ObjectJ
 6com.simplecity.amp_library.di.app.AppComponent$Builderjava.lang.Objectx
 dcom.simplecity.amp_library.ui.screens.playlist.dialog.DeletePlaylistConfirmationDialogFragmentModulejava.lang.ObjectU

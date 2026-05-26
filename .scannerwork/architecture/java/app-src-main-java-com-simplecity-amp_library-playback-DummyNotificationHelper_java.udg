@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791705704*java2.Bè
+1.0Mooodrix_TpsonarclJavaFrontend"1779797020493*java2.Bâ
 W
 Rapp/src/main/java/com/simplecity/amp_library/playback/DummyNotificationHelper.java2
 	
@@ -21,8 +21,8 @@ Rapp/src/main/java/com/simplecity/amp_library/playback/DummyNotificationHelper.j
 
 
 full-range13
-
-(14:1)-(101:2)14
+
+(14:1)-(96:2)14
 
 simple-name15
 
@@ -56,12 +56,12 @@ Fcom.simplecity.amp_library.playback.DummyNotificationHelper.CHANNEL_ID32
 
 
 CHANNEL_ID34
-Y
-Scom.simplecity.amp_library.playback.DummyNotificationHelper.NOTIFICATION_STOP_DELAY36
+W
+Qcom.simplecity.amp_library.playback.DummyNotificationHelper.notificationStopDelay36
 
-(27:5)-(27:56)37
-
-NOTIFICATION_STOP_DELAY38
+(27:5)-(27:54)37
+
+notificationStopDelay38
 ]
 Wcom.simplecity.amp_library.playback.DummyNotificationHelper.dummyNotificationDisposable40
 
@@ -98,7 +98,7 @@ references58
 c
 ]com.simplecity.amp_library.playback.DummyNotificationHelper#showDummyNotification(LService;)V60
 
-(36:5)-(71:6)61
+(36:5)-(69:6)61
 
 showDummyNotification62
 %
@@ -114,15 +114,15 @@ $Recovered#typeBindingLNotification;071
 V
 Pcom.simplecity.amp_library.playback.DummyNotificationHelper#teardown(LService;)V73
 
-(73:5)-(80:6)74
+(71:5)-(78:6)74
 
 teardown75
 e
 _com.simplecity.amp_library.playback.DummyNotificationHelper#removeDummyNotification(LService;)V77
 
 calls78
-
-(82:5)-(100:6)79
+
+(80:5)-(95:6)79
 
 removeDummyNotification80J
 
@@ -141,8 +141,8 @@ _com.simplecity.amp_library.playback.DummyNotificationHelper#removeDummyNotifica
 M
 72G
 727355 *
-1I
- I(28:5B$
+1G
+ G(28:5B$
 
 
 11
@@ -225,7 +225,7 @@ M
 M
 76G
 767755 *
-1R R()28:5B$
+1P P()28:5B$
 
 
 11
@@ -244,22 +244,6 @@ M
 
 66
 666745
-M
-35G
-353619 *
-1 (/28:5B$
-
-
-11
-20
-
-
-13
-37
-
-
-15
-38
 
 50
 505145
@@ -315,6 +299,22 @@ M
 
 70
 707145
+M
+35G
+353619 *
+1 (-28:5B$
+
+
+11
+20
+
+
+13
+37
+
+
+15
+38
 
 47
 474845
@@ -364,148 +364,148 @@ M
 1$  $('
 
 592358*
-1& &(,
+1%@ %(Z
 
 596646*
-1'% '(8
+1&% &(8
 
 596652*
-1' '($
+1& &($
 
 596652*
-1'T '(g
+1&T &(g
 
 596846*
-1(% ((,
+1'% '(,
 
 596852*
-1( (($
+1' '($
 
 593158*
-1(Z ((d
+1'Z '(d
 
 593158*
-1*7 *(A
+1)7 )(A
 
 597046*
-13 3(*
+12 2(*
 
 597052*
-13 3(
+12 2(
 
 597052*
-131 3(=
+121 2(=
 
 593158*
-13O 3(Y
+12O 2(Y
 
 591758*
-19, 9(A
+18, 8(A
 
 592758*
-1; ;()
+1: :()
 
 591758*
-1<- <(B
+1;- ;(B
 
 592358*
-1? ?(+
+1> >(+
 
 594352*
-1C C((
+1A A((
 
 593958*
-1C C((
+1A A((
 
 593958*
-1D D((
+1B B((
 
 594352*
-1D D((
+1B B((
 
 593958*
-1D D((
+1B B((
 
 594352*
-1F	 F($
+1D	 D($
 
 593958*
-1F	 F($
+1D	 D($
 
 593558*
-1F9 F(P
+1D9 D(N
 
 726365*
-1I I(
+1G G(
 
 726346*
-1I I("
+1G G("
 
 726352*
-1I I(
+1G G(
 
 72858*
-1K	 K( 
+1I	 I( 
 
 727678*
-1K	 K( 
+1I	 I( 
 
 724352*
-1M M((
+1K K((
 
 723958*
-1M M((
+1K K((
 
 723958*
-1N N((
+1L L((
 
 724352*
-1N N((
+1L L((
 
 723958*
-1N N((
+1L L((
 
 766365*
-1R* R(1
+1P* P(1
 
 766346*
-1R2 R(9
+1P2 P(9
 
 766352*
-1R* R(1
+1P* P(1
 
 762358*
-1T T(+
+1Q? Q(Y
 
 764352*
-1V V(0
+1R R(,
 
 763958*
-1V V(0
+1R R(,
 
 763958*
-1W W(0
+1S S(,
 
 764352*
-1W W(0
+1S S(,
 
 763958*
-1W W(0
+1S S(,
 
 762758*
-1Z Z()
+1V V(%
 
 766646*
-1^% ^(8
+1Z! Z(4
 
 766652*
-1^ ^($
+1Z Z( 
 
 766652*
-1^T ^(g
+1ZP Z(c
 
 761758*
-1_, _(A
+1[( [(=
 
 762358*
-1a a(+
+1] ]('

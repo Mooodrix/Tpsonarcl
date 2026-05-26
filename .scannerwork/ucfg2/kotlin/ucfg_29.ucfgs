@@ -169,27 +169,63 @@ Ucom.simplecity.amp_library.ui.views.PlayerViewAdapter#presentTagEditorDialog(LS
 implicit return:#
 M% M(6
 songsjava.util.ListB97
-5com.simplecity.amp_library.ui.views.PlayerViewAdapterHÚ
+5com.simplecity.amp_library.ui.views.PlayerViewAdapterHè
 Hcom.simplecity.amp_library.ui.views.PlayerViewAdapter#shareSong(LSong;)Vh
-^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktQ Q("0*>
-0Q Q("/
+^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktQ Q("0*þ
+0Q Q(db
+R R(--
+%0'java.lang.UnsupportedOperationException"'java.lang.UnsupportedOperationExceptionƒ
+€
+R R(-
+%1"1java.lang.UnsupportedOperationException#<init>()V*;
+R R(-/
+-
+%0'java.lang.UnsupportedOperationException*
+1*I
+1
+__unknown_file ("*
 
-__unknown_file (
-implicit return:$
+__unknown_file (
+
+early exit:$
 Q Q(%
 songjava.lang.ObjectB97
-5com.simplecity.amp_library.ui.views.PlayerViewAdapterHÄ
+5com.simplecity.amp_library.ui.views.PlayerViewAdapterHhÒ
 Xcom.simplecity.amp_library.ui.views.PlayerViewAdapter#presentRingtonePermissionDialog()Vh
-^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktU U(0"0*>
-0U U("/
+^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktU U(0"0*þ
+0U U(db
+V V(--
+%0'java.lang.UnsupportedOperationException"'java.lang.UnsupportedOperationExceptionƒ
+€
+V V(-
+%1"1java.lang.UnsupportedOperationException#<init>()V*;
+V V(-/
+-
+%0'java.lang.UnsupportedOperationException*
+1*I
+1
+__unknown_file ("*
 
-__unknown_file (
-implicit returnB97
-5com.simplecity.amp_library.ui.views.PlayerViewAdapterH»
+__unknown_file (
+
+early exitB97
+5com.simplecity.amp_library.ui.views.PlayerViewAdapterHhÉ
 Ocom.simplecity.amp_library.ui.views.PlayerViewAdapter#showRingtoneSetMessage()Vh
-^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktY Y('"0*>
-0Y Y("/
+^C:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/views/PlayerViewAdapter.ktY Y('"0*þ
+0Y Y(db
+Z Z(--
+%0'java.lang.UnsupportedOperationException"'java.lang.UnsupportedOperationExceptionƒ
+€
+Z Z(-
+%1"1java.lang.UnsupportedOperationException#<init>()V*;
+Z Z(-/
+-
+%0'java.lang.UnsupportedOperationException*
+1*I
+1
+__unknown_file ("*
 
-__unknown_file (
-implicit returnB97
-5com.simplecity.amp_library.ui.views.PlayerViewAdapterH
+__unknown_file (
+
+early exitB97
+5com.simplecity.amp_library.ui.views.PlayerViewAdapterHh

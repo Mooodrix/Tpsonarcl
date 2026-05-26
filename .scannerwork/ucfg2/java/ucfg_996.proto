@@ -1,46 +1,37 @@
 
-,com.afollestad.aesthetic.Util#stripAlpha(I)IN
-Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.javaW W("startingBlock*ü
-startingBlockW W(3t
-r
-V V(
-%0"
-__annotate*(
+Wcom.simplecity.amp_library.glide.fetcher.FolderFetcher#getStream()Ljava/io/InputStream;W
+Mapp\src\main\java\com\simplecity\amp_library\glide\fetcher\FolderFetcher.java (#"3*!
+2 (""
+ (6
+""*“
+3 (‰
+†
+ (
+%0java.io.File"__id*`
 
-__unknown_file (
-
-ColorInt**
-
-__unknown_file (
-
-colorintt
-r
-W W((
-%1"
-__annotate*(
-
-__unknown_file (
-
-ColorInt**
-
-__unknown_file (
-
-colorintp
+__unknown_file (D*B8
+6com.simplecity.amp_library.glide.fetcher.FolderFetcher"
+filep
 n
-W- W(2
-colorint"__annotation*"
+ (
+%1boolean"	__compare*
+ (
+==* 
+ (
+
+%0java.io.File*
+ (
+""*
+2
+1*­
+1 (‰
+†
++ (/
+%2java.io.File"__id*`
 
-__unknown_file (
-
-%0*"
-
-__unknown_file (
-
-%1*
-1*!
-1X X("
-X X(N
-"":
-W W(2
-colorintB!"
-com.afollestad.aesthetic.UtilHX
+__unknown_file (D*B8
+6com.simplecity.amp_library.glide.fetcher.FolderFetcher"
+file"
+ (1
+""B:8
+6com.simplecity.amp_library.glide.fetcher.FolderFetcher

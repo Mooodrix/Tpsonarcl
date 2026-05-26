@@ -1,69 +1,16 @@
 
-`com.afollestad.aesthetic.Aesthetic#colorIconTitleInactive(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaæ æ()"startingBlock*á
+/com.afollestad.aesthetic.Aesthetic$10#<init>()VU
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaêH ê(I"startingBlock*Ø
 startingBlock
-æ) æ(>y
-w
+êH ê(Io
+m
 
-Ω Ω(
-%2"
-__annotate*+
+êH ê(I
+%0"Function#<init>()V*E
 
-__unknown_file (
-CheckResult**
-
-__unknown_file (
-
-colorintv
-t
+__unknown_file ()'
+%com.afollestad.aesthetic.Aesthetic$10"!
 
-æ* æ(3
-%3"
-__annotate*(
-
-__unknown_file (
-
-ColorInt**
-
-__unknown_file (
-
-colorintr
-p
-
-æ8 æ(=
-colorint"__annotation*"
-
-__unknown_file (
-
-%2*"
-
-__unknown_file (
-
-%3*
-1*ö
-1
-ø ø(
-j
-h
-
-ø ø(
-
-%0"__id*N
-
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editorg
-e
-
-ø ø(/
-%1java.lang.String"__id*9
-
-__unknown_file (
-icon_title_inactive_color"4
-
-¿ ¿(&$
-"com.afollestad.aesthetic.Aesthetic:
-
-æ* æ(=
-colorintB&$
-"com.afollestad.aesthetic.AestheticH
+êH ê(I
+implicit returnB)'
+%com.afollestad.aesthetic.Aesthetic$10

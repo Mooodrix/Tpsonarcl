@@ -1,16 +1,16 @@
 
-Kcom.simplecity.amp_library.utils.SettingsManager#ignoreMediaStoreArtwork()ZS
-Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.javaà à(*"1*“
+Dcom.simplecity.amp_library.utils.SettingsManager#queueSwipeLocked()ZS
+Gapp\src\main\java\com\simplecity\amp_library\utils\SettingsManager.javaÔ Ô(#"1*„
 1
-á á(l
-j
+Õ Õ(]
+[
 
-á á(0
-%0java.lang.String"__id*>
+Õ Õ(-
+%0java.lang.String"__id*/
 
-__unknown_file (" 
-pref_ignore_mediastore_artwork"
+__unknown_file (
+pref_lock_queue"
 
-á á(9
+Õ Õ(6
 ""B42
 0com.simplecity.amp_library.utils.SettingsManagerHX

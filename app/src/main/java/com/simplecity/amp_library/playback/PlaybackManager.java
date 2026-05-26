@@ -55,8 +55,6 @@ public class PlaybackManager implements Playback.Callbacks {
 
     private SettingsManager settingsManager;
 
-    private boolean playOnQueueReload = false;
-
     @NonNull
     Playback playback;
 
@@ -136,8 +134,9 @@ public class PlaybackManager implements Playback.Callbacks {
         }
 
         disposables.add(queueManager.reloadQueue(() -> {
-                    load(true, playOnQueueReload, playbackSettingsManager.getSeekPosition());
-                    playOnQueueReload = false;
+                    final boolean playWhenReady = queueManager.playWhenReloadCompletes;
+                    queueManager.playWhenReloadCompletes = false;
+                    load(true, playWhenReady, playbackSettingsManager.getSeekPosition());
                     return Unit.INSTANCE;
                 })
         );
@@ -348,7 +347,7 @@ public class PlaybackManager implements Playback.Callbacks {
     private void restoreBookmark() {
         // Go to bookmark if needed
         if (queueManager.getCurrentSong() != null && queueManager.getCurrentSong().isPodcast) {
-            long bookmark = queueManager.getCurrentSong().bookMark;
+            long bookmark = queueManager.getCurrentSong().getBookMark();
             // Start playing a little bit before the bookmark, so it's easier to get back in to the narrative.
             seekTo(bookmark - 5000);
         }
@@ -525,7 +524,7 @@ public class PlaybackManager implements Playback.Callbacks {
         } else if (queueManager.getCurrentPlaylist().isEmpty()) {
             // This is mostly so that if you press 'play' on a bluetooth headset without ever having played anything before, it will still play something.
             if (queueManager.queueReloading) {
-                playOnQueueReload = true;
+                queueManager.playWhenReloadCompletes = true;
             } else {
                 playAutoShuffleList();
             }
@@ -552,7 +551,7 @@ public class PlaybackManager implements Playback.Callbacks {
                 pos = 0;
             }
 
-            currentSong.bookMark = pos;
+            currentSong.setBookMark(pos);
 
             try {
                 // Write 'pos' to the bookmark field

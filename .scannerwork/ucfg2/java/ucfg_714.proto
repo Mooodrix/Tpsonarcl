@@ -1,14 +1,9 @@
 
-dcom.simplecity.amp_library.ui.widgets.WidgetProviderLarge#getUpdateCommandString()Ljava/lang/String;Z
-Papp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetProviderLarge.java   (("1*–
-1! !(!a
-_
-! !(!
-%0java.lang.String"__id*5
-
-__unknown_file (
-appwidgetupdate_large"$
-! !("
-
-%0java.lang.StringB=;
-9com.simplecity.amp_library.ui.widgets.WidgetProviderLargeH
+G__sonar_lambda_29$com.simplecity.amp_library.ui.views.LockActionBarViewV
+Lapp\src\main\java\com\simplecity\amp_library\ui\views\LockActionBarView.javaY Y(R"1*!
+1Y0 Y(@"
+Y0 Y(R
+"":"
+Y Y(,
+	!unknown!	!Unknown!B97
+5com.simplecity.amp_library.ui.views.LockActionBarView

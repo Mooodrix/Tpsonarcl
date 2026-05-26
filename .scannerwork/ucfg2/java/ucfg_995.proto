@@ -1,245 +1,14 @@
 
-/com.afollestad.aesthetic.Util#blendColors(IIF)IN
-Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.java8 8("startingBlock*ø
-startingBlock8 8(=v
-t
-7 7(
-%13"
-__annotate*(
+Qcom.simplecity.amp_library.glide.fetcher.FolderFetcher#getTag()Ljava/lang/String;W
+Mapp\src\main\java\com\simplecity\amp_library\glide\fetcher\FolderFetcher.java ("1*Ž
+1 (Y
+W
+ (
+%0java.lang.String"__id*-
 
-__unknown_file (
-
-ColorInt*+
-
-__unknown_file (
-
-color1intN
-L
-8 8(#
-color1int"__annotation*#
-
-__unknown_file (
-
-%13v
-t
-7 7(
-%14"
-__annotate*(
-
-__unknown_file (
-
-ColorInt*+
-
-__unknown_file (
-
-color2intN
-L
-8) 8(/
-color2int"__annotation*#
-
-__unknown_file (
-
-%14w
-u
-7 7(
-%15"
-__annotate*(
-
-__unknown_file (
-
-ColorInt*,
-
-__unknown_file (
-
-ratiofloatO
-M
-87 8(<
-ratiofloat"__annotation*#
-
-__unknown_file (
-
-%15*
-1*¶
-19 9(!k
-i
-9 9()
-%0float"__calculate*
-9" 9(#
--*
-9 9(!
-""*
-9$ 9()
-
-ratiofloatT
-R
-9 9(*
-inverseRatiofloat"__id*)
-
-__unknown_file (
-
-%0floatk
-i
-: :(1
-%1"__calculate*
-:# :($
-**
-: :("
-""*#
-:% :(1
-
-inverseRatiofloatd
-b
-:6 :(Q
-%2"__calculate*
-:J :(K
-**
-:6 :(I
-""*
-:L :(Q
-
-ratiofloatZ
-X
-: :(R
-%3"__calculate*
-:3 :(4
-+*
-: :(2
-
-%1*
-:5 :(R
-
-%2B
-@
-: :(S
-
-afloat"__id*"
-
-__unknown_file (
-
-%3k
-i
-; ;(/
-%4"__calculate*
-;! ;("
-**
-; ;( 
-""*#
-;# ;(/
-
-inverseRatiofloatd
-b
-;4 ;(M
-%5"__calculate*
-;F ;(G
-**
-;4 ;(E
-""*
-;H ;(M
-
-ratiofloatZ
-X
-; ;(N
-%6"__calculate*
-;1 ;(2
-+*
-; ;(0
-
-%4*
-;3 ;(N
-
-%5B
-@
-; ;(O
-
-rfloat"__id*"
-
-__unknown_file (
-
-%6k
-i
-< <(1
-%7"__calculate*
-<# <($
-**
-< <("
-""*#
-<% <(1
-
-inverseRatiofloatd
-b
-<6 <(Q
-%8"__calculate*
-<J <(K
-**
-<6 <(I
-""*
-<L <(Q
-
-ratiofloatZ
-X
-< <(R
-%9"__calculate*
-<3 <(4
-+*
-< <(2
-
-%7*
-<5 <(R
-
-%8B
-@
-< <(S
-
-gfloat"__id*"
-
-__unknown_file (
-
-%9l
-j
-= =(0
-%10"__calculate*
-=" =(#
-**
-= =(!
-""*#
-=$ =(0
-
-inverseRatiofloate
-c
-=5 =(O
-%11"__calculate*
-=H =(I
-**
-=5 =(G
-""*
-=J =(O
-
-ratiofloat]
-[
-= =(P
-%12"__calculate*
-=2 =(3
-+*
-= =(1
-
-%10*
-=4 =(P
-
-%11C
-A
-= =(Q
-
-bfloat"__id*#
-
-__unknown_file (
-
-%12"
-> >(:
-"":
-8 8($
-color1int:
-8% 8(0
-color2int:
-81 8(<
-ratiofloatB!"
-com.afollestad.aesthetic.UtilX
+__unknown_file (
+FolderFetcher"$
+ (
+
+%0java.lang.StringB:8
+6com.simplecity.amp_library.glide.fetcher.FolderFetcher

@@ -61,6 +61,8 @@ public class MusicService extends MediaBrowserServiceCompat {
 
     private static final String TAG = "MusicService";
 
+    private static final String STOP_SELF_MESSAGE = "stopSelf() called";
+
     private MusicServiceCallbacks musicServiceCallbacks = new MusicServiceCallbacks();
 
     private QueueManager queueManager;
@@ -282,7 +284,7 @@ public class MusicService extends MediaBrowserServiceCompat {
             return true;
         }
 
-        analyticsManager.dropBreadcrumb(TAG, "stopSelf() called");
+        analyticsManager.dropBreadcrumb(TAG, STOP_SELF_MESSAGE);
         stopSelf(serviceStartId);
 
         return true;
@@ -292,13 +294,13 @@ public class MusicService extends MediaBrowserServiceCompat {
     public void onTaskRemoved(Intent rootIntent) {
         analyticsManager.dropBreadcrumb(TAG, "onTaskRemoved()");
 
-        // Fixme:
-        //  playbackManager.willResumePlayback() returns true even after we've manually paused.
-        //  This means we don't call stopSelf(), which in turn causes the service to act as if it has crashed, and will recreate itself unnecessarily.
-
-        if (!isPlaying() && !playbackManager.willResumePlayback()) {
-            analyticsManager.dropBreadcrumb(TAG, "stopSelf() called");
-            stopSelf();
+        if (!playbackManager.isPlaying() && !playbackManager.willResumePlayback()) {
+            if (!queueManager.getCurrentPlaylist().isEmpty()) {
+                scheduleDelayedShutdown();
+            } else {
+                analyticsManager.dropBreadcrumb(TAG, STOP_SELF_MESSAGE);
+                stopSelf();
+            }
         }
 
         super.onTaskRemoved(rootIntent);
@@ -528,6 +530,8 @@ public class MusicService extends MediaBrowserServiceCompat {
                     case ServiceCommand.TOGGLE_FAVORITE:
                         toggleFavorite();
                         break;
+                    default:
+                        break;
                 }
             }
         }
@@ -578,7 +582,7 @@ public class MusicService extends MediaBrowserServiceCompat {
             Intent shutdownEqualizer = new Intent(MusicService.this, Equalizer.class);
             stopService(shutdownEqualizer);
 
-            analyticsManager.dropBreadcrumb(TAG, "stopSelf() called");
+            analyticsManager.dropBreadcrumb(TAG, STOP_SELF_MESSAGE);
             stopSelf(serviceStartId);
         }
     }
@@ -961,7 +965,7 @@ public class MusicService extends MediaBrowserServiceCompat {
             case NotifyMode.BACKGROUND:
                 try {
                     if (queueManager.getCurrentSong() != null) {
-                        notificationHelper.notify(this, playlistsRepository, songsRepository, queueManager.getCurrentSong(), isPlaying(), playbackManager.getMediaSessionToken(), settingsManager,
+                        notificationHelper.notify(this, queueManager.getCurrentSong(), isPlaying(), playbackManager.getMediaSessionToken(), settingsManager,
                                 favoritesPlaylistManager);
                     }
                 } catch (ConcurrentModificationException e) {
@@ -1000,8 +1004,6 @@ public class MusicService extends MediaBrowserServiceCompat {
                 Log.i(TAG, "startForeground called");
                 if (notificationHelper.startForeground(
                         this,
-                        playlistsRepository,
-                        songsRepository,
                         queueManager.getCurrentSong(),
                         isPlaying(),
                         playbackManager.getMediaSessionToken(),

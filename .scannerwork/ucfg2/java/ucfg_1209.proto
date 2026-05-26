@@ -1,57 +1,128 @@
 
-Gcom.simplecity.amp_library.model.Song#getArtworkKey()Ljava/lang/String;H
-<app\src\main\java\com\simplecity\amp_library\model\Song.java› ›("3*±
+Mcom.simplecity.amp_library.model.Song#getTrackNumberLabel()Ljava/lang/String;H
+<app\src\main\java\com\simplecity\amp_library\model\Song.javaç ç(%"5*»
 2
-ﬁ  ﬁ(-ö
-ó
+í# í()q
+o
 
-ﬁ  ﬁ(/
+í2 í(7	
+%6int"__id*P
+
+__unknown_file (4*2'
+%com.simplecity.amp_library.model.Song"
+track±
+Æ
 
-%2void"6com.simplecity.amp_library.model.Song#setArtworkKey()V*E
+í# í(8
+%7java.lang.String"-java.lang.String#valueOf(I)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*'
+
+__unknown_file (
+	
+%6intä
+á
+
+í í(8='
+%com.simplecity.amp_library.model.Song"
+trackNumberLabel"__id*4
+
+__unknown_file (
+
+%7java.lang.String*
+1*’
+3
+ê# ê()ß§
+
+ê2 ê(>
+%4";com.simplecity.amp_library.model.Song#getTagInfo()LTagInfo;*E
 
 __unknown_file ()'
-%com.simplecity.amp_library.model.Song*
-1*ú
-3
-ﬁ ﬁ(Ñ
-Å
+%com.simplecity.amp_library.model.Song2getTagInfo()õ
+ò
 
-ﬁ ﬁ(
-%0java.lang.String"__id*U
+ê# ê(K
+%5".java.lang.String#valueOf([C)Ljava/lang/String;*0
 
-__unknown_file (9*7'
-%com.simplecity.amp_library.model.Song"
+__unknown_file ("
+java.lang.String*"
+
+__unknown_file (
+""w
+u
 
-artworkKey|
+ê ê(K='
+%com.simplecity.amp_library.model.Song"
+trackNumberLabel"__id*"
+
+__unknown_file (
+
+%5*
+1*˘
+4
+è è(q
+o
+
+è è(	
+%2int"__id*P
+
+__unknown_file (4*2'
+%com.simplecity.amp_library.model.Song"
+trackm
+k
+
+è è(
+%3boolean"	__compare*
+
+è è(
+==*
+
+è è(
+	
+%2int*
+
+è è(2*
+2
+3*¢
+5
+é é(ä
+á
+
+é é(
+%0java.lang.String"__id*[
+
+__unknown_file (?*='
+%com.simplecity.amp_library.model.Song"
+trackNumberLabel|
 z
 
-ﬁ ﬁ(
+é é($
 %1boolean"	__compare*
 
-ﬁ ﬁ(
+é é(
 ==*&
 
-ﬁ ﬁ(
+é é(
 
 %0java.lang.String*
 
-ﬁ ﬁ(
+é  é($
 ""*
-2
-1*æ
+4
+1*ƒ
 1
-ﬂ ﬂ(Ñ
-Å
+ï ï(ä
+á
 
-ﬂ ﬂ(
-%3java.lang.String"__id*U
+ï ï(
+%8java.lang.String"__id*[
 
-__unknown_file (9*7'
-%com.simplecity.amp_library.model.Song"
+__unknown_file (?*='
+%com.simplecity.amp_library.model.Song"
+trackNumberLabel"&
 
-artworkKey"&
-
-ﬂ ﬂ(
+ï ï( 
 
-%3java.lang.StringB)'
+%8java.lang.StringB)'
 %com.simplecity.amp_library.model.SongH

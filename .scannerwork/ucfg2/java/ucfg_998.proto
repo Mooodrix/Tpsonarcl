@@ -1,173 +1,245 @@
 
--com.afollestad.aesthetic.Util#shiftColor(IF)IP
-Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.javaÌ Ì("startingBlock*-
-2
-Í Í("
-
-Í Í(
-
-colorint*Š
-3
-Í Í(
-q
-o
-
-Í Í(
-%0boolean"	__compare*
-
-Í Í(
-==*
-
-Í Í(
-
-
-byfloat*
-
-Í Í(
-""*
-2
-1*ç
-startingBlock
-Ì Ì(av
+/com.afollestad.aesthetic.Util#blendColors(IIF)IN
+Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.java6 6("startingBlock*ø
+startingBlock6 6(=v
 t
-
-Ë Ë(
-%5"
+5 5(
+%13"
 __annotate*(
 
 __unknown_file (
 
-ColorInt**
-
-__unknown_file (
-
-colorintv
-t
-
-Ì Ì((
-%6"
-__annotate*(
-
-__unknown_file (
-
-ColorInt**
-
-__unknown_file (
-
-colorintr
-p
-
-Ì- Ì(2
-colorint"__annotation*"
-
-__unknown_file (
-
-%5*"
-
-__unknown_file (
-
-%6u
-s
-
-Ë Ë(
-%7"
-__annotate*(
-
-__unknown_file (
-
-ColorInt*)
-
-__unknown_file (
-
-byfloatw
-u
-
-Ì4 Ì(W
-%8"
-__annotate**
-
-__unknown_file (
-
-FloatRange*)
-
-__unknown_file (
-
-byfloatq
-o
-
-Ì^ Ì(`
-byfloat"__annotation*"
-
-__unknown_file (
-
-%7*"
-
-__unknown_file (
-
-%8*
-3*¤
-1
-Î Î(&$
-
-Î Î(
-%1float[]"float[]Q
-O
-
-Î Î(
-hsvfloat[]"__id*+
+ColorInt*+
 
 __unknown_file (
 
-%1float[]w
+color1intN
+L
+6 6(#
+color1int"__annotation*#
+
+__unknown_file (
+
+%13v
+t
+5 5(
+%14"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*+
+
+__unknown_file (
+
+color2intN
+L
+6) 6(/
+color2int"__annotation*#
+
+__unknown_file (
+
+%14w
 u
+5 5(
+%15"
+__annotate*(
+
+__unknown_file (
 
-Ð Ð(
-
-%2float"
-__arrayGet*,
+ColorInt*,
 
 __unknown_file (
 
-hsvfloat[]* 
+ratiofloatO
+M
+67 6(<
+ratiofloat"__annotation*#
 
-__unknown_file (2q
-o
-
-Ð Ð(
-%3"__calculate*
-
-Ð Ð(
-*=*
-
-Ð Ð(
-
-%2float*
-
-Ð Ð(
-
-byfloat•
-’
-
-Ð Ð(
-%4"
-__arraySet*,
-
-__unknown_file (
+__unknown_file (
+
+%15*
+1*¶
+17 7(!k
+i
+7 7()
+%0float"__calculate*
+7" 7(#
+-*
+7 7(!
+""*
+7$ 7()
 
-hsvfloat[]* 
+ratiofloatT
+R
+7 7(*
+inverseRatiofloat"__id*)
 
-__unknown_file (2*"
+__unknown_file (
+
+%0floatk
+i
+8 8(1
+%1"__calculate*
+8# 8($
+**
+8 8("
+""*#
+8% 8(1
+
+inverseRatiofloatd
+b
+86 8(Q
+%2"__calculate*
+8J 8(K
+**
+86 8(I
+""*
+8L 8(Q
+
+ratiofloatZ
+X
+8 8(R
+%3"__calculate*
+83 8(4
++*
+8 8(2
+
+%1*
+85 8(R
+
+%2B
+@
+8 8(S
+
+afloat"__id*"
 
 __unknown_file (
 
-%3"
+%3k
+i
+9 9(/
+%4"__calculate*
+9! 9("
+**
+9 9( 
+""*#
+9# 9(/
+
+inverseRatiofloatd
+b
+94 9(M
+%5"__calculate*
+9F 9(G
+**
+94 9(E
+""*
+9H 9(M
+
+ratiofloatZ
+X
+9 9(N
+%6"__calculate*
+91 9(2
++*
+9 9(0
+
+%4*
+93 9(N
+
+%5B
+@
+9 9(O
 
-Ñ Ñ(!
-"":
+rfloat"__id*"
+
+__unknown_file (
+
+%6k
+i
+: :(1
+%7"__calculate*
+:# :($
+**
+: :("
+""*#
+:% :(1
+
+inverseRatiofloatd
+b
+:6 :(Q
+%8"__calculate*
+:J :(K
+**
+:6 :(I
+""*
+:L :(Q
+
+ratiofloatZ
+X
+: :(R
+%9"__calculate*
+:3 :(4
++*
+: :(2
+
+%7*
+:5 :(R
+
+%8B
+@
+: :(S
 
-Ì Ì(3
-colorint:
+gfloat"__id*"
+
+__unknown_file (
+
+%9l
+j
+; ;(0
+%10"__calculate*
+;" ;(#
+**
+; ;(!
+""*#
+;$ ;(0
+
+inverseRatiofloate
+c
+;5 ;(O
+%11"__calculate*
+;H ;(I
+**
+;5 ;(G
+""*
+;J ;(O
+
+ratiofloat]
+[
+; ;(P
+%12"__calculate*
+;2 ;(3
++*
+; ;(1
+
+%10*
+;4 ;(P
+
+%11C
+A
+; ;(Q
 
-Ì4 Ì(`
-byfloatB!"
-com.afollestad.aesthetic.UtilHX
+bfloat"__id*#
+
+__unknown_file (
+
+%12"
+< <(:
+"":
+6 6($
+color1int:
+6% 6(0
+color2int:
+61 6(<
+ratiofloatB!"
+com.afollestad.aesthetic.UtilX

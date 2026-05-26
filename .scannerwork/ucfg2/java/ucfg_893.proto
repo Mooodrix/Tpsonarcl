@@ -1,11 +1,11 @@
 
-dcom.afollestad.aesthetic.Aesthetic#snackbarActionTextColorRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaÿ ÿ(-"startingBlock*‡
+^com.afollestad.aesthetic.Aesthetic#snackbarTextColorRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaç ç('"startingBlock*‡
 startingBlock
-ÿ- ÿ(By
+ç' ç(<y
 w
 
-þ þ(
+æ æ(
 %2"
 __annotate*+
 
@@ -17,7 +17,7 @@ __annotate*+
 colorintv
 t
 
-ÿ. ÿ(7
+ç( ç(1
 %3"
 __annotate*(
 
@@ -30,7 +30,7 @@ __annotate*(
 colorintr
 p
 
-ÿ< ÿ(A
+ç6 ç(;
 colorint"__annotation*"
 
 __unknown_file (
@@ -42,17 +42,17 @@ p
 %3*
 1*‘
 1
-€ €("k
+è è("k
 i
 
-€: €(A
+è: è(A
 %0"__id*O
 
 __unknown_file (3*1$
 "com.afollestad.aesthetic.Aesthetic"	
 contextüù
 
-€ €(J
+è è(J
 %1"acom.afollestad.aesthetic.Aesthetic#colorCardViewBackground(I)Lcom/afollestad/aesthetic/Aesthetic;*B
 
 __unknown_file (&$
@@ -61,10 +61,10 @@ i
 __unknown_file (
 ""2colorCardViewBackground(I)"
 
-€ €(K
+è è(K
 
 %1:
 
-ÿ. ÿ(A
+ç( ç(;
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

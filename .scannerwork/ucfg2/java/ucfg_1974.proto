@@ -1,14 +1,14 @@
 
-Hcom.simplecity.amp_library.ui.views.SquareFrameLayout#%field_initializerV
-Lapp\src\main\java\com\simplecity\amp_library\ui\views\SquareFrameLayout.java ("1*¿
-1
-__unknown_file (€
-~
- (!J7
-5com.simplecity.amp_library.ui.views.SquareFrameLayout"
-widthDominant"__id* 
+dcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getUpdateCommandString()Ljava/lang/String;Z
+Papp\src\main\java\com\simplecity\amp_library\ui\widgets\WidgetProviderSmall.java   (("1*–
+1! !(!a
+_
+! !(!
+%0java.lang.String"__id*5
 
-__unknown_file (2"
- +(
-implicit returnB97
-5com.simplecity.amp_library.ui.views.SquareFrameLayout
+__unknown_file (
+appwidgetupdate_small"$
+! !("
+
+%0java.lang.StringB=;
+9com.simplecity.amp_library.ui.widgets.WidgetProviderSmallH

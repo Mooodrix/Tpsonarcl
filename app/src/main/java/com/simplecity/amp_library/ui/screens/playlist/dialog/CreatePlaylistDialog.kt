@@ -59,95 +59,11 @@ class CreatePlaylistDialog : DialogFragment() {
     }
 
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
-
         val songsToAdd: List<Song>? = arguments!!.getSerializable(ARG_SONGS) as? List<Song>
-
-        @SuppressLint("InflateParams")
-        val customView = LayoutInflater.from(context).inflate(R.layout.dialog_playlist, null)
+        val customView = inflatePlaylistView()
         val editText = customView.findViewById<EditText>(R.id.editText)
-
-        disposable.add(Observable.fromCallable<String> { makePlaylistName() }
-            .subscribeOn(Schedulers.io())
-            .observeOn(AndroidSchedulers.mainThread())
-            .subscribe(
-                { name ->
-                    editText.setText(name)
-                    if (!TextUtils.isEmpty(name)) {
-                        editText.setSelection(name.length)
-                    }
-                },
-                { error ->
-                    LogUtils.logException(TAG, "PlaylistManager: Error Setting playlist name", error)
-                }
-            ))
-
-        val activity = activity
-
-        val builder = MaterialDialog.Builder(context!!)
-            .customView(customView, false)
-            .title(R.string.menu_playlist)
-            .positiveText(R.string.create_playlist_create_text)
-            .onPositive { materialDialog, dialogAction ->
-                val name = editText.text.toString()
-                if (!name.isEmpty()) {
-                    idForPlaylistObservable(name)
-                        .subscribeOn(Schedulers.io())
-                        .observeOn(AndroidSchedulers.mainThread())
-                        .subscribe(
-                            { id ->
-                                val uri: Uri?
-                                if (id >= 0) {
-                                    uri = ContentUris.withAppendedId(MediaStore.Audio.Playlists.EXTERNAL_CONTENT_URI, id!!.toLong())
-                                    val uri1 = MediaStore.Audio.Playlists.Members.getContentUri("external", id as Long)
-                                    context!!.contentResolver.delete(uri1, null, null)
-                                } else {
-                                    val values = ContentValues(1)
-                                    values.put(MediaStore.Audio.Playlists.NAME, name)
-                                    uri = try {
-                                        context!!.contentResolver.insert(MediaStore.Audio.Playlists.EXTERNAL_CONTENT_URI, values)
-                                    } catch (e: IllegalArgumentException) {
-                                        if (activity != null) {
-                                            Toast.makeText(activity, R.string.dialog_create_playlist_error, Toast.LENGTH_LONG).show()
-                                        }
-                                        null
-                                    } catch (e: NullPointerException) {
-                                        if (activity != null) {
-                                            Toast.makeText(activity, R.string.dialog_create_playlist_error, Toast.LENGTH_LONG).show()
-                                        }
-                                        null
-                                    }
-                                }
-
-                                if (uri != null) {
-                                    val playlist = Playlist(Type.USER_CREATED, uri.lastPathSegment!!.toLong(), name, true, false, true, true, true)
-
-                                    songsToAdd?.let {
-                                        playlistManager.addToPlaylist(playlist, songsToAdd) { numSongs ->
-                                            if (activity != null) {
-                                                Toast.makeText(activity, activity.resources.getQuantityString(R.plurals.NNNtrackstoplaylist, numSongs, numSongs), Toast.LENGTH_LONG).show()
-                                            }
-                                            (parentFragment as? OnSavePlaylistListener)?.onSave(playlist)
-                                        }
-                                    } ?: run {
-                                        if (activity != null) {
-                                            Toast.makeText(activity, activity.resources.getQuantityString(R.plurals.NNNtrackstoplaylist, 0, 0), Toast.LENGTH_LONG).show()
-                                        }
-                                        (parentFragment as? OnSavePlaylistListener)?.onSave(playlist)
-                                    }
-                                }
-                            },
-                            { error ->
-                                LogUtils.logException(
-                                    TAG,
-                                    "PlaylistManager: Error Saving playlist",
-                                    error
-                                )
-                            }
-                        )
-                }
-            }
-            .negativeText(R.string.cancel)
-
+        bindDefaultPlaylistName(editText)
+        val builder = createPlaylistDialogBuilder(customView, editText, songsToAdd)
         val dialog = builder.build()
 
         val textWatcher = object : TextWatcher {
@@ -155,7 +71,6 @@ class CreatePlaylistDialog : DialogFragment() {
                 // don't care about this one
             }
 
-            //Fixme: It's probably best to just query all playlist names first, and then check against hat list, rather than requerying for each char change.
             override fun onTextChanged(s: CharSequence, start: Int, before: Int, count: Int) {
                 val newText = editText.text.toString()
                 if (newText.trim { it <= ' ' }.isEmpty()) {
@@ -193,6 +108,95 @@ class CreatePlaylistDialog : DialogFragment() {
         editText.addTextChangedListener(textWatcher)
 
         return dialog
+    }
+
+    @SuppressLint("InflateParams")
+    private fun inflatePlaylistView(): View {
+        return LayoutInflater.from(context).inflate(R.layout.dialog_playlist, null)
+    }
+
+    private fun bindDefaultPlaylistName(editText: EditText) {
+        disposable.add(Observable.fromCallable<String> { makePlaylistName() }
+            .subscribeOn(Schedulers.io())
+            .observeOn(AndroidSchedulers.mainThread())
+            .subscribe(
+                { name ->
+                    editText.setText(name)
+                    if (!TextUtils.isEmpty(name)) {
+                        editText.setSelection(name.length)
+                    }
+                },
+                { error ->
+                    LogUtils.logException(TAG, "PlaylistManager: Error Setting playlist name", error)
+                }
+            ))
+    }
+
+    private fun createPlaylistDialogBuilder(customView: View, editText: EditText, songsToAdd: List<Song>?): MaterialDialog.Builder {
+        val activity = activity
+        return MaterialDialog.Builder(context!!)
+            .customView(customView, false)
+            .title(R.string.menu_playlist)
+            .positiveText(R.string.create_playlist_create_text)
+            .onPositive { _, _ ->
+                val name = editText.text.toString()
+                if (!name.isEmpty()) {
+                    savePlaylist(name, songsToAdd, activity)
+                }
+            }
+            .negativeText(R.string.cancel)
+    }
+
+    private fun savePlaylist(name: String, songsToAdd: List<Song>?, activity: android.app.Activity?) {
+        idForPlaylistObservable(name)
+            .subscribeOn(Schedulers.io())
+            .observeOn(AndroidSchedulers.mainThread())
+            .subscribe(
+                { id ->
+                    val uri: Uri?
+                    if (id >= 0) {
+                        uri = ContentUris.withAppendedId(MediaStore.Audio.Playlists.EXTERNAL_CONTENT_URI, id!!.toLong())
+                        val uri1 = MediaStore.Audio.Playlists.Members.getContentUri("external", id as Long)
+                        context!!.contentResolver.delete(uri1, null, null)
+                    } else {
+                        val values = ContentValues(1)
+                        values.put(MediaStore.Audio.Playlists.NAME, name)
+                        uri = try {
+                            context!!.contentResolver.insert(MediaStore.Audio.Playlists.EXTERNAL_CONTENT_URI, values)
+                        } catch (e: IllegalArgumentException) {
+                            if (activity != null) {
+                                Toast.makeText(activity, R.string.dialog_create_playlist_error, Toast.LENGTH_LONG).show()
+                            }
+                            null
+                        } catch (e: NullPointerException) {
+                            if (activity != null) {
+                                Toast.makeText(activity, R.string.dialog_create_playlist_error, Toast.LENGTH_LONG).show()
+                            }
+                            null
+                        }
+                    }
+
+                    if (uri != null) {
+                        val playlist = Playlist(Type.USER_CREATED, uri.lastPathSegment!!.toLong(), name, true, false, true, true, true)
+                        songsToAdd?.let {
+                            playlistManager.addToPlaylist(playlist, songsToAdd) { numSongs ->
+                                if (activity != null) {
+                                    Toast.makeText(activity, activity.resources.getQuantityString(R.plurals.NNNtrackstoplaylist, numSongs, numSongs), Toast.LENGTH_LONG).show()
+                                }
+                                (parentFragment as? OnSavePlaylistListener)?.onSave(playlist)
+                            }
+                        } ?: run {
+                            if (activity != null) {
+                                Toast.makeText(activity, activity.resources.getQuantityString(R.plurals.NNNtrackstoplaylist, 0, 0), Toast.LENGTH_LONG).show()
+                            }
+                            (parentFragment as? OnSavePlaylistListener)?.onSave(playlist)
+                        }
+                    }
+                },
+                { error ->
+                    LogUtils.logException(TAG, "PlaylistManager: Error Saving playlist", error)
+                }
+            )
     }
 
     fun idForPlaylistObservable(name: String): Single<Int> {

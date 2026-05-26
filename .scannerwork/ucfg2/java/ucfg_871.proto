@@ -1,230 +1,16 @@
 
-`com.afollestad.aesthetic.Aesthetic#colorNavigationBarAuto(Z)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.javaè è()"startingBlock*Å
-2
-ñ ñ(k
-i
-
-ñ ñ(
-%15"__id*N
-
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editor*
-1*Û
+.com.afollestad.aesthetic.Aesthetic$8#<init>()VU
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java¯? ¯(@"startingBlock*Æ
 startingBlock
-è) è(7}
-{
+¯? ¯(@n
+l
 
-é é(
-%16"
-__annotate*+
+¯? ¯(@
+%0"Function#<init>()V*D
 
-__unknown_file (
-CheckResult*-
-
-__unknown_file (
-
-autobooleanR
-P
+__unknown_file ((&
+$com.afollestad.aesthetic.Aesthetic$8"!
 
-è2 è(6
-autoboolean"__annotation*#
-
-__unknown_file (
-
-%16*
-7*]
-4
-îC î(HG
-E
-
-îC î(H
-%13"__id**
-
-__unknown_file (
-
-colorint*
-1*V
-5
-î5 î(:@
->
-
-î5 î(@
-%13"__id*#
-
-__unknown_file (
-
-%14*
-1*∫
-6
-ì ì(i
-g
-
-ì ì(
-%8"__id*M
-
-__unknown_file (1*/$
-"com.afollestad.aesthetic.Aesthetic"
-prefsk
-i
-
-ì= ì(D
-%9"__id*O
-
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-context÷
-”
-
-ì0 ì(Z
-%10"7com.afollestad.aesthetic.Util#resolveColor(LContext;I)I*=
-
-__unknown_file (!"
-com.afollestad.aesthetic.Util*"
-
-__unknown_file (
-
-%9*"
-
-__unknown_file (
-""F
-D
-
-ì ì(\
-colorint"__id*"
-
-__unknown_file (
-""k
-i
-
-î î(
-%11"__id*N
-
-__unknown_file (2*0$
-"com.afollestad.aesthetic.Aesthetic"
-editor∫
-∑
-
-î î(2
-%12boolean".com.afollestad.aesthetic.Util#isColorLight(I)Z*=
-
-__unknown_file (!"
-com.afollestad.aesthetic.Util**
-
-__unknown_file (
-
-colorint*
-4
-5*ﬂ
-7
-ê ê(^
-\
-
-ê% ê(6
-%0java.lang.String"__id*0
-
-__unknown_file (
-nav_bar_color_%sk
-i
-
-ê< ê(C
-%1"__id*O
-
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-context¬
-ø
-
-ê8 ê(D
-%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
-
-__unknown_file (&"$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-
-%1Û
-
-
-ê ê(E
-%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
-
-__unknown_file ("
-java.lang.String*4
-
-__unknown_file (
-
-%0java.lang.String*"
-
-__unknown_file (
-
-%2W
-U
-
-ê ê(F
-	navBarKeyjava.lang.String"__id*"
-
-__unknown_file (
-
-%3^
-\
-
-ë+ ë(<
-%4java.lang.String"__id*0
-
-__unknown_file (
-primary_color_%sk
-i
-
-ëB ë(I
-%5"__id*O
-
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-context¬
-ø
-
-ë> ë(J
-%6"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
-
-__unknown_file (&"$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-
-%5Û
-
-
-ë ë(K
-%7"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
-
-__unknown_file ("
-java.lang.String*4
-
-__unknown_file (
-
-%4java.lang.String*"
-
-__unknown_file (
-
-%6]
-[
-
-ë ë(L#
-primaryColorKeyjava.lang.String"__id*"
-
-__unknown_file (
-
-%7*
-2
-6*E
-1
-ò ò("4
-
-ò ò(&$
-"com.afollestad.aesthetic.Aesthetic:
-
-è* è(6
-autobooleanB&$
-"com.afollestad.aesthetic.AestheticH
+¯? ¯(@
+implicit returnB(&
+$com.afollestad.aesthetic.Aesthetic$8

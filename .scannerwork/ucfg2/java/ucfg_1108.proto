@@ -1,17 +1,18 @@
 
-|com.simplecity.amp_library.model.Query$Builder#selection(Ljava/lang/String;)Lcom/simplecity/amp_library/model/Query$Builder;G
-=app\src\main\java\com\simplecity\amp_library\model\Query.java* *( "1*Û
-1+ +(‹
-ˆ
-+ +(?0
-.com.simplecity.amp_library.model.Query$Builder"
-	selection"__id*5
+ccom.simplecity.amp_library.ui.screens.queue.pager.QueuePagerFragment#screenName()Ljava/lang/String;g
+[app\src\main\java\com\simplecity\amp_library\ui\screens\queue\pager\QueuePagerFragment.javaÇ Ç("1*Ö
+1
+È È(œ
+™
+
+È È(
+%0java.lang.String"__id*m
 
-__unknown_file (
-
-valjava.lang.String">
-, ,(20
-.com.simplecity.amp_library.model.Query$Builder:#
-*! *(+
-valjava.lang.StringB20
-.com.simplecity.amp_library.model.Query$BuilderH
+__unknown_file (Q*OF
+Dcom.simplecity.amp_library.ui.screens.queue.pager.QueuePagerFragment"
+TAG"&
+
+È È(
+
+%0java.lang.StringBHF
+Dcom.simplecity.amp_library.ui.screens.queue.pager.QueuePagerFragment

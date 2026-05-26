@@ -1,7 +1,7 @@
 
-]com.simplecity.amp_library.ui.modelviews.PlaylistView$ViewHolder#toString()Ljava/lang/String;V
-Lapp\src\main\java\com\simplecity\amp_library\ui\modelviews\PlaylistView.java] ]("1*6
-1^ ^(,"'
-^ ^(-
-PlaylistView.ViewHolderBDB
-@com.simplecity.amp_library.ui.modelviews.PlaylistView$ViewHolderH
+Gcom.simplecity.amp_library.ui.modelviews.PlaylistView#getLayoutResId()IV
+Lapp\src\main\java\com\simplecity\amp_library\ui\modelviews\PlaylistView.java/ /("1*!
+10 0(!"
+0 0("
+""B97
+5com.simplecity.amp_library.ui.modelviews.PlaylistViewHX

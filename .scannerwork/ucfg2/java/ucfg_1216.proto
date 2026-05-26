@@ -1,97 +1,57 @@
 
-Ycom.simplecity.amp_library.model.Song#compareTo(Lcom/simplecity/amp_library/model/Song;)IH
-<app\src\main\java\com\simplecity\amp_library\model\Song.java‘ ‘("startingBlock*µ
-startingBlock
-‘ ‘(,˜
-•
+Gcom.simplecity.amp_library.model.Song#getArtworkKey()Ljava/lang/String;H
+<app\src\main\java\com\simplecity\amp_library\model\Song.javaå å("3*±
+2
+æ  æ(-š
+—
 
- (
-%3"
-__annotate*(
-
-__unknown_file (
+æ  æ(/
 
-Nullable*K
-
-__unknown_file (/
--
-song%com.simplecity.amp_library.model.Song¢
-Ÿ
-
- (
-%4"
-__annotate*2
-
-__unknown_file (
-java.lang.Override*K
-
-__unknown_file (/
--
-song%com.simplecity.amp_library.model.Song—
-”
-
-‘ ‘(!
-%5"
-__annotate*'
-
-__unknown_file (	
-NonNull*K
-
-__unknown_file (/
--
-song%com.simplecity.amp_library.model.Song¸
-µ
-
-‘' ‘(+-
-song%com.simplecity.amp_library.model.Song"__annotation*"
-
-__unknown_file (
-
-%3*"
-
-__unknown_file (
-
-%4*"
-
-__unknown_file (
-
-%5*
-1*ö
-1
-’ ’(Â¿
-
-’' ’(3
-%0java.lang.String"Dcom.simplecity.amp_library.model.Song#getSortKey()Ljava/lang/String;*E
+%2void"6com.simplecity.amp_library.model.Song#setArtworkKey()V*E
 
 __unknown_file ()'
-%com.simplecity.amp_library.model.Song2getSortKey()ÈÅ
+%com.simplecity.amp_library.model.Song*
+1*œ
+3
+æ æ(„
+
 
-’5 ’(F
-%1java.lang.String"Dcom.simplecity.amp_library.model.Song#getSortKey()Ljava/lang/String;*K
+æ æ(
+%0java.lang.String"__id*U
 
-__unknown_file (/
--
-song%com.simplecity.amp_library.model.Song2getSortKey()¹
-¶
+__unknown_file (9*7'
+%com.simplecity.amp_library.model.Song"
 
-’ ’(G	
-%2int"_com.simplecity.amp_library.utils.ComparisonUtils#compare(Ljava/lang/String;Ljava/lang/String;)I*P
-
-__unknown_file (4"2
-0com.simplecity.amp_library.utils.ComparisonUtils*4
-
-__unknown_file (
+artworkKey|
+z
+
+æ æ(
+%1boolean"	__compare*
+
+æ æ(
+==*&
+
+æ æ(
 
-%0java.lang.String*4
+%0java.lang.String*
+
+æ æ(
+""*
+2
+1*¾
+1
+ç ç(„
+
+
+ç ç(
+%3java.lang.String"__id*U
 
-__unknown_file (
+__unknown_file (9*7'
+%com.simplecity.amp_library.model.Song"
+
+artworkKey"&
+
+ç ç(
 
-%1java.lang.String"
-
-’ ’(H
-	
-%2int:;
-
-‘ ‘(+-
-song%com.simplecity.amp_library.model.SongB)'
-%com.simplecity.amp_library.model.SongHX
+%3java.lang.StringB)'
+%com.simplecity.amp_library.model.SongH

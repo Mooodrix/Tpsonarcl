@@ -1,59 +1,41 @@
 
 ^com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#calculateLuminance(I)DU
-Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaã ã(/"startingBlock*Ü
-startingBlock
-ã/ ã(Dx
-v
+Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaê ê(/"startingBlock*ù
+2
+î î(|
+z
 
-ä ä()
-%4"
-__annotate**
+î î( 
+%2double"
+__arrayGet*0
 
-__unknown_file (
+__unknown_file (
+
+resultdouble[]* 
+
+__unknown_file (2p
+n
 
-FloatRange**
-
-__unknown_file (
+î î(&
+%3double"__calculate*
+
+î! î("
+/*
+
+î î( 
 
-colorintv
-t
+%2double*
 
-ã0 ã(9
-%5"
-__annotate*(
-
-__unknown_file (
+î# î(&2d"
 
-ColorInt**
-
-__unknown_file (
+î î('
 
-colorintr
-p
-
-ã> ã(C
-colorint"__annotation*"
-
-__unknown_file (
-
-%4*"
-
-__unknown_file (
-
-%5*
-1*†
-1
-å$ å(7È
-Ê
-
-å$ å(9
-%0double[]"_com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#getTempDouble3Array()[D*g
-
-__unknown_file (K"I
-Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompatV
+%3double*´
+3
+í í(>V
 T
 
-å å(:
+í í(>
 resultdouble[]"__id*,
 
 __unknown_file (
@@ -61,7 +43,7 @@ T
 %0double[]º
 π
 
-ç ç(%
+ì ì()
 
 %1void"Xcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#colorToXYZ(I[D)V*g
 
@@ -74,36 +56,60 @@ Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat**
 
 __unknown_file (
 
-resultdouble[]|
-z
+resultdouble[]*
+2*Ü
+startingBlock
+ê/ ê(Dx
+v
 
-è è(
-%2double"
-__arrayGet*0
+è è()
+%5"
+__annotate**
 
-__unknown_file (
-
-resultdouble[]* 
+__unknown_file (
+
+FloatRange**
 
-__unknown_file (2p
-n
-
-è è("
-%3double"__calculate*
-
-è è(
-/*
-
-è è(
+__unknown_file (
 
-%2double*
+colorintv
+t
 
-è è("2d"
+ê0 ê(9
+%6"
+__annotate*(
+
+__unknown_file (
 
-è è(#
+ColorInt**
+
+__unknown_file (
 
-%3double:
+colorintr
+p
 
-ã0 ã(C
+ê> ê(C
+colorint"__annotation*"
+
+__unknown_file (
+
+%5*"
+
+__unknown_file (
+
+%6*
+4*Ä
+4
+í( í(;È
+Ê
+
+í( í(=
+%0double[]"_com.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat#getTempDouble3Array()[D*g
+
+__unknown_file (K"I
+Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompat*
+3:
+
+ê0 ê(C
 colorintBK"I
 Gcom.simplecity.amp_library.utils.color.ColorHelper$ColorUtilsFromCompatHX

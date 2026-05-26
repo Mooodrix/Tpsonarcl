@@ -1,11 +1,11 @@
 
-bcom.afollestad.aesthetic.Aesthetic#colorWindowBackgroundRes(I)Lcom/afollestad/aesthetic/Aesthetic;U
-Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java— —(+"startingBlock*á
+ccom.afollestad.aesthetic.Aesthetic#textColorSecondaryInverse(I)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java∂ ∂(,"startingBlock*á
 startingBlock
-—+ —(@y
+∂, ∂(Ay
 w
 
-– –(
+µ µ(
 %2"
 __annotate*+
 
@@ -17,20 +17,20 @@ __annotate*+
 colorintv
 t
 
-—, —(5
+∂- ∂(6
 %3"
 __annotate*(
 
 __unknown_file (
 
-ColorRes**
+ColorInt**
 
 __unknown_file (
 
 colorintr
 p
 
-—: —(?
+∂; ∂(@
 colorint"__annotation*"
 
 __unknown_file (
@@ -40,31 +40,30 @@ p
 __unknown_file (
 
 %3*
-1*ç
+1*ó
 1
-“ “( k
-i
+∑ ∑(
+j
+h
 
-“8 “(?
-%0"__id*O
+∑ ∑(
+
+%0"__id*N
 
-__unknown_file (3*1$
-"com.afollestad.aesthetic.Aesthetic"	
-context¯ı
+__unknown_file (2*0$
+"com.afollestad.aesthetic.Aesthetic"
+editord
+b
 
-“ “(H
-%1"_com.afollestad.aesthetic.Aesthetic#colorWindowBackground(I)Lcom/afollestad/aesthetic/Aesthetic;*B
+∑ ∑(2
+%1java.lang.String"__id*6
 
-__unknown_file (&$
-"com.afollestad.aesthetic.Aesthetic*"
-
-__unknown_file (
-""2colorWindowBackground(I)"
+__unknown_file (
+secondary_text_inverse"4
 
-“ “(I
-
-%1:
+∏ ∏(&$
+"com.afollestad.aesthetic.Aesthetic:
 
-—, —(?
+∂- ∂(@
 colorintB&$
 "com.afollestad.aesthetic.AestheticH

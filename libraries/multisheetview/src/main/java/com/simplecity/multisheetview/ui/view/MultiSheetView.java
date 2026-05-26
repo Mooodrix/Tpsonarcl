@@ -76,11 +76,8 @@ public class MultiSheetView extends CoordinatorLayout {
         bottomSheetBehavior2.setBottomSheetCallback(new BottomSheetBehavior.BottomSheetCallback() {
             @Override
             public void onStateChanged(@NonNull View bottomSheet, int newState) {
-                if (newState == BottomSheetBehavior.STATE_EXPANDED || newState == BottomSheetBehavior.STATE_DRAGGING) {
-                    bottomSheetBehavior1.setAllowDragging(false);
-                } else {
-                    bottomSheetBehavior1.setAllowDragging(true);
-                }
+                bottomSheetBehavior1.setAllowDragging(newState != BottomSheetBehavior.STATE_EXPANDED
+                        && newState != BottomSheetBehavior.STATE_DRAGGING);
 
                 fadeView(Sheet.SECOND, newState);
 
@@ -179,7 +176,7 @@ public class MultiSheetView extends CoordinatorLayout {
         if (isHidden()) {
             int peekHeight = getContext().getResources().getDimensionPixelSize(R.dimen.bottom_sheet_peek_1_height);
             int currentHeight = bottomSheetBehavior1.getPeekHeight();
-            float ratio = 1 - (currentHeight / peekHeight);
+            float ratio = 1 - ((float) currentHeight / (float) peekHeight);
             if (animate) {
                 ValueAnimator valueAnimator = ValueAnimator.ofInt(bottomSheetBehavior1.getPeekHeight(), peekHeight);
                 valueAnimator.setDuration((long) (200 * ratio));

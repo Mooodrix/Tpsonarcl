@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791702615*java2.BµP
+1.0Mooodrix_TpsonarclJavaFrontend"1779797017595*java2.BµP
 Y
 Tapp/src/main/java/com/simplecity/amp_library/ui/screens/main/MainActivityModule.java2
 	
@@ -307,11 +307,11 @@ lcom.simplecity.amp_library.ui.screens.main.MainActivityModule#equalizerFragment
 .
 'Recovered#typeBindingLEqualizerModule;0238
 y
-rcom.simplecity.amp_library.ui.screens.main.MainActivityModule#createPlaylistdialogInjector()LCreatePlaylistDialog;240
+rcom.simplecity.amp_library.ui.screens.main.MainActivityModule#createPlaylistDialogInjector()LCreatePlaylistDialog;240
 
 (168:5)-(170:66)241
 #
-createPlaylistdialogInjector242
+createPlaylistDialogInjector242
 
 CreatePlaylistDialog244
 3
@@ -365,11 +365,11 @@ dcom.simplecity.amp_library.ui.screens.main.MainActivityModule#upgradeDialogInje
 
 UpgradeDialog282
 q
-jcom.simplecity.amp_library.ui.screens.main.MainActivityModule#UpgradeNagDialogInjector()LUpgradeNagDialog;284
+jcom.simplecity.amp_library.ui.screens.main.MainActivityModule#upgradeNagDialogInjector()LUpgradeNagDialog;284
 
 (196:5)-(198:58)285
 
-UpgradeNagDialogInjector286
+upgradeNagDialogInjector286
 
 UpgradeNagDialog288
 u
@@ -667,6 +667,20 @@ T
 
 30
 303125
+T
+239M
+23924019 *
+1ª# ª(?28:5B&
+
+
+11
+20
+
+13
+241
+
+15
+242
 
 57
 575825
@@ -815,20 +829,6 @@ T
 
 15
 256
-T
-239M
-23924019 *
-1ª# ª(?28:5B&
-
-
-11
-20
-
-13
-241
-
-15
-242
 
 305
 30530625
@@ -975,6 +975,20 @@ M
 
 51
 515225
+T
+283M
+28328419 *
+1Æ Æ(728:5B&
+
+
+11
+20
+
+13
+285
+
+15
+286
 
 177
 17717825
@@ -1007,20 +1021,6 @@ T
 
 185
 18518625
-T
-283M
-28328419 *
-1Æ Æ(728:5B&
-
-
-11
-20
-
-13
-285
-
-15
-286
 
 219
 21922025

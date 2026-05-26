@@ -1,156 +1,0 @@
-
-1.0Mooodrix_TpsonarclJavaFrontend"1779791708584*java2.BË
-S
-Napp/src/main/java/com/simplecity/amp_library/ui/adapters/SectionedAdapter.java2
-	
-type3
-	
-MAIN4
-
-package6
-+
-&com.simplecity.amp_library.ui.adapters7
-<
-7com.simplecity.amp_library.ui.adapters.SectionedAdapter9
-
-class10
-
-access11
-
-public12
-
-
-full-range13
-
-(9:1)-(23:2)14
-
-simple-name15
-
-SectionedAdapter16
-.
-(Recovered#typeBindingLViewModelAdapter;018
-
-unknown19
-
-extends20
-4
-.Recovered#typeBindingLFastScrollRecyclerView;022
-
-
-implements23
-
-
-uses24
-a
-[com.simplecity.amp_library.ui.adapters.SectionedAdapter#getSectionName(I)Ljava/lang/String;26
-
-method27
-
-(11:5)-(22:6)28
-
-getSectionName29
-
-NonNull31
-
-annotated by32
-%
-Recovered#typeBindingLNonNull;034
-'
-!Recovered#typeBindingLViewModel;036
-
-is type37
-+
-%Recovered#typeBindingLSectionedView;039J
-
-1
-12
-
-
-3
-4 Z
-
-5
-5768j
-
-38
-383919
-M
-25G
-252627 *
-1 (!28:5B$
-
-
-11
-12
-
-
-13
-28
-
-
-15
-29
-
-30
-303119
-
-17
-171819
-G
-8B
-8910 *
-1	 	(:5B$
-
-
-11
-12
-
-
-13
-14
-
-
-15
-16
-
-21
-212219
-
-33
-333419
-
-35
-353619r¤
-
-81720*
-1	' 	(7
-
-82123*
-1	C 	(j
-
-81724*
-1	' 	(7
-
-82124*
-1	C 	(Y
-
-82124*
-1	Z 	(j
-
-253032*
-1 (
-
-253324*
-1 (
-
-253537*
-1 (
-
-253524*
-1	 (
-
-253824*
-1" (/
-
-253824*
-1 (#

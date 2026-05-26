@@ -167,20 +167,20 @@ public class SnowfallView extends View {
         for (int i = 0; i < numFlakes; i++) {
             final double angle = toRadians(lerp(MIN_ANGLE, MAX_ANGLE, snowRng.nextDouble()));
             final float speed = lerp(MIN_SPEED, MAX_SPEED, snowRng.nextFloat());
-            final float velX = (float) ((double) speed * cos(angle));
-            final float velY = (float) ((double) speed * sin(angle));
+            final float velX = (float) (speed * cos(angle));
+            final float velY = (float) (speed * sin(angle));
             final float size = lerp(MIN_SIZE, MAX_SIZE, snowRng.nextFloat());
             final float startX = lerp(0f, (float) getWidth(), snowRng.nextFloat());
             float startY = lerp(0f, (float) getHeight(), snowRng.nextFloat());
             startY -= (float) getHeight() - size;
-            final int alpha = (int) lerp((float) MIN_ALPHA, (float) MAX_ALPHA, snowRng.nextFloat());
+            final int alpha = MIN_ALPHA + snowRng.nextInt(MAX_ALPHA - MIN_ALPHA + 1);
             snowflakes.add(new Snowflake(startX, startY, velX, velY, size, alpha));
         }
         invalidate();
     }
 
     public void removeSnow() {
-        if (snowflakes.size() > 0) {
+        if (!snowflakes.isEmpty()) {
             snowHandler.removeCallbacksAndMessages(null);
             for (Snowflake snowflake : snowflakes) {
                 snowflake.shouldRemove = true;
@@ -213,11 +213,13 @@ public class SnowfallView extends View {
         }
 
         float snowX() {
-            return snowX += velX;
+            snowX = snowX + velX;
+            return snowX;
         }
 
         float snowY() {
-            return snowY += velY;
+            snowY = snowY + velY;
+            return snowY;
         }
 
         void reset() {

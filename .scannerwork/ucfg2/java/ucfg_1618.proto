@@ -1,46 +1,64 @@
 
-Jcom.simplecity.amp_library.utils.color.BitmapPaletteProcessor#isWhite([F)Z`
-Tapp\src\main\java\com\simplecity\amp_library\utils\color\BitmapPaletteProcessor.javaí í("1*í
-1
-î î(|
-z
-
-î î(
-%0float"
-__arrayGet*1
+Ncom.simplecity.amp_library.utils.LetterDrawable#pickColor(Ljava/lang/String;)IP
+Fapp\src\main\java\com\simplecity\amp_library\utils\LetterDrawable.javaC C("1*à
+1F F(xv
+F F()	
+%0int"java.lang.String#hashCode()I*5
 
-__unknown_file (
-
-hslColorfloat[]* 
-
-__unknown_file (2E
-C
-
-î î(1
-%1float"__id*"
+__unknown_file (
+
+keyjava.lang.String2
+hashCode()A
+?
+F, F(=	
+%1int"__id*"
 
 __unknown_file (
-""x
-v
-
-î î(1
-%2boolean"	__compare*
-
-î î(
->=*
-
-î î(
-
-%0float*
-
-î î(1
-
-%1float"
-
-î î(2
-
-%2boolean:!
-
-í í(,
-hslColorfloat[]BA?
-=com.simplecity.amp_library.utils.color.BitmapPaletteProcessorX
+""i
+g
+F F(=	
+%2int"__calculate*
+F* F(+
+&*
+F F()
+	
+%0int*
+F, F(=
+	
+%1intv
+t
+FA F(H
+%3"__id*\
+
+__unknown_file (@*>1
+/com.simplecity.amp_library.utils.LetterDrawable"	
+mColors_
+]
+F F(Q
+%4"__calculate*
+F? F(@
+%*
+F F(>
+	
+%2int*
+FA F(Q
+""D
+B
+F F(R
+colorint"__id*"
+
+__unknown_file (
+
+%4v
+t
+G G(
+%5"__id*\
+
+__unknown_file (@*>1
+/com.simplecity.amp_library.utils.LetterDrawable"	
+mColors"
+G G(4
+"":#
+C C($
+keyjava.lang.StringB31
+/com.simplecity.amp_library.utils.LetterDrawableX

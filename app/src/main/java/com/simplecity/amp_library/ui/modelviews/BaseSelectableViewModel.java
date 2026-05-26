@@ -5,7 +5,7 @@ import com.simplecityapps.recycler_adapter.model.BaseViewModel;
 import com.simplecityapps.recycler_adapter.recyclerview.BaseViewHolder;
 import java.util.List;
 
-public abstract class BaseSelectableViewModel<VH extends BaseViewHolder> extends BaseViewModel<VH> implements SelectableViewModel {
+public abstract class BaseSelectableViewModel<H extends BaseViewHolder> extends BaseViewModel<H> implements SelectableViewModel {
 
     private boolean isSelected = false;
 
@@ -21,7 +21,7 @@ public abstract class BaseSelectableViewModel<VH extends BaseViewHolder> extends
 
     @Override
     @CallSuper
-    public void bindView(VH holder) {
+    public void bindView(H holder) {
         super.bindView(holder);
 
         holder.itemView.setActivated(isSelected);

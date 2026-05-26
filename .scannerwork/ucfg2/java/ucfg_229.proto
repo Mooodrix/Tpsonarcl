@@ -1,11 +1,11 @@
 
 Mcom.simplecity.amp_library.utils.color.ColorHelper#satisfiesTextContrast(II)ZU
-Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaÕ Õ(0"1*Í
+Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaÚ Ú(0"1*Í
 1
-Ö Ö(¨
+Û Û(¨
 ¥
 
-Ö Ö(N
+Û Û(N
 %0double"Icom.simplecity.amp_library.utils.color.ColorHelper#calculateContrast(II)D*R
 
 __unknown_file (6"4
@@ -20,26 +20,26 @@ Iapp\src\main\java\com\simplecity\amp_library\utils\color\ColorHelper.javaÕ 
 backgroundColorintr
 p
 
-Ö Ö(U
+Û Û(U
 %1boolean"	__compare*
 
-ÖO Ö(Q
+ÛO Û(Q
 >=*
 
-Ö Ö(N
+Û Û(N
 
 %0double*
 
-ÖR Ö(U
+ÛR Û(U
 """
 
-Ö Ö(V
+Û Û(V
 
 %1boolean:$
 
-Õ1 Õ(E
+Ú1 Ú(E
 backgroundColorint:$
 
-ÕF Õ(Y
+ÚF Ú(Y
 foregroundColorintB6"4
 2com.simplecity.amp_library.utils.color.ColorHelperX

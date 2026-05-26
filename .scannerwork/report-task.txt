@@ -1,0 +1,7 @@
+organization=mooodrix
+projectKey=Mooodrix_Tpsonarcl
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.88273
+dashboardUrl=https://sonarcloud.io/dashboard?id=Mooodrix_Tpsonarcl
+ceTaskId=AZ5kLQy7tZxqIGQgBmwf
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ5kLQy7tZxqIGQgBmwf

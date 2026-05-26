@@ -1,19 +1,85 @@
 
-Pandroid.support.design.widget.CustomCollapsingTextHelper#getCollapsedTextSize()F[
-Oapp\src\main\java\android\support\design\widget\CustomCollapsingTextHelper.javaú
- ú("1*Ã
-1
-û û(!”
-‘
+Fandroid.support.design.widget.CustomCollapsingTextHelper#isStateful()Z[
+Oapp\src\main\java\android\support\design\widget\CustomCollapsingTextHelper.javaá á("6*¥
+2
+ã3 ã(FŽ
+‹
 
-û û(!
-%0float"__id*p
+ã3 ã(F
+%5"__id*q
 
-__unknown_file (T*R:
-8android.support.design.widget.CustomCollapsingTextHelper"
-mCollapsedTextSize"
+__unknown_file (U*S:
+8android.support.design.widget.CustomCollapsingTextHelper"
+mExpandedTitleColor*
+1*‹
+3
+ã ã('Ž
+‹
 
-û û("
-
-%0floatB<:
+ã ã('
+%3"__id*q
+
+__unknown_file (U*S:
+8android.support.design.widget.CustomCollapsingTextHelper"
+mExpandedTitleColora
+_
+
+ã ã(/
+%4"	__compare*
+
+ã( ã(*
+!=*
+
+ã ã('
+
+%3*
+
+ã+ ã(/
+""*
+2
+1*©
+5
+â0 â(D
+Œ
+
+â0 â(D
+%2"__id*r
+
+__unknown_file (V*T:
+8android.support.design.widget.CustomCollapsingTextHelper"
+mCollapsedTitleColor*
+3
+1*
+6
+â â($
+Œ
+
+â â($
+%0"__id*r
+
+__unknown_file (V*T:
+8android.support.design.widget.CustomCollapsingTextHelper"
+mCollapsedTitleColora
+_
+
+â â(,
+%1"	__compare*
+
+â% â('
+!=*
+
+â â($
+
+%0*
+
+â( â(,
+""*	
+3
+5
+1*%
+1
+â ã(U"
+
+â ã(U
+""B<:
 8android.support.design.widget.CustomCollapsingTextHelperX

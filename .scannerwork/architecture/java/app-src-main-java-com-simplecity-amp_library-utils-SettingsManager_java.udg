@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791700998*java2.B¨ 
+1.0Mooodrix_TpsonarclJavaFrontend"1779797016031*java2.B¨ 
 L
 Gapp/src/main/java/com/simplecity/amp_library/utils/SettingsManager.java2
 	
@@ -191,7 +191,7 @@ Ccom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_WHITELIST123
 Q
 Jcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_REMEMBER_SHUFFLE127
 
-(57:5)-(57:78)128
+(57:5)-(57:84)128
  
 KEY_PREF_REMEMBER_SHUFFLE129
 H
@@ -1647,7 +1647,7 @@ T
 R
 126K
 12612729 *
-19 9(328:5B&
+19  9(928:5B&
 
 
 11

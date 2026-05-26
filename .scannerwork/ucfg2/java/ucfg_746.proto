@@ -1,20 +1,21 @@
 
-Dcom.simplecity.amp_library.ui.modelviews.SongView#%field_initializerR
-Happ\src\main\java\com\simplecity\amp_library\ui\modelviews\SongView.java ("1*º
-1
-__unknown_file (}
-{
-@ @(*G3
-1com.simplecity.amp_library.ui.modelviews.SongView"
-showArtistName"__id* 
+>com.simplecity.amp_library.ShuttleApplication#getIsUpgraded()ZP
+Dapp\src\main\java\com\simplecity\amp_library\ShuttleApplication.javaæ æ( "3*š
+3
+ç ç(ƒ
+€
+
+ç ç(
+%0boolean"__id*]
 
-__unknown_file (2|
-z
-B B()F3
-1com.simplecity.amp_library.ui.modelviews.SongView"
-showAlbumName"__id* 
-
-__unknown_file (2"
- ò(
-implicit returnB53
-1com.simplecity.amp_library.ui.modelviews.SongView
+__unknown_file (A*?/
+-com.simplecity.amp_library.ShuttleApplication"
+
+isUpgraded*
+1*%
+1
+ç ç(/"
+
+ç ç(/
+""B1/
+-com.simplecity.amp_library.ShuttleApplicationHX

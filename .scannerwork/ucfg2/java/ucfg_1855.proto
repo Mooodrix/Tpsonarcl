@@ -1,18 +1,135 @@
 
-9com.simplecity.amp_library.model.CategoryItem#hashCode()IP
-Dapp\src\main\java\com\simplecity\amp_library\model\CategoryItem.java¤ ¤("1*¤
+Qcom.simplecity.amp_library.playback.MediaSessionManager#getMediaSessionActions()JZ
+Napp\src\main\java\com\simplecity\amp_library\playback\MediaSessionManager.java® ®('"1*©
 1
-¥ ¥(x
-v
+¯ ¯("b
+`
 
-¥ ¥(	
-%0int"__id*W
-
-__unknown_file (;*9/
--com.simplecity.amp_library.model.CategoryItem"
-type"
+¯ °(2
+%0"__calculate*
 
-¥ ¥(
-	
-%0intB1/
--com.simplecity.amp_library.model.CategoryItemHX
+° °(
+|*
+
+¯ ¯(.
+""*
+
+° °(2
+""b
+`
+
+¯ ±(7
+%1"__calculate*
+
+± ±(
+|*
+
+¯ °(2
+
+%0*
+
+± ±(7
+""b
+`
+
+¯ ²(9
+%2"__calculate*
+
+² ²(
+|*
+
+¯ ±(7
+
+%1*
+
+² ²(9
+""b
+`
+
+¯ ³(=
+%3"__calculate*
+
+³ ³(
+|*
+
+¯ ²(9
+
+%2*
+
+³ ³(=
+""b
+`
+
+¯ ´(1
+%4"__calculate*
+
+´ ´(
+|*
+
+¯ ³(=
+
+%3*
+
+´ ´(1
+""b
+`
+
+¯ µ(4
+%5"__calculate*
+
+µ µ(
+|*
+
+¯ ´(1
+
+%4*
+
+µ µ(4
+""b
+`
+
+¯ ¶(?
+%6"__calculate*
+
+¶ ¶(
+|*
+
+¯ µ(4
+
+%5*
+
+¶ ¶(?
+""b
+`
+
+¯ ·(=
+%7"__calculate*
+
+· ·(
+|*
+
+¯ ¶(?
+
+%6*
+
+· ·(=
+""b
+`
+
+¯ ¸(?
+%8"__calculate*
+
+¸ ¸(
+|*
+
+¯ ·(=
+
+%7*
+
+¸ ¸(?
+"""
+
+¯ ¸(@
+
+%8B;9
+7com.simplecity.amp_library.playback.MediaSessionManagerX

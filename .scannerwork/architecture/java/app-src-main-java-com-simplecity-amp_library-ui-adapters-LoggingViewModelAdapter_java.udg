@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791701157*java2.Bò
+1.0Mooodrix_TpsonarclJavaFrontend"1779797016161*java2.B€
 Z
 Uapp/src/main/java/com/simplecity/amp_library/ui/adapters/LoggingViewModelAdapter.java2
 	
@@ -46,14 +46,15 @@ Bcom.simplecity.amp_library.ui.adapters.LoggingViewModelAdapter.TAG23
 (14:5)-(14:58)26
 	
 TAG27
-H
-Bcom.simplecity.amp_library.ui.adapters.LoggingViewModelAdapter.tag29
+O
+Icom.simplecity.amp_library.ui.adapters.LoggingViewModelAdapter.adapterTag29
 
 	protected30
 
-(16:5)-(16:16)31
-	
-tag32
+(16:5)-(16:23)31
+
+
+adapterTag32
 `
 Zcom.simplecity.amp_library.ui.adapters.LoggingViewModelAdapter#<init>(Ljava/lang/String;)V34
 
@@ -200,22 +201,6 @@ M
 
 15
 27
-M
-28G
-282924 *
-1 (28:5B$
-
-
-11
-30
-
-
-13
-31
-
-
-15
-32
 G
 8B
 8910 *
@@ -280,6 +265,22 @@ N
 
 15
 71
+M
+28G
+282924 *
+1 (28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
 
 52
 525319
@@ -344,7 +345,7 @@ M
 1	 (
 
 332838*
-1 (
+1 (
 
 394345*
 1 (#
@@ -377,7 +378,7 @@ M
 1$ ('
 
 392838*
-1T (W
+1T (^
 
 39838*
 1 (
@@ -392,4 +393,4 @@ M
 1!, !(/
 
 602838*
-1!t !(w
+1!t !(~

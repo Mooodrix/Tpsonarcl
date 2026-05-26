@@ -1,5 +1,5 @@
 
-1.0Mooodrix_TpsonarclJavaFrontend"1779791705478*java2.Bœ
+1.0Mooodrix_TpsonarclJavaFrontend"1779797020311*java2.Bœ
 T
 Oapp/src/main/java/com/simplecity/amp_library/ui/screens/tagger/TaggerUtils.java2
 	
@@ -22,7 +22,7 @@ Oapp/src/main/java/com/simplecity/amp_library/ui/screens/tagger/TaggerUtils.java
 
 full-range13
 
-(22:1)-(226:2)14
+(22:1)-(217:2)14
 
 simple-name15
 
@@ -118,17 +118,17 @@ gcom.simplecity.amp_library.ui.screens.tagger.TaggerUtils#requiresPermission(LCo
 f
 `com.simplecity.amp_library.ui.screens.tagger.TaggerUtils#copyFile(Ljava/io/File;Ljava/io/File;)V77
 
-(170:5)-(194:6)78
+(170:5)-(185:6)78
 
 copyFile79
 r
 lcom.simplecity.amp_library.ui.screens.tagger.TaggerUtils#copyFile(Ljava/io/File;Ljava/io/FileOutputStream;)V81
 
-(196:5)-(213:6)82
+(187:5)-(204:6)82
 Š
 ƒcom.simplecity.amp_library.ui.screens.tagger.TaggerUtils#showChooseDocumentDialog(LContext;LMaterialDialog/SingleButtonCallback;Z)V84
 
-(215:5)-(225:6)85
+(206:5)-(216:6)85
 
 showChooseDocumentDialog86
 ,
@@ -333,7 +333,7 @@ O
 O
 80I
 808125 *
-1Ä Ä(28:5B$
+1» »(28:5B$
 
 
 11
@@ -349,7 +349,7 @@ O
 O
 83I
 838425 *
-1× ×()28:5B$
+1Î Î()28:5B$
 
 
 11
@@ -538,34 +538,34 @@ O
 1—# —(&
 
 833235*
-1×* ×(1
+1Î* Î(1
 
 838735*
-1×; ×(^
+1Î; Î(^
 
 833244*
-1×2 ×(9
+1Î2 Î(9
 
 833243*
-1×* ×(1
+1Î* Î(1
 
 838744*
-1×_ ×(g
+1Î_ Î(g
 
 838743*
-1×; ×(I
+1Î; Î(I
 
 838743*
-1×J ×(^
+1ÎJ Î(^
 
 838744*
-1Ø  Ø('
+1Ï  Ï('
 
 838743*
-1Ø	 Ø(
+1Ï	 Ï(
 
 838743*
-1Ø Ø(
+1Ï Ï(
 
 838743*
-1Ø. Ø(<
+1Ï. Ï(<

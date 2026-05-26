@@ -167,7 +167,7 @@ public abstract class MainActivityModule {
 
     @FragmentScope
     @ContributesAndroidInjector(modules = DialogFragmentModule.class)
-    abstract CreatePlaylistDialog createPlaylistdialogInjector();
+    abstract CreatePlaylistDialog createPlaylistDialogInjector();
 
     @FragmentScope
     @ContributesAndroidInjector(modules = DialogFragmentModule.class)
@@ -195,7 +195,7 @@ public abstract class MainActivityModule {
 
     @FragmentScope
     @ContributesAndroidInjector(modules = DialogFragmentModule.class)
-    abstract UpgradeNagDialog UpgradeNagDialogInjector();
+    abstract UpgradeNagDialog upgradeNagDialogInjector();
 
     @FragmentScope
     @ContributesAndroidInjector(modules = DialogFragmentModule.class)
