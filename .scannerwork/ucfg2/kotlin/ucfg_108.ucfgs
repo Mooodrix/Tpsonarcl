@@ -1,0 +1,95 @@
+Ð
+Lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule#<init>()Vs
+kC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/di/app/activity/fragment/FragmentModule.kt
+ ("0*<
+0
+ 
+("/
+
+__unknown_file (
+implicit returnBFD
+Bcom.simplecity.amp_library.di.app.activity.fragment.FragmentModuleH`˜
+tcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule#provideRequestManager(LFragment;)LRequestManager;u
+kC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/di/app/activity/fragment/FragmentModule.kt ("0*±
+0 (
+Š
+ (A
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*:
+
+__unknown_file (
+
+fragmentjava.lang.Object
+Š
+ (A
+%1"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*:
+
+__unknown_file (
+
+fragmentjava.lang.Object¾
+»
+ (A
+%2"
+__annotate*a
+
+__unknown_file (EC
+Acom.simplecity.amp_library.di.app.activity.fragment.FragmentScope*:
+
+__unknown_file (
+
+fragmentjava.lang.Object¥
+¢
+ (A
+fragmentjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%0*"
+
+__unknown_file (
+
+%1*"
+
+__unknown_file (
+
+%2"
+ (#
+	<unknown>:(
+ (A
+fragmentjava.lang.ObjectBFD
+Bcom.simplecity.amp_library.di.app.activity.fragment.FragmentModuleHÉ
+lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$Companion#getFRAGMENT()Ljava/lang/String;
+__unknown_file ("0*å
+0 (¬
+©
+ (
+fieldjava.lang.Object"__id*|
+ (p*nN
+Lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$Companion"
+FRAGMENTjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBPN
+Lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$CompanionH`é
+mcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$Companion#setFRAGMENT(Ljava/lang/String;)V
+__unknown_file ("0*Ý
+0 (¬
+©
+ (nN
+Lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$Companion"
+FRAGMENTjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBPN
+Lcom.simplecity.amp_library.di.app.activity.fragment.FragmentModule$CompanionH`

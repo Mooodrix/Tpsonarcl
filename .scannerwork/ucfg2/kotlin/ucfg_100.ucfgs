@@ -1,0 +1,92 @@
+µ
+Ccom.simplecity.amp_library.di.app.activity.ActivityModule#<init>()Vj
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/di/app/activity/ActivityModule.kt	 ("0*<
+0	 	("/
+
+__unknown_file (
+implicit returnB=;
+9com.simplecity.amp_library.di.app.activity.ActivityModuleH`Æ
+acom.simplecity.amp_library.di.app.activity.ActivityModule#activity(LAppCompatActivity;)LActivity;l
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/di/app/activity/ActivityModule.kt ("0*„
+0 (
+Š
+ (,
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*:
+
+__unknown_file (
+
+activityjava.lang.Objectµ
+²
+ (,
+%1"
+__annotate*X
+
+__unknown_file (<:
+8com.simplecity.amp_library.di.app.activity.ActivityScope*:
+
+__unknown_file (
+
+activityjava.lang.Object€
+~
+ (,
+activityjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%0*"
+
+__unknown_file (
+
+%1"*
+ (
+
+activityjava.lang.Object:(
+ (,
+activityjava.lang.ObjectB=;
+9com.simplecity.amp_library.di.app.activity.ActivityModuleHâ
+ocom.simplecity.amp_library.di.app.activity.ActivityModule#fragmentManager(LAppCompatActivity;)LFragmentManager;l
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/di/app/activity/ActivityModule.kt ("0*’
+0 (
+Š
+ (3
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*:
+
+__unknown_file (
+
+activityjava.lang.Objectµ
+²
+ (3
+%1"
+__annotate*X
+
+__unknown_file (<:
+8com.simplecity.amp_library.di.app.activity.ActivityScope*:
+
+__unknown_file (
+
+activityjava.lang.Object€
+~
+ (3
+activityjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%0*"
+
+__unknown_file (
+
+%1"8
+ (.,
+*
+supportFragmentManagerjava.lang.Object:(
+ (3
+activityjava.lang.ObjectB=;
+9com.simplecity.amp_library.di.app.activity.ActivityModuleH

@@ -1,0 +1,191 @@
+·
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#<init>()Vj
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/dialog/AlbumBiographyDialog.kt \("0*>
+0 (-"/
+
+__unknown_file (
+implicit returnB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogH`ÿ
+Kcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#getAlbum()LAlbum;
+__unknown_file ("0*Ï
+0 (–
+“
+ (
+fieldjava.lang.Object"__id*f
+ (Z*X;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog"
+albumjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogH`Ÿ
+Lcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#setAlbum(LAlbum;)V
+__unknown_file ("0*Ç
+0 (–
+“
+ (X;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog"
+albumjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogH`¦
+Ncom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#onAttach(LContext;)Vl
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/dialog/AlbumBiographyDialog.kt ("0*ø
+0 (L
+J
+ (
+%0java.lang.Object"__id* 
+ (
+java.lang.Objecté
+æ
+   (?
+%1java.lang.Object"Lcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#setAlbum(LAlbum;)V*I
+   (?=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog*)
+
+__unknown_file (
+	<unknown>"/
+
+__unknown_file (
+implicit return:'
+ (+
+contextjava.lang.ObjectB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogHä
+Zcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#onCreateDialog(LBundle;)LDialog;l
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/dialog/AlbumBiographyDialog.kt# #("0*Ÿ
+0# #(]
+[
+% &(e
+
+customViewjava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>^
+\
+( ((M
+progressBarjava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>Z
+X
+) )(E
+messagejava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>Z
+X
+B E()
+builderjava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>"
+G G(
+	<unknown>:2
+#  #(;&
+savedInstanceStatejava.lang.ObjectB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogH÷
+Rcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#show(LFragmentManager;)Vl
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/dialog/AlbumBiographyDialog.ktJ J("0*>
+0J J(."/
+
+__unknown_file (
+implicit return:/
+J J(-#
+fragmentManagerjava.lang.ObjectB=;
+9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogH¤
+^com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion#getTAG()Ljava/lang/String;
+__unknown_file ("0*×
+0 (ž
+›
+ (
+fieldjava.lang.Object"__id*n
+ (b*`E
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion"
+TAGjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBGE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$CompanionH`Ä
+_com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion#setTAG(Ljava/lang/String;)V
+__unknown_file ("0*Ï
+0 (ž
+›
+ (`E
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion"
+TAGjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBGE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$CompanionH`°
+dcom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion#getARG_ALBUM()Ljava/lang/String;
+__unknown_file ("0*Ý
+0 (¤
+¡
+ (
+fieldjava.lang.Object"__id*t
+ (h*fE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion"
+	ARG_ALBUMjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBGE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$CompanionH`Ð
+ecom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion#setARG_ALBUM(Ljava/lang/String;)V
+__unknown_file ("0*Õ
+0 (¤
+¡
+ (fE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion"
+	ARG_ALBUMjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBGE
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$CompanionH`ô
+“com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$Companion#newInstance(LAlbum;)Lcom/simplecity/amp_library/ui/dialog/AlbumBiographyDialog;l
+bC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/dialog/AlbumBiographyDialog.ktT T("0*ø
+0T T(%W
+U
+U U(
+argsjava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>‰†
+W W(1?
+%09com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog"9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog§
+¤
+W W(1
+%1"Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog#<init>()V*M
+W W(1A
+?
+%09com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog©
+¦
+W W(1E
+fragment9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog"__id*M
+W W(1A
+?
+%09com.simplecity.amp_library.ui.dialog.AlbumBiographyDialogY
+W
+X X(%
+	argumentsjava.lang.Object"__id*&
+X! X(%
+
+argsjava.lang.Object"S
+Y Y(G
+E
+fragment9com.simplecity.amp_library.ui.dialog.AlbumBiographyDialog:%
+T T($
+albumjava.lang.ObjectBG"E
+Ccom.simplecity.amp_library.ui.dialog.AlbumBiographyDialog$CompanionH

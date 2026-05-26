@@ -1,0 +1,363 @@
+π
+àcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getAlbumsRepository()Lcom/simplecity/amp_library/data/AlbumsRepository;
+__unknown_file ("0*ƒ
+0 (Î
+Ë
+ (9
+field0com.simplecity.amp_library.data.AlbumsRepository"__id*ö
+ (ç*äB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepository"G
+ (;
+9
+field0com.simplecity.amp_library.data.AlbumsRepositoryBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`◊
+âcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsRepository(Lcom/simplecity/amp_library/data/AlbumsRepository;)V
+__unknown_file ("0*ö
+0 (È
+Ê
+ (äB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepository"__id*G
+ (;
+9
+value0com.simplecity.amp_library.data.AlbumsRepository"
+ (
+implicit return:E
+ (9
+value0com.simplecity.amp_library.data.AlbumsRepositoryBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`¶
+^com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getSortManager()LSortManager;
+__unknown_file ("0*‹
+0 (£
+†
+ (
+fieldjava.lang.Object"__id*s
+ (g*eB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"
+sortManagerjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`∆
+_com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setSortManager(LSortManager;)V
+__unknown_file ("0*‘
+0 (£
+†
+ (eB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"
+sortManagerjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`ã
+ûcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getAlbumsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;
+__unknown_file ("0*Ä
+0 (î
+ë
+ (L
+fieldCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__id*∞
+ (£*†B
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"Z
+ (N
+L
+fieldCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`©
+ücom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsMenuPresenter(Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;)V
+__unknown_file ("0*√
+0 (í
+è
+ (†B
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__id*Z
+ (N
+L
+valueCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"
+ (
+implicit return:X
+ (L
+valueCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`Ö
+Œcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#<init>(Lcom/simplecity/amp_library/data/AlbumsRepository;LSortManager;Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt ()"0*á
+0 (µ
+≤
+ (2
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*b
+
+__unknown_file (F
+D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepositoryÖ
+Ç
+ (2D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepository"__annotation*"
+
+__unknown_file (
+
+%0ê
+ç
+ ((
+%1"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*=
+
+__unknown_file (!
+
+sortManagerjava.lang.Object_
+]
+ ((
+sortManagerjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%1À
+»
+ (7
+%2"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*x
+
+__unknown_file (\
+Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterõ
+ò
+ (7Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__annotation*"
+
+__unknown_file (
+
+%2ó
+î
+ (26
+%30com.simplecity.amp_library.data.AlbumsRepository"âcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsRepository(Lcom/simplecity/amp_library/data/AlbumsRepository;)V*`
+
+__unknown_file (DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*b
+
+__unknown_file (F
+D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepositoryß
+§
+ ((
+%4java.lang.Object"_com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setSortManager(LSortManager;)V*`
+
+__unknown_file (DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*=
+
+__unknown_file (!
+
+sortManagerjava.lang.Object÷
+”
+ (7I
+%5Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"ücom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsMenuPresenter(Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;)V*`
+
+__unknown_file (DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*x
+
+__unknown_file (\
+Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterâ
+Ü
+ (5
+%6java.lang.Object"ecom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbums(Lerror/NonExistentClass;)V*P
+ (5DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*)
+
+__unknown_file (
+	<unknown>"/
+
+__unknown_file (
+implicit return:P
+ (2D
+albumsRepository0com.simplecity.amp_library.data.AlbumsRepository:+
+ ((
+sortManagerjava.lang.Object:f
+ (7Z
+albumsMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterHß
+dcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getAlbums()Lerror/NonExistentClass;
+__unknown_file ("0*◊
+0 (û
+õ
+ (
+fieldjava.lang.Object"__id*n
+ (b*`B
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"
+albumsjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`«
+ecom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbums(Lerror/NonExistentClass;)V
+__unknown_file ("0*œ
+0 (û
+õ
+ (`B
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"
+albumsjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH`á
+ïcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#bindView(Lcom/simplecity/amp_library/ui/screens/album/list/AlbumListContract$View;)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt ("0*Ã
+0 (>
+<
+ (
+%0	Presenter"__id*
+ (
+	PresenterÀ
+»
+ (I
+%1Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"ûcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getAlbumsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;*P
+ (DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"/
+
+__unknown_file (
+implicit return:[
+ ($O
+viewGcom.simplecity.amp_library.ui.screens.album.list.AlbumListContract$ViewBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterHâ
+ócom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#unbindView(Lcom/simplecity/amp_library/ui/screens/album/list/AlbumListContract$View;)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt ("0*Ã
+0 (>
+<
+ (
+%0	Presenter"__id*
+ (
+	PresenterÀ
+»
+ (I
+%1Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"ûcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getAlbumsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;*P
+ (DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter"/
+
+__unknown_file (
+implicit return:[
+ (&O
+viewGcom.simplecity.amp_library.ui.screens.album.list.AlbumListContract$ViewBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH€
+Ocom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#loadAlbums(Z)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt" "("0*†
+0! "(á
+Ñ
+" "(0
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*4
+
+__unknown_file (
+
+scrollToTopbooleanV
+T
+" "(0
+scrollToTopboolean"__annotation*"
+
+__unknown_file (
+
+%0"/
+
+__unknown_file (
+implicit return:"
+" "(0
+scrollToTopbooleanBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterHí
+Wcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsSortOrder(I)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt8 8(#"0*Ÿ
+08 8(◊
+‘
+9 9(
+%0java.lang.Object"^com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getSortManager()LSortManager;*P
+9 9(DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterT
+R
+9 9(,$
+artistsSortOrderjava.lang.Object"__id*
+9' 9(,
+
+orderintËÂ
+: :(
+%1kotlin.Unit"Ocom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#loadAlbums(Z)V*P
+: :(DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*
+: :(
+true2loadAlbums(Z)"/
+
+__unknown_file (
+implicit return:
+8$ 8(.
+orderintBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterH¢
+Wcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#setAlbumsAscending(Z)Vv
+lC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/album/list/AlbumListPresenter.kt> >(#"0*·
+0> >(◊
+‘
+? ?(
+%0java.lang.Object"^com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#getSortManager()LSortManager;*P
+? ?(DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter\
+Z
+? ?(0$
+artistsAscendingjava.lang.Object"__id*"
+?' ?(0
+
+	ascendingbooleanËÂ
+@ @(
+%1kotlin.Unit"Ocom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter#loadAlbums(Z)V*P
+@ @(DB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter*
+@ @(
+true2loadAlbums(Z)"/
+
+__unknown_file (
+implicit return: 
+>$ >(6
+	ascendingbooleanBDB
+@com.simplecity.amp_library.ui.screens.album.list.AlbumsPresenterHπ
+ecom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$Companion#getTAG()Ljava/lang/String;
+__unknown_file ("0*ﬁ
+0 (•
+¢
+ (
+fieldjava.lang.Object"__id*u
+ (i*gL
+Jcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$Companion"
+TAGjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBNL
+Jcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$CompanionH`Ÿ
+fcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$Companion#setTAG(Ljava/lang/String;)V
+__unknown_file ("0*÷
+0 (•
+¢
+ (gL
+Jcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$Companion"
+TAGjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBNL
+Jcom.simplecity.amp_library.ui.screens.album.list.AlbumsPresenter$CompanionH`

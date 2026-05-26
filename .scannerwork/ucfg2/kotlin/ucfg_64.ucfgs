@@ -1,0 +1,156 @@
+…
+Icom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#<init>()Vp
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt  ("0*>
+0  ("/
+
+__unknown_file (
+implicit returnBCA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacksH`•
+êcom.simplecity.amp_library.utils.menu.album#createPlaylistFromAlbums(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LSingle;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt" "(0"0*>
+0" "("/
+
+__unknown_file (
+implicit return:&
+"1 "(L
+albumsjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH‘
+ïcom.simplecity.amp_library.utils.menu.album#addAlbumsToPlaylist(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LPlaylist;LSingle;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt& &(+"0*>
+0& &("/
+
+__unknown_file (
+implicit return:(
+&, &(>
+playlistjava.lang.Object:&
+&@ &([
+albumsjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumHõ
+Ücom.simplecity.amp_library.utils.menu.album#playAlbumsNext(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LSingle;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt* *(&"0*>
+0* *("/
+
+__unknown_file (
+implicit return:&
+*' *(B
+albumsjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumHù
+àcom.simplecity.amp_library.utils.menu.album#addAlbumsToQueue(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LSingle;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt. .(("0*>
+0. .("/
+
+__unknown_file (
+implicit return:&
+.) .(D
+albumsjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumHô
+Ñcom.simplecity.amp_library.utils.menu.album#deleteAlbums(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LSingle;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt2 2($"0*>
+02 2("/
+
+__unknown_file (
+implicit return:&
+2% 2(@
+albumsjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumHæ
+Öcom.simplecity.amp_library.utils.menu.album#playAlbumsNext(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt6 6(&"0*‚
+06 6(°û
+7 7(!
+%0kotlin.Unit"acom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#playAlbumsNext(Ljava/util/List;)V*O
+7 7(!CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks*)
+
+__unknown_file (
+	<unknown>2 playAlbumsNext(Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:%
+6' 6(3
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH‹
+ècom.simplecity.amp_library.utils.menu.album#createPlaylistFromAlbums(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt: :(0"0*ˆ
+0: :(µ≤
+; ;(+
+%0kotlin.Unit"kcom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#createPlaylistFromAlbums(Ljava/util/List;)V*O
+; ;(+CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks*)
+
+__unknown_file (
+	<unknown>2*createPlaylistFromAlbums(Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:%
+:1 :(=
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH¡
+îcom.simplecity.amp_library.utils.menu.album#addAlbumsToPlaylist(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LPlaylist;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.kt> >(+"0*¨
+0> >(ÎË
+? ?(0
+%0kotlin.Unit"pcom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#addAlbumsToPlaylist(LPlaylist;Ljava/util/List;)V*O
+? ?(0CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks**
+? ?( 
+
+playlistjava.lang.Object*)
+
+__unknown_file (
+	<unknown>2/addAlbumsToPlaylist(LPlaylist;Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:(
+>, >(>
+playlistjava.lang.Object:%
+>@ >(L
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumHƒ
+ácom.simplecity.amp_library.utils.menu.album#addAlbumsToQueue(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.ktB B(("0*Ê
+0B B(•¢
+C C(#
+%0kotlin.Unit"ccom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#addAlbumsToQueue(Ljava/util/List;)V*O
+C C(#CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks*)
+
+__unknown_file (
+	<unknown>2"addAlbumsToQueue(Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:%
+B) B(5
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH¡
+Ücom.simplecity.amp_library.utils.menu.album#blacklistAlbums(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.ktF F('"0*‰
+0F F(£†
+G G("
+%0kotlin.Unit"bcom.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#blacklistAlbums(Ljava/util/List;)V*O
+G G("CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks*)
+
+__unknown_file (
+	<unknown>2!blacklistAlbums(Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:%
+F( F(4
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH∏
+Écom.simplecity.amp_library.utils.menu.album#deleteAlbums(Lcom/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks;LAlbum;)Vr
+hC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/utils/menu/album/AlbumsMenuCallbacks.ktJ J($"0*ﬁ
+0J J(ùö
+K K(
+%0kotlin.Unit"_com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks#deleteAlbums(Ljava/util/List;)V*O
+K K(CA
+?com.simplecity.amp_library.utils.menu.album.AlbumsMenuCallbacks*)
+
+__unknown_file (
+	<unknown>2deleteAlbums(Ljava/util/List;)"/
+
+__unknown_file (
+implicit return:%
+J% J(1
+albumjava.lang.ObjectB/"-
++com.simplecity.amp_library.utils.menu.albumH

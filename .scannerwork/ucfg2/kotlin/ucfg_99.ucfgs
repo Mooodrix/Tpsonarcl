@@ -1,0 +1,824 @@
+Ø
+]com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getContext()LContext;
+__unknown_file ("0*ﬂ
+0 (¶
+£
+ (
+fieldjava.lang.Object"__id*v
+ (j*hI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+contextjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`œ
+^com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setContext(LContext;)V
+__unknown_file ("0*◊
+0 (¶
+£
+ (hI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+contextjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`æ
+gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getMediaManager()LMediaManager;
+__unknown_file ("0*‰
+0 (´
+®
+ (
+fieldjava.lang.Object"__id*{
+ (o*mI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter" 
+mediaManagerjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ﬁ
+hcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setMediaManager(LMediaManager;)V
+__unknown_file ("0*‹
+0 (´
+®
+ (mI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter" 
+mediaManagerjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ª
+ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;
+__unknown_file ("0*„
+0 (™
+ß
+ (
+fieldjava.lang.Object"__id*z
+ (n*lI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+sortManagerjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`€
+fcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSortManager(LSortManager;)V
+__unknown_file ("0*€
+0 (™
+ß
+ (lI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+sortManagerjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`û
+§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getGenreMenuPresenter()Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;
+__unknown_file ("0*Ü
+0 (ö
+ó
+ (L
+fieldCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"__id*∂
+ (©*¶I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"Z
+ (N
+L
+fieldCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`º
+•com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setGenreMenuPresenter(Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;)V
+__unknown_file ("0*…
+0 (ò
+ï
+ (¶I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"__id*Z
+ (N
+L
+valueCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"
+ (
+implicit return:X
+ (L
+valueCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`û
+§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getAlbumMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;
+__unknown_file ("0*Ü
+0 (ö
+ó
+ (L
+fieldCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__id*∂
+ (©*¶I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"Z
+ (N
+L
+fieldCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`º
+•com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setAlbumMenuPresenter(Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;)V
+__unknown_file ("0*…
+0 (ò
+ï
+ (¶I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__id*Z
+ (N
+L
+valueCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"
+ (
+implicit return:X
+ (L
+valueCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ö
+£com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSongsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;
+__unknown_file ("0*É
+0 (ò
+ï
+ (K
+fieldBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"__id*µ
+ (®*•I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"Y
+ (M
+K
+fieldBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`∏
+§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSongsMenuPresenter(Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;)V
+__unknown_file ("0*«
+0 (ñ
+ì
+ (•I
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"__id*Y
+ (M
+K
+valueBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"
+ (
+implicit return:W
+ (K
+valueBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenterBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ﬂ
+Ycom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getGenre()LGenre;
+__unknown_file ("0*ì
+0 (§
+°
+ (
+fieldjava.lang.Object"__id*t
+ (h*fI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+genrejava.lang.Objecti
+g
+ (
+%0"
+__annotate* 
+ (
+java.lang.Object*'
+ (
+
+fieldjava.lang.ObjectI
+G
+ (
+fieldjava.lang.Object"__annotation*
+ (
+
+%0"'
+ (
+
+fieldjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ˇ
+Zcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setGenre(LGenre;)V
+__unknown_file ("0*ã
+0 (i
+g
+ (
+%0"
+__annotate* 
+ (
+java.lang.Object*'
+ (
+
+valuejava.lang.ObjectI
+G
+ (
+valuejava.lang.Object"__annotation*
+ (
+
+%0§
+°
+ (fI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+genrejava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`Í2
+ com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#<init>(LContext;LMediaManager;LSortManager;Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;LGenre;)Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt+ (6"0*Ì*
+0 (*å
+â
+   ( 
+%0"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*9
+
+__unknown_file (
+
+contextjava.lang.Object[
+Y
+   ( 
+contextjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%0ë
+é
+! !(*
+%1"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*>
+
+__unknown_file ("
+ 
+mediaManagerjava.lang.Object`
+^
+! !(* 
+mediaManagerjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%1ê
+ç
+" "((
+%2"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*=
+
+__unknown_file (!
+
+sortManagerjava.lang.Object_
+]
+" "((
+sortManagerjava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%2 
+«
+# #(6
+%3"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*w
+
+__unknown_file ([
+Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenterö
+ó
+# #(6Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"__annotation*"
+
+__unknown_file (
+
+%3 
+«
+$ $(6
+%4"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*w
+
+__unknown_file ([
+Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenterö
+ó
+$ $(6Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"__annotation*"
+
+__unknown_file (
+
+%4…
+∆
+% %(5
+%5"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*v
+
+__unknown_file (Z
+X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenterô
+ñ
+% %(5X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"__annotation*"
+
+__unknown_file (
+
+%5ä
+á
+& &(&
+%6"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*7
+
+__unknown_file (
+
+genrejava.lang.Objectä
+á
+& &(&
+%7"
+__annotate*0
+
+__unknown_file (
+java.lang.Object*7
+
+__unknown_file (
+
+genrejava.lang.Object}
+{
+& &(&
+genrejava.lang.Object"__annotation*"
+
+__unknown_file (
+
+%6*"
+
+__unknown_file (
+
+%7©
+¶
+   ( 
+%8java.lang.Object"^com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setContext(LContext;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*9
+
+__unknown_file (
+
+contextjava.lang.Object∏
+µ
+! !(*
+%9java.lang.Object"hcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setMediaManager(LMediaManager;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*>
+
+__unknown_file ("
+ 
+mediaManagerjava.lang.Object∂
+≥
+" "((
+%10java.lang.Object"fcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSortManager(LSortManager;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*=
+
+__unknown_file (!
+
+sortManagerjava.lang.Object„
+‡
+# #(6J
+%11Ccom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"•com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setGenreMenuPresenter(Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*w
+
+__unknown_file ([
+Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter„
+‡
+$ $(6J
+%12Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"•com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setAlbumMenuPresenter(Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*w
+
+__unknown_file ([
+Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter‡
+›
+% %(5I
+%13Bcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSongsMenuPresenter(Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*v
+
+__unknown_file (Z
+X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter§
+°
+& &(&
+%14java.lang.Object"Zcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setGenre(LGenre;)V*g
+
+__unknown_file (KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*7
+
+__unknown_file (
+
+genrejava.lang.Objectç
+ä
+2 2(:
+%15java.util.List"ccom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSongs(Ljava/util/List;)V*W
+2 2(:KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*)
+
+__unknown_file (
+	<unknown>˚
+¯
+4 4(4
+%16java.lang.Object"jcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setCurrentSlideShowAlbum(LAlbum;)V*W
+4 4(4KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*
+40 4(4 "/
+
+__unknown_file (
+implicit return:'
+   ( 
+contextjava.lang.Object:,
+! !(* 
+mediaManagerjava.lang.Object:+
+" "((
+sortManagerjava.lang.Object:e
+# #(6Y
+genreMenuPresenterCcom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter:e
+$ $(6Y
+albumMenuPresenterCcom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter:d
+% %(5X
+songsMenuPresenterBcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter:%
+& &(&
+genrejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHÛ
+Ycom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$Factory#<init>()Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt- 0("0*>
+0- -("/
+
+__unknown_file (
+implicit returnBSQ
+Ocom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$FactoryH`¨
+bcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSongs()Ljava/util/List;
+__unknown_file ("0*◊
+0 (†
+ù
+ (
+fieldjava.util.List"__id*r
+ (f*dI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+songsjava.util.List"%
+ (
+
+fieldjava.util.ListBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`Ã
+ccom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setSongs(Ljava/util/List;)V
+__unknown_file ("0*—
+0 (†
+ù
+ (dI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"
+songsjava.util.List"__id*%
+ (
+
+valuejava.util.List"
+ (
+implicit return:#
+ (
+valuejava.util.ListBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH` 
+icom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getCurrentSlideShowAlbum()LAlbum;
+__unknown_file ("0*Ó
+0 (µ
+≤
+ (
+fieldjava.lang.Object"__id*Ñ
+ (x*vI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter")
+currentSlideShowAlbumjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`È
+jcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#setCurrentSlideShowAlbum(LAlbum;)V
+__unknown_file ("0*Â
+0 (¥
+±
+ (vI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter")
+currentSlideShowAlbumjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH`ß
+ócom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#bindView(Lcom/simplecity/amp_library/ui/screens/genre/detail/GenreDetailView;)Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt6 6("0*‰
+
+06 6(>
+<
+7 7(
+%0	Presenter"__id*
+7 7(
+	Presenterÿ
+’
+9 9(I
+%1Ccom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getGenreMenuPresenter()Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;*W
+9 9(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterÿ
+’
+: :(I
+%2Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getAlbumMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;*W
+: :(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter÷
+”
+; ;(H
+%3Bcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"£com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSongsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;*W
+; ;(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter‘
+—
+= =(
+%4kotlin.Unit"Ycom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#startSlideShow()V*W
+= =(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"/
+
+__unknown_file (
+implicit return:V
+6 6(/J
+viewBcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailViewBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH“
+ôcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#unbindView(Lcom/simplecity/amp_library/ui/screens/genre/detail/GenreDetailView;)Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt@ @("0*ç	
+0@ @(>
+<
+A A(
+%0	Presenter"__id*
+A A(
+	Presenterÿ
+’
+C C(I
+%1Ccom.simplecity.amp_library.ui.screens.genre.menu.GenreMenuPresenter"§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getGenreMenuPresenter()Lcom/simplecity/amp_library/ui/screens/genre/menu/GenreMenuPresenter;*W
+C C(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterÿ
+’
+D D(I
+%2Ccom.simplecity.amp_library.ui.screens.album.menu.AlbumMenuPresenter"§com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getAlbumMenuPresenter()Lcom/simplecity/amp_library/ui/screens/album/menu/AlbumMenuPresenter;*W
+D D(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter÷
+”
+E E(H
+%3Bcom.simplecity.amp_library.ui.screens.songs.menu.SongMenuPresenter"£com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSongsMenuPresenter()Lcom/simplecity/amp_library/ui/screens/songs/menu/SongMenuPresenter;*W
+E E(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"/
+
+__unknown_file (
+implicit return:V
+@ @(1J
+viewBcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailViewBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH∂
+dcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#sortSongs(Ljava/util/List;)Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.ktH H("0*g
+2N P(	S
+Q
+
+__unknown_file (
+%3"__id*)
+
+__unknown_file (
+	<unknown>*
+1*±
+0H H(Â
+‚
+I- I(8
+%0java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+I- I(8KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterm
+k
+I I(R
+songSortjava.lang.Object"__id*;
+I9 I(R/
+-
+genreDetailSongsSortOrderjava.lang.ObjectÂ
+‚
+K K((
+%1java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+K K((KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenters
+q
+K K(B"
+songsAscendingjava.lang.Object"__id*;
+K) K(B/
+-
+genreDetailSongsAscendingjava.lang.ObjectÂ
+‚
+M M(
+%2java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+M M(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*
+2
+1*>
+1P	 Q("/
+
+__unknown_file (
+implicit return:#
+H H(2
+songsjava.util.ListBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHº
+ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#sortAlbums(Ljava/util/List;)Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.ktS S("0*g
+2Y [(	S
+Q
+
+__unknown_file (
+%3"__id*)
+
+__unknown_file (
+	<unknown>*
+1*µ
+0S S(Â
+‚
+T/ T(:
+%0java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+T/ T(:KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresentero
+m
+T T(U
+	albumSortjava.lang.Object"__id*<
+T; T(U0
+.
+genreDetailAlbumsSortOrderjava.lang.ObjectÂ
+‚
+V V()
+%1java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+V V()KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenteru
+s
+V V(D#
+albumsAscendingjava.lang.Object"__id*<
+V* V(D0
+.
+genreDetailAlbumsAscendingjava.lang.ObjectÂ
+‚
+X X(
+%2java.lang.Object"ecom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getSortManager()LSortManager;*W
+X X(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter*
+2
+1*>
+1[	 \("/
+
+__unknown_file (
+implicit return:$
+S S(5
+albumsjava.util.ListBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH„
+Scom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#loadData()Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt^ ^("0*>
+0^ ^("/
+
+__unknown_file (
+implicit returnBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterH≥	
+Ycom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#startSlideShow()Vz
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kts s("0*á
+0s s(Ÿ
+÷
+t8 t(=
+%0java.lang.Object"Ycom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getGenre()LGenre;*W
+t8 t(=KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter›
+⁄
+tQ t(X
+%1java.lang.Object"]com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getContext()LContext;*W
+tQ t(XKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterÀ
+»
+t> t(Y
+%2java.lang.Object"Xcom.simplecity.amp_library.utils.extensions#getSongsObservable(LGenre;LContext;)LSingle;*$
+t8 t(=
+
+%0java.lang.Object*$
+tQ t(X
+
+%1java.lang.Objectc
+a
+t u(<$
+albumsObservablejava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>X
+V
+w {(S
+timerjava.lang.Object"__id*)
+
+__unknown_file (
+	<unknown>"/
+
+__unknown_file (
+implicit returnBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHı
+acom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#closeContextualToolbar()V|
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.ktì ì("0*@
+0
+ì ì( "/
+
+__unknown_file (
+implicit returnBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHÿ
+Ucom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#shuffleAll()V|
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.któ ó("0*Æ
+0
+ó ó(Î
+Ë
+
+ò ò(
+%0java.lang.Object"gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getMediaManager()LMediaManager;*Y
+
+ò ò(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"/
+
+__unknown_file (
+implicit returnBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHá
+\com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#songClicked(LSong;)V|
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.ktù ù("0*Æ
+0
+ù ù(Î
+Ë
+
+û û(
+%0java.lang.Object"gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#getMediaManager()LMediaManager;*Y
+
+û û(KI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter"/
+
+__unknown_file (
+implicit return:&
+
+ù ù(
+songjava.lang.ObjectBKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHÏ
+|com.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter#transform(LSingle;Lkotlin/jvm/functions/Function1;)V|
+pC:/Ecoles/TPsonarcl/app/src/main/java/com/simplecity/amp_library/ui/screens/genre/detail/GenreDetailPresenter.kt£ £("0*@
+0
+£ £("/
+
+__unknown_file (
+implicit return:%
+
+£ £(3
+srcjava.lang.Object:3
+
+£5 £(K%
+dstkotlin.jvm.functions.Function1BKI
+Gcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenterHŒ
+lcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$Companion#getTAG()Ljava/lang/String;
+__unknown_file ("0*Â
+0 (¨
+©
+ (
+fieldjava.lang.Object"__id*|
+ (p*nS
+Qcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$Companion"
+TAGjava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectBUS
+Qcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$CompanionH`Ó
+mcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$Companion#setTAG(Ljava/lang/String;)V
+__unknown_file ("0*›
+0 (¨
+©
+ (nS
+Qcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$Companion"
+TAGjava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectBUS
+Qcom.simplecity.amp_library.ui.screens.genre.detail.GenreDetailPresenter$CompanionH`
