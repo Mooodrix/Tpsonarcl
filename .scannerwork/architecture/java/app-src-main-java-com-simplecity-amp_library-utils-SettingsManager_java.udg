@@ -1,0 +1,3459 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791700998*java2.B®†
+L
+Gapp/src/main/java/com/simplecity/amp_library/utils/SettingsManager.java2
+	
+type3
+	
+MAIN4
+
+package6
+%
+ com.simplecity.amp_library.utils7
+5
+0com.simplecity.amp_library.utils.SettingsManager9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(15:1)-(479:2)14
+
+simple-name15
+
+SettingsManager16
+1
++Recovered#typeBindingLBaseSettingsManager;018
+
+unknown19
+
+extends20
+
+	Singleton22
+
+annotated by23
+'
+!Recovered#typeBindingLSingleton;025
+
+
+uses26
+:
+4com.simplecity.amp_library.utils.SettingsManager.TAG28
+
+field29
+
+private30
+
+(18:5)-(18:57)31
+	
+TAG32
+S
+Mcom.simplecity.amp_library.utils.SettingsManager#<init>(LSharedPreferences;)V34
+
+method35
+
+(20:5)-(23:6)36
+/
+)Recovered#typeBindingLSharedPreferences;038
+
+	has param39
+
+Inject41
+$
+Recovered#typeBindingLInject;043
+
+calls44
+
+is type45
+
+NotNull47
+%
+Recovered#typeBindingLNotNull;049
+I
+Ccom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_CHANGELOG51
+
+(26:5)-(26:64)52
+
+KEY_PREF_CHANGELOG53
+C
+=com.simplecity.amp_library.utils.SettingsManager.KEY_PREF_FAQ55
+
+(27:5)-(27:52)56
+
+KEY_PREF_FAQ57
+D
+>com.simplecity.amp_library.utils.SettingsManager.KEY_PREF_HELP59
+
+(28:5)-(28:54)60
+
+KEY_PREF_HELP61
+D
+>com.simplecity.amp_library.utils.SettingsManager.KEY_PREF_RATE63
+
+(29:5)-(29:54)64
+
+KEY_PREF_RATE65
+Q
+Kcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_RESTORE_PURCHASES67
+
+(30:5)-(30:80)68
+ 
+KEY_PREF_RESTORE_PURCHASES69
+K
+Ecom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_TAB_CHOOSER71
+
+(33:5)-(33:68)72
+
+KEY_PREF_TAB_CHOOSER73
+L
+Fcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_DEFAULT_PAGE75
+
+(34:5)-(34:70)76
+
+KEY_PREF_DEFAULT_PAGE77
+Q
+Kcom.simplecity.amp_library.utils.SettingsManager.KEY_DISPLAY_REMAINING_TIME79
+
+(35:5)-(35:85)80
+ 
+KEY_DISPLAY_REMAINING_TIME81
+J
+Dcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_THEME_BASE83
+
+(38:5)-(38:66)84
+
+KEY_PREF_THEME_BASE85
+M
+Gcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_PRIMARY_COLOR87
+
+(39:5)-(39:78)88
+
+KEY_PREF_PRIMARY_COLOR89
+L
+Fcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_ACCENT_COLOR91
+
+(40:5)-(40:76)92
+
+KEY_PREF_ACCENT_COLOR93
+G
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_NAV_BAR95
+
+(41:5)-(41:60)96
+
+KEY_PREF_NAV_BAR97
+G
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_PALETTE99
+
+(42:5)-(42:70)100
+
+KEY_PREF_PALETTE101
+Y
+Rcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_PALETTE_NOW_PLAYING_ONLY103
+
+(43:5)-(43:99)104
+(
+!KEY_PREF_PALETTE_NOW_PLAYING_ONLY105
+Q
+Jcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_DOWNLOAD_ARTWORK107
+
+(46:5)-(46:78)108
+ 
+KEY_PREF_DOWNLOAD_ARTWORK109
+O
+Hcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_DELETE_ARTWORK111
+
+(47:5)-(47:74)112
+
+KEY_PREF_DELETE_ARTWORK113
+S
+Lcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_DOWNLOAD_SCROBBLER115
+
+(50:5)-(50:96)116
+"
+KEY_PREF_DOWNLOAD_SCROBBLER117
+J
+Ccom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_BLACKLIST119
+
+(53:5)-(53:69)120
+
+KEY_PREF_BLACKLIST121
+J
+Ccom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_WHITELIST123
+
+(54:5)-(54:69)124
+
+KEY_PREF_WHITELIST125
+Q
+Jcom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_REMEMBER_SHUFFLE127
+
+(57:5)-(57:78)128
+ 
+KEY_PREF_REMEMBER_SHUFFLE129
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_PREF_UPGRADE131
+
+(60:5)-(60:60)132
+
+KEY_PREF_UPGRADE133
+K
+Dcom.simplecity.amp_library.utils.SettingsManager.hasSeenRateSnackbar135
+
+(63:5)-(63:48)136
+
+hasSeenRateSnackbar137
+S
+Lcom.simplecity.amp_library.utils.SettingsManager.KEY_SHOW_LOCKSCREEN_ARTWORK139
+
+(66:5)-(66:93)140
+"
+KEY_SHOW_LOCKSCREEN_ARTWORK141
+P
+Icom.simplecity.amp_library.utils.SettingsManager#showLockscreenArtwork()Z143
+
+(68:5)-(70:6)144
+
+showLockscreenArtwork145
+
+
+references146
+J
+Ccom.simplecity.amp_library.utils.SettingsManager.KEY_KEEP_SCREEN_ON148
+
+(72:5)-(72:71)149
+
+KEY_KEEP_SCREEN_ON150
+G
+@com.simplecity.amp_library.utils.SettingsManager#keepScreenOn()Z152
+
+(74:5)-(76:6)153
+
+keepScreenOn154
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#displayRemainingTime()Z156
+
+(78:5)-(80:6)157
+
+displayRemainingTime158
+N
+Gcom.simplecity.amp_library.utils.SettingsManager.KEY_ALBUM_DISPLAY_TYPE160
+
+(82:5)-(82:83)161
+
+KEY_ALBUM_DISPLAY_TYPE162
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#setAlbumDisplayType(I)V164
+
+(84:5)-(86:6)165
+
+setAlbumDisplayType166
+W
+Pcom.simplecity.amp_library.utils.SettingsManager#getAlbumDisplayType(LContext;)I168
+
+(88:5)-(91:6)169
+
+getAlbumDisplayType170
+&
+Recovered#typeBindingLContext;0172
+6
+/com.simplecity.amp_library.ui.adapters.ViewType174
+D
+=com.simplecity.amp_library.ui.adapters.ViewType.ALBUM_PALETTE176
+A
+:com.simplecity.amp_library.ui.adapters.ViewType.ALBUM_LIST178
+O
+Hcom.simplecity.amp_library.utils.SettingsManager.KEY_ARTIST_DISPLAY_TYPE180
+
+(93:5)-(93:85)181
+
+KEY_ARTIST_DISPLAY_TYPE182
+P
+Icom.simplecity.amp_library.utils.SettingsManager#setArtistDisplayType(I)V184
+
+(95:5)-(97:6)185
+
+setArtistDisplayType186
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#getArtistDisplayType()I188
+
+(99:5)-(102:6)189
+
+getArtistDisplayType190
+E
+>com.simplecity.amp_library.ui.adapters.ViewType.ARTIST_PALETTE192
+O
+Hcom.simplecity.amp_library.utils.SettingsManager.KEY_ARTIST_COLUMN_COUNT194
+
+(104:5)-(104:81)195
+
+KEY_ARTIST_COLUMN_COUNT196
+T
+Mcom.simplecity.amp_library.utils.SettingsManager.KEY_ARTIST_COLUMN_COUNT_LAND198
+
+(105:5)-(105:91)199
+#
+KEY_ARTIST_COLUMN_COUNT_LAND200
+V
+Ocom.simplecity.amp_library.utils.SettingsManager.KEY_ARTIST_COLUMN_COUNT_TABLET202
+
+(106:5)-(106:95)203
+%
+KEY_ARTIST_COLUMN_COUNT_TABLET204
+[
+Tcom.simplecity.amp_library.utils.SettingsManager.KEY_ARTIST_COLUMN_COUNT_TABLET_LAND206
+
+(107:5)-(107:105)207
+*
+#KEY_ARTIST_COLUMN_COUNT_TABLET_LAND208
+l
+ecom.simplecity.amp_library.utils.SettingsManager#getArtistColumnCountKey(LContext;)Ljava/lang/String;210
+
+(109:5)-(119:6)211
+
+getArtistColumnCountKey212
+Y
+Rcom.simplecity.amp_library.utils.SettingsManager#setArtistColumnCount(LContext;I)V214
+
+(121:5)-(123:6)215
+
+setArtistColumnCount216
+X
+Qcom.simplecity.amp_library.utils.SettingsManager#getArtistColumnCount(LContext;)I218
+
+(125:5)-(133:6)219
+
+getArtistColumnCount220
+B
+;com.simplecity.amp_library.ui.adapters.ViewType.ARTIST_LIST222
+N
+Gcom.simplecity.amp_library.utils.SettingsManager.KEY_ALBUM_COLUMN_COUNT224
+
+(135:5)-(135:79)225
+
+KEY_ALBUM_COLUMN_COUNT226
+S
+Lcom.simplecity.amp_library.utils.SettingsManager.KEY_ALBUM_COLUMN_COUNT_LAND228
+
+(136:5)-(136:89)229
+"
+KEY_ALBUM_COLUMN_COUNT_LAND230
+U
+Ncom.simplecity.amp_library.utils.SettingsManager.KEY_ALBUM_COLUMN_COUNT_TABLET232
+
+(137:5)-(137:93)233
+$
+KEY_ALBUM_COLUMN_COUNT_TABLET234
+Z
+Scom.simplecity.amp_library.utils.SettingsManager.KEY_ALBUM_COLUMN_COUNT_TABLET_LAND236
+
+(138:5)-(138:103)237
+)
+"KEY_ALBUM_COLUMN_COUNT_TABLET_LAND238
+k
+dcom.simplecity.amp_library.utils.SettingsManager#getAlbumColumnCountKey(LContext;)Ljava/lang/String;240
+
+(140:5)-(150:6)241
+
+getAlbumColumnCountKey242
+X
+Qcom.simplecity.amp_library.utils.SettingsManager#setAlbumColumnCount(LContext;I)V244
+
+(152:5)-(154:6)245
+
+setAlbumColumnCount246
+W
+Pcom.simplecity.amp_library.utils.SettingsManager#getAlbumColumnCount(LContext;)I248
+
+(156:5)-(163:6)249
+
+getAlbumColumnCount250
+N
+Gcom.simplecity.amp_library.utils.SettingsManager#getEqualizerEnabled()Z252
+
+(165:5)-(167:6)253
+
+getEqualizerEnabled254
+I
+Bcom.simplecity.amp_library.utils.SettingsManager.DOCUMENT_TREE_URI256
+
+(169:5)-(169:73)257
+
+DOCUMENT_TREE_URI258
+_
+Xcom.simplecity.amp_library.utils.SettingsManager#setDocumentTreeUri(Ljava/lang/String;)V260
+
+(171:5)-(173:6)261
+
+setDocumentTreeUri262
+^
+Wcom.simplecity.amp_library.utils.SettingsManager#getDocumentTreeUri()Ljava/lang/String;264
+
+(175:5)-(178:6)265
+
+getDocumentTreeUri266
+
+Nullable268
+'
+ Recovered#typeBindingLNullable;0270
+V
+Ocom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_INITIAL_DIR272
+
+(180:5)-(180:95)273
+%
+KEY_FOLDER_BROWSER_INITIAL_DIR274
+g
+`com.simplecity.amp_library.utils.SettingsManager#setFolderBrowserInitialDir(Ljava/lang/String;)V276
+
+(182:5)-(184:6)277
+!
+setFolderBrowserInitialDir278
+f
+_com.simplecity.amp_library.utils.SettingsManager#getFolderBrowserInitialDir()Ljava/lang/String;280
+
+(186:5)-(188:6)281
+!
+getFolderBrowserInitialDir282
+[
+Tcom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_FILES_SORT_ORDER284
+
+(190:5)-(190:105)285
+*
+#KEY_FOLDER_BROWSER_FILES_SORT_ORDER286
+k
+dcom.simplecity.amp_library.utils.SettingsManager#setFolderBrowserFilesSortOrder(Ljava/lang/String;)V288
+
+(192:5)-(194:6)289
+%
+setFolderBrowserFilesSortOrder290
+j
+ccom.simplecity.amp_library.utils.SettingsManager#getFolderBrowserFilesSortOrder()Ljava/lang/String;292
+
+(196:5)-(198:6)293
+%
+getFolderBrowserFilesSortOrder294
+Z
+Scom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_FILES_ASCENDING296
+
+(200:5)-(200:103)297
+)
+"KEY_FOLDER_BROWSER_FILES_ASCENDING298
+Z
+Scom.simplecity.amp_library.utils.SettingsManager#setFolderBrowserFilesAscending(Z)V300
+
+(202:5)-(204:6)301
+%
+setFolderBrowserFilesAscending302
+Y
+Rcom.simplecity.amp_library.utils.SettingsManager#getFolderBrowserFilesAscending()Z304
+
+(206:5)-(208:6)305
+%
+getFolderBrowserFilesAscending306
+]
+Vcom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_FOLDERS_SORT_ORDER308
+
+(210:5)-(210:109)309
+,
+%KEY_FOLDER_BROWSER_FOLDERS_SORT_ORDER310
+m
+fcom.simplecity.amp_library.utils.SettingsManager#setFolderBrowserFoldersSortOrder(Ljava/lang/String;)V312
+
+(212:5)-(214:6)313
+'
+ setFolderBrowserFoldersSortOrder314
+l
+ecom.simplecity.amp_library.utils.SettingsManager#getFolderBrowserFoldersSortOrder()Ljava/lang/String;316
+
+(216:5)-(218:6)317
+'
+ getFolderBrowserFoldersSortOrder318
+\
+Ucom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_FOLDERS_ASCENDING320
+
+(220:5)-(220:107)321
++
+$KEY_FOLDER_BROWSER_FOLDERS_ASCENDING322
+\
+Ucom.simplecity.amp_library.utils.SettingsManager#setFolderBrowserFoldersAscending(Z)V324
+
+(222:5)-(224:6)325
+'
+ setFolderBrowserFoldersAscending326
+[
+Tcom.simplecity.amp_library.utils.SettingsManager#getFolderBrowserFoldersAscending()Z328
+
+(226:5)-(228:6)329
+'
+ getFolderBrowserFoldersAscending330
+Y
+Rcom.simplecity.amp_library.utils.SettingsManager.KEY_FOLDER_BROWSER_SHOW_FILENAMES332
+
+(230:5)-(230:102)333
+(
+!KEY_FOLDER_BROWSER_SHOW_FILENAMES334
+Y
+Rcom.simplecity.amp_library.utils.SettingsManager#setFolderBrowserShowFileNames(Z)V336
+
+(232:5)-(234:6)337
+$
+setFolderBrowserShowFileNames338
+X
+Qcom.simplecity.amp_library.utils.SettingsManager#getFolderBrowserShowFileNames()Z340
+
+(236:5)-(238:6)341
+$
+getFolderBrowserShowFileNames342
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_LAUNCH_COUNT344
+
+(240:5)-(240:67)345
+
+KEY_LAUNCH_COUNT346
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#incrementLaunchCount()V348
+
+(242:5)-(244:6)349
+
+incrementLaunchCount350
+I
+Bcom.simplecity.amp_library.utils.SettingsManager#getLaunchCount()I352
+
+(246:5)-(248:6)353
+
+getLaunchCount354
+L
+Ecom.simplecity.amp_library.utils.SettingsManager.KEY_NAG_MESSAGE_READ356
+
+(250:5)-(250:75)357
+
+KEY_NAG_MESSAGE_READ358
+L
+Ecom.simplecity.amp_library.utils.SettingsManager#setNagMessageRead()V360
+
+(252:5)-(254:6)361
+
+setNagMessageRead362
+L
+Ecom.simplecity.amp_library.utils.SettingsManager#getNagMessageRead()Z364
+
+(256:5)-(258:6)365
+
+getNagMessageRead366
+E
+>com.simplecity.amp_library.utils.SettingsManager.KEY_HAS_RATED368
+
+(260:5)-(260:61)369
+
+KEY_HAS_RATED370
+F
+?com.simplecity.amp_library.utils.SettingsManager#setHasRated()V372
+
+(262:5)-(264:6)373
+
+setHasRated374
+F
+?com.simplecity.amp_library.utils.SettingsManager#getHasRated()Z376
+
+(266:5)-(268:6)377
+
+getHasRated378
+V
+Ocom.simplecity.amp_library.utils.SettingsManager.KEY_BLUETOOTH_PAUSE_DISCONNECT380
+
+(270:5)-(270:94)381
+%
+KEY_BLUETOOTH_PAUSE_DISCONNECT382
+T
+Mcom.simplecity.amp_library.utils.SettingsManager.KEY_BLUETOOTH_RESUME_CONNECT384
+
+(271:5)-(271:89)385
+#
+KEY_BLUETOOTH_RESUME_CONNECT386
+V
+Ocom.simplecity.amp_library.utils.SettingsManager#getBluetoothPauseDisconnect()Z388
+
+(273:5)-(275:6)389
+"
+getBluetoothPauseDisconnect390
+T
+Mcom.simplecity.amp_library.utils.SettingsManager#getBluetoothResumeConnect()Z392
+
+(277:5)-(279:6)393
+ 
+getBluetoothResumeConnect394
+H
+Acom.simplecity.amp_library.utils.SettingsManager#getUsePalette()Z396
+
+(283:5)-(285:6)397
+
+getUsePalette398
+V
+Ocom.simplecity.amp_library.utils.SettingsManager#getUsePaletteNowPlayingOnly()Z400
+
+(287:5)-(289:6)401
+"
+getUsePaletteNowPlayingOnly402
+H
+Acom.simplecity.amp_library.utils.SettingsManager#getTintNavBar()Z404
+
+(291:5)-(293:6)405
+
+getTintNavBar406
+M
+Fcom.simplecity.amp_library.utils.SettingsManager#storePrimaryColor(I)V408
+
+(295:5)-(297:6)409
+
+storePrimaryColor410
+J
+Ccom.simplecity.amp_library.utils.SettingsManager#getPrimaryColor()I412
+
+(299:5)-(301:6)413
+
+getPrimaryColor414
+L
+Ecom.simplecity.amp_library.utils.SettingsManager#storeAccentColor(I)V416
+
+(303:5)-(305:6)417
+
+storeAccentColor418
+I
+Bcom.simplecity.amp_library.utils.SettingsManager#getAccentColor()I420
+
+(307:5)-(309:6)421
+
+getAccentColor422
+R
+Kcom.simplecity.amp_library.utils.SettingsManager.KEY_DOWNLOAD_AUTOMATICALLY424
+
+(313:5)-(313:91)425
+!
+KEY_DOWNLOAD_AUTOMATICALLY426
+R
+Kcom.simplecity.amp_library.utils.SettingsManager.KEY_USE_GMAIL_PLACEHOLDERS428
+
+(314:5)-(314:82)429
+!
+KEY_USE_GMAIL_PLACEHOLDERS430
+I
+Bcom.simplecity.amp_library.utils.SettingsManager.KEY_QUEUE_ARTWORK432
+
+(315:5)-(315:74)433
+
+KEY_QUEUE_ARTWORK434
+N
+Gcom.simplecity.amp_library.utils.SettingsManager.KEY_QUEUE_SWIPE_LOCKED436
+
+(316:5)-(316:76)437
+
+KEY_QUEUE_SWIPE_LOCKED438
+M
+Fcom.simplecity.amp_library.utils.SettingsManager.KEY_SONG_LIST_ARTWORK440
+
+(317:5)-(317:82)441
+
+KEY_SONG_LIST_ARTWORK442
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_CROP_ARTWORK444
+
+(318:5)-(318:72)445
+
+KEY_CROP_ARTWORK446
+Q
+Jcom.simplecity.amp_library.utils.SettingsManager.KEY_IGNORE_MEDIASTORE_ART448
+
+(319:5)-(319:93)449
+ 
+KEY_IGNORE_MEDIASTORE_ART450
+S
+Lcom.simplecity.amp_library.utils.SettingsManager.KEY_IGNORE_EMBEDDED_ARTWORK452
+
+(320:5)-(320:93)453
+"
+KEY_IGNORE_EMBEDDED_ARTWORK454
+Q
+Jcom.simplecity.amp_library.utils.SettingsManager.KEY_IGNORE_FOLDER_ARTWORK456
+
+(321:5)-(321:89)457
+ 
+KEY_IGNORE_FOLDER_ARTWORK458
+S
+Lcom.simplecity.amp_library.utils.SettingsManager.KEY_PREFER_EMBEDDED_ARTWORK460
+
+(322:5)-(322:85)461
+"
+KEY_PREFER_EMBEDDED_ARTWORK462
+Z
+Scom.simplecity.amp_library.utils.SettingsManager#canDownloadArtworkAutomatically()Z464
+
+(324:5)-(326:6)465
+&
+canDownloadArtworkAutomatically466
+P
+Icom.simplecity.amp_library.utils.SettingsManager#preferEmbeddedArtwork()Z468
+
+(328:5)-(330:6)469
+
+preferEmbeddedArtwork470
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#useGmailPlaceholders()Z472
+
+(332:5)-(334:6)473
+
+useGmailPlaceholders474
+M
+Fcom.simplecity.amp_library.utils.SettingsManager#showArtworkInQueue()Z476
+
+(336:5)-(338:6)477
+
+showArtworkInQueue478
+K
+Dcom.simplecity.amp_library.utils.SettingsManager#queueSwipeLocked()Z480
+
+(340:5)-(342:6)481
+
+queueSwipeLocked482
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#setQueueSwipeLocked(Z)V484
+
+(344:5)-(346:6)485
+
+setQueueSwipeLocked486
+F
+?com.simplecity.amp_library.utils.SettingsManager#cropArtwork()Z488
+
+(348:5)-(350:6)489
+
+cropArtwork490
+R
+Kcom.simplecity.amp_library.utils.SettingsManager#ignoreMediaStoreArtwork()Z492
+
+(352:5)-(354:6)493
+
+ignoreMediaStoreArtwork494
+N
+Gcom.simplecity.amp_library.utils.SettingsManager#ignoreFolderArtwork()Z496
+
+(356:5)-(358:6)497
+
+ignoreFolderArtwork498
+P
+Icom.simplecity.amp_library.utils.SettingsManager#ignoreEmbeddedArtwork()Z500
+
+(360:5)-(362:6)501
+
+ignoreEmbeddedArtwork502
+V
+Ocom.simplecity.amp_library.utils.SettingsManager.KEY_PLAYLIST_IGNORE_DUPLICATES504
+
+(364:5)-(364:91)505
+%
+KEY_PLAYLIST_IGNORE_DUPLICATES506
+K
+Dcom.simplecity.amp_library.utils.SettingsManager#ignoreDuplicates()Z508
+
+(366:5)-(368:6)509
+
+ignoreDuplicates510
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#setIgnoreDuplicates(Z)V512
+
+(370:5)-(372:6)513
+
+setIgnoreDuplicates514
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_SEARCH_FUZZY516
+
+(376:5)-(376:67)517
+
+KEY_SEARCH_FUZZY518
+J
+Ccom.simplecity.amp_library.utils.SettingsManager#setSearchFuzzy(Z)V520
+
+(378:5)-(380:6)521
+
+setSearchFuzzy522
+I
+Bcom.simplecity.amp_library.utils.SettingsManager#getSearchFuzzy()Z524
+
+(382:5)-(384:6)525
+
+getSearchFuzzy526
+J
+Ccom.simplecity.amp_library.utils.SettingsManager.KEY_SEARCH_ARTISTS528
+
+(386:5)-(386:71)529
+
+KEY_SEARCH_ARTISTS530
+L
+Ecom.simplecity.amp_library.utils.SettingsManager#setSearchArtists(Z)V532
+
+(388:5)-(390:6)533
+
+setSearchArtists534
+K
+Dcom.simplecity.amp_library.utils.SettingsManager#getSearchArtists()Z536
+
+(392:5)-(394:6)537
+
+getSearchArtists538
+I
+Bcom.simplecity.amp_library.utils.SettingsManager.KEY_SEARCH_ALBUMS540
+
+(396:5)-(396:69)541
+
+KEY_SEARCH_ALBUMS542
+K
+Dcom.simplecity.amp_library.utils.SettingsManager#setSearchAlbums(Z)V544
+
+(398:5)-(400:6)545
+
+setSearchAlbums546
+J
+Ccom.simplecity.amp_library.utils.SettingsManager#getSearchAlbums()Z548
+
+(402:5)-(404:6)549
+
+getSearchAlbums550
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_VERSION_CODE552
+
+(408:5)-(408:67)553
+
+KEY_VERSION_CODE554
+I
+Bcom.simplecity.amp_library.utils.SettingsManager#setVersionCode()V556
+
+(410:5)-(412:6)557
+
+setVersionCode558
+O
+Hcom.simplecity.amp_library.utils.SettingsManager#getStoredVersionCode()I560
+
+(414:5)-(416:6)561
+
+getStoredVersionCode562
+T
+Mcom.simplecity.amp_library.utils.SettingsManager.KEY_CHANGELOG_SHOW_ON_LAUNCH564
+
+(418:5)-(418:81)565
+#
+KEY_CHANGELOG_SHOW_ON_LAUNCH566
+T
+Mcom.simplecity.amp_library.utils.SettingsManager#setShowChangelogOnLaunch(Z)V568
+
+(420:5)-(422:6)569
+
+setShowChangelogOnLaunch570
+S
+Lcom.simplecity.amp_library.utils.SettingsManager#getShowChangelogOnLaunch()Z572
+
+(424:5)-(426:6)573
+
+getShowChangelogOnLaunch574
+M
+Fcom.simplecity.amp_library.utils.SettingsManager#getRememberShuffle()Z576
+
+(430:5)-(432:6)577
+
+getRememberShuffle578
+N
+Gcom.simplecity.amp_library.utils.SettingsManager#setRememberShuffle(Z)V580
+
+(434:5)-(436:6)581
+
+setRememberShuffle582
+H
+Acom.simplecity.amp_library.utils.SettingsManager.KEY_DEFAULT_PAGE584
+
+(440:5)-(440:67)585
+
+KEY_DEFAULT_PAGE586
+M
+Fcom.simplecity.amp_library.utils.SettingsManager#getDefaultPageType()I588
+
+(442:5)-(445:6)589
+
+getDefaultPageType590
+
+CategoryItem.Type592
++
+$Recovered#typeBindingLCategoryItem;0594
+N
+Gcom.simplecity.amp_library.utils.SettingsManager#setDefaultPageType(I)V596
+
+(447:5)-(449:6)597
+
+setDefaultPageType598
+D
+=com.simplecity.amp_library.utils.SettingsManager.KEY_UPGRADED600
+
+(452:5)-(452:66)601
+
+KEY_UPGRADED602
+N
+Gcom.simplecity.amp_library.utils.SettingsManager#getIsLegacyUpgraded()Z604
+
+(454:5)-(456:6)605
+
+getIsLegacyUpgraded606
+E
+>com.simplecity.amp_library.utils.SettingsManager.KEY_NUM_WEEKS608
+
+(460:5)-(460:60)609
+
+KEY_NUM_WEEKS610
+F
+?com.simplecity.amp_library.utils.SettingsManager#getNumWeeks()I612
+
+(462:5)-(464:6)613
+
+getNumWeeks614
+G
+@com.simplecity.amp_library.utils.SettingsManager#setNumWeeks(I)V616
+
+(466:5)-(468:6)617
+
+setNumWeeks618
+P
+Icom.simplecity.amp_library.utils.SettingsManager#showArtworkInSongList()Z620
+
+(472:5)-(474:6)621
+
+showArtworkInSongList622
+T
+Mcom.simplecity.amp_library.utils.SettingsManager#setShowArtworkInSongList(Z)V624
+
+(476:5)-(478:6)625
+
+setShowArtworkInSongList626J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jêa
+T
+427M
+42742829 *
+1∫! ∫(;28:5B&
+
+
+11
+30
+
+13
+429
+
+15
+430
+T
+595M
+59559635 *
+1ø ø(#28:5B&
+
+
+11
+12
+
+13
+597
+
+15
+598
+M
+74G
+747529 *
+1" "(/28:5B$
+
+
+11
+12
+
+
+13
+76
+
+
+15
+77
+T
+399M
+39940035 *
+1ü ü(/28:5B&
+
+
+11
+12
+
+13
+401
+
+15
+402
+T
+423M
+42342429 *
+1π! π(;28:5B&
+
+
+11
+30
+
+13
+425
+
+15
+426
+M
+62G
+626329 *
+1 ('28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+R
+167K
+16716835 *
+1Y Y(#28:5B&
+
+
+11
+12
+
+13
+169
+
+15
+170
+T
+359M
+35936035 *
+1¸ ¸("28:5B&
+
+
+11
+12
+
+13
+361
+
+15
+362
+T
+487M
+48748835 *
+1‹ ‹(28:5B&
+
+
+11
+12
+
+13
+489
+
+15
+490
+O
+98I
+989929 *
+1* *(*28:5B&
+
+
+11
+12
+
+13
+100
+
+15
+101
+M
+90G
+909129 *
+1( ((/28:5B$
+
+
+11
+12
+
+
+13
+92
+
+
+15
+93
+T
+471M
+47147235 *
+1Ã Ã((28:5B&
+
+
+11
+12
+
+13
+473
+
+15
+474
+R
+134K
+13413529 *
+1? ?('28:5B&
+
+
+11
+12
+
+13
+136
+
+15
+137
+
+221
+22122219
+T
+619M
+61962035 *
+1ÿ ÿ()28:5B&
+
+
+11
+12
+
+13
+621
+
+15
+622
+
+37
+373819
+T
+439M
+43944029 *
+1Ω! Ω(628:5B&
+
+
+11
+30
+
+13
+441
+
+15
+442
+T
+499M
+49950035 *
+1Ë Ë()28:5B&
+
+
+11
+12
+
+13
+501
+
+15
+502
+T
+511M
+51151235 *
+1Ú Ú($28:5B&
+
+
+11
+12
+
+13
+513
+
+15
+514
+T
+551M
+55155229 *
+1ò! ò(128:5B&
+
+
+11
+30
+
+13
+553
+
+15
+554
+
+42
+424319
+T
+271M
+27127229 *
+1¥! ¥(?28:5B&
+
+
+11
+30
+
+13
+273
+
+15
+274
+T
+571M
+57157235 *
+1® ®(,28:5B&
+
+
+11
+12
+
+13
+573
+
+15
+574
+T
+411M
+41141235 *
+1´ ´(28:5B&
+
+
+11
+12
+
+13
+413
+
+15
+414
+T
+431M
+43143229 *
+1ª! ª(228:5B&
+
+
+11
+30
+
+13
+433
+
+15
+434
+T
+531M
+53153235 *
+1Ñ Ñ(!28:5B&
+
+
+11
+12
+
+13
+533
+
+15
+534
+T
+319M
+31932029 *
+1‹! ‹(E28:5B&
+
+
+11
+30
+
+13
+321
+
+15
+322
+T
+415M
+41541635 *
+1Ø Ø(!28:5B&
+
+
+11
+12
+
+13
+417
+
+15
+418
+
+593
+59359419
+T
+379M
+37938029 *
+1é! é(?28:5B&
+
+
+11
+30
+
+13
+381
+
+15
+382
+
+177
+17717819
+T
+507M
+50750835 *
+1Ó Ó($28:5B&
+
+
+11
+12
+
+13
+509
+
+15
+510
+R
+205K
+20520629 *
+1k! k(D28:5B&
+
+
+11
+30
+
+13
+207
+
+15
+208
+T
+579M
+57958035 *
+1≤ ≤(#28:5B&
+
+
+11
+12
+
+13
+581
+
+15
+582
+R
+118K
+11811929 *
+15 5(,28:5B&
+
+
+11
+12
+
+13
+120
+
+15
+121
+R
+102K
+10210329 *
+1+ +(;28:5B&
+
+
+11
+12
+
+13
+104
+
+15
+105
+R
+159K
+15916029 *
+1R! R(728:5B&
+
+
+11
+30
+
+13
+161
+
+15
+162
+
+171
+17117219
+R
+187K
+18718835 *
+1d d($28:5B&
+
+
+11
+12
+
+13
+189
+
+15
+190
+T
+503M
+50350429 *
+1Ï! Ï(?28:5B&
+
+
+11
+30
+
+13
+505
+
+15
+506
+T
+447M
+44744829 *
+1ø  ø(928:5B&
+
+
+11
+12
+
+13
+449
+
+15
+450
+M
+27G
+272829 *
+1! ($28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+T
+363M
+36336435 *
+1Ä Ä(%28:5B&
+
+
+11
+12
+
+13
+365
+
+15
+366
+T
+327M
+32732835 *
+1‚ ‚(428:5B&
+
+
+11
+12
+
+13
+329
+
+15
+330
+T
+351M
+35135235 *
+1ˆ ˆ(28:5B&
+
+
+11
+12
+
+13
+353
+
+15
+354
+
+173
+17317419
+T
+375M
+37537635 *
+1ä ä(28:5B&
+
+
+11
+12
+
+13
+377
+
+15
+378
+M
+86G
+868729 *
+1' '(028:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+89
+T
+543M
+54354435 *
+1é é( 28:5B&
+
+
+11
+12
+
+13
+545
+
+15
+546
+T
+615M
+61561635 *
+1“ “(28:5B&
+
+
+11
+12
+
+13
+617
+
+15
+618
+T
+291M
+29129235 *
+1ƒ ƒ(128:5B&
+
+
+11
+12
+
+13
+293
+
+15
+294
+T
+559M
+55956035 *
+1û û($28:5B&
+
+
+11
+12
+
+13
+561
+
+15
+562
+T
+263M
+26326435 *
+1∞ ∞(%28:5B&
+
+
+11
+12
+
+13
+265
+
+15
+266
+R
+163K
+16316435 *
+1T T($28:5B&
+
+
+11
+12
+
+13
+165
+
+15
+166
+T
+403M
+40340435 *
+1£ £(!28:5B&
+
+
+11
+12
+
+13
+405
+
+15
+406
+R
+126K
+12612729 *
+19 9(328:5B&
+
+
+11
+12
+
+13
+128
+
+15
+129
+T
+275M
+27527635 *
+1∂ ∂(+28:5B&
+
+
+11
+12
+
+13
+277
+
+15
+278
+T
+495M
+49549635 *
+1‰ ‰('28:5B&
+
+
+11
+12
+
+13
+497
+
+15
+498
+T
+347M
+34734835 *
+1Ú Ú(%28:5B&
+
+
+11
+12
+
+13
+349
+
+15
+350
+T
+535M
+53553635 *
+1à à($28:5B&
+
+
+11
+12
+
+13
+537
+
+15
+538
+
+40
+404119
+T
+247M
+24724835 *
+1ú ú(#28:5B&
+
+
+11
+12
+
+13
+249
+
+15
+250
+T
+491M
+49149235 *
+1‡ ‡(+28:5B&
+
+
+11
+12
+
+13
+493
+
+15
+494
+T
+555M
+55555635 *
+1ö ö(28:5B&
+
+
+11
+12
+
+13
+557
+
+15
+558
+M
+66G
+666729 *
+1 (428:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+69
+T
+527M
+52752829 *
+1Ç! Ç(328:5B&
+
+
+11
+30
+
+13
+529
+
+15
+530
+T
+295M
+29529629 *
+1»! »(C28:5B&
+
+
+11
+30
+
+13
+297
+
+15
+298
+T
+303M
+30330435 *
+1Œ Œ(228:5B&
+
+
+11
+12
+
+13
+305
+
+15
+306
+T
+367M
+36736829 *
+1Ñ! Ñ(.28:5B&
+
+
+11
+30
+
+13
+369
+
+15
+370
+R
+110K
+11011129 *
+1/ /(128:5B&
+
+
+11
+12
+
+13
+112
+
+15
+113
+R
+130K
+13013129 *
+1< <(*28:5B&
+
+
+11
+12
+
+13
+132
+
+15
+133
+T
+475M
+47547635 *
+1– –(&28:5B&
+
+
+11
+12
+
+13
+477
+
+15
+478
+T
+443M
+44344429 *
+1æ! æ(128:5B&
+
+
+11
+30
+
+13
+445
+
+15
+446
+T
+287M
+28728835 *
+1¿ ¿(/28:5B&
+
+
+11
+12
+
+13
+289
+
+15
+290
+R
+155K
+15515635 *
+1N N((28:5B&
+
+
+11
+12
+
+13
+157
+
+15
+158
+T
+355M
+35535629 *
+1˙! ˙(528:5B&
+
+
+11
+30
+
+13
+357
+
+15
+358
+T
+599M
+59960029 *
+1ƒ! ƒ(-28:5B&
+
+
+11
+30
+
+13
+601
+
+15
+602
+M
+58G
+585929 *
+1 ('28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+61
+R
+138K
+13813929 *
+1B  B(;28:5B&
+
+
+11
+12
+
+13
+140
+
+15
+141
+M
+50G
+505129 *
+1 (,28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+T
+259M
+25926035 *
+1´ ´(#28:5B&
+
+
+11
+12
+
+13
+261
+
+15
+262
+M
+33G
+333435 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+16
+T
+419M
+41942035 *
+1≥ ≥(28:5B&
+
+
+11
+12
+
+13
+421
+
+15
+422
+T
+343M
+34334429 *
+1! (128:5B&
+
+
+11
+30
+
+13
+345
+
+15
+346
+T
+395M
+39539635 *
+1õ õ(!28:5B&
+
+
+11
+12
+
+13
+397
+
+15
+398
+R
+106K
+10610729 *
+1. .(328:5B&
+
+
+11
+12
+
+13
+108
+
+15
+109
+T
+255M
+25525629 *
+1©! ©(228:5B&
+
+
+11
+30
+
+13
+257
+
+15
+258
+T
+611M
+61161235 *
+1Œ Œ(28:5B&
+
+
+11
+12
+
+13
+613
+
+15
+614
+
+191
+19119219
+T
+483M
+48348435 *
+1ÿ ÿ($28:5B&
+
+
+11
+12
+
+13
+485
+
+15
+486
+M
+78G
+787929 *
+1# #(428:5B$
+
+
+11
+12
+
+
+13
+80
+
+
+15
+81
+T
+407M
+40740835 *
+1ß ß("28:5B&
+
+
+11
+12
+
+13
+409
+
+15
+410
+M
+82G
+828329 *
+1& &(-28:5B$
+
+
+11
+12
+
+
+13
+84
+
+
+15
+85
+
+48
+484919
+R
+217K
+21721835 *
+1} }($28:5B&
+
+
+11
+12
+
+13
+219
+
+15
+220
+T
+315M
+31531635 *
+1ÿ ÿ(328:5B&
+
+
+11
+12
+
+13
+317
+
+15
+318
+T
+523M
+52352435 *
+1˛ ˛("28:5B&
+
+
+11
+12
+
+13
+525
+
+15
+526
+R
+193K
+19319429 *
+1h! h(828:5B&
+
+
+11
+30
+
+13
+195
+
+15
+196
+T
+519M
+51952035 *
+1˙ ˙(28:5B&
+
+
+11
+12
+
+13
+521
+
+15
+522
+T
+239M
+23924035 *
+1å å(*28:5B&
+
+
+11
+30
+
+13
+241
+
+15
+242
+T
+323M
+32332435 *
+1ﬁ ﬁ(128:5B&
+
+
+11
+12
+
+13
+325
+
+15
+326
+R
+179K
+17918029 *
+1]! ](828:5B&
+
+
+11
+30
+
+13
+181
+
+15
+182
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+T
+539M
+53954029 *
+1å! å(228:5B&
+
+
+11
+30
+
+13
+541
+
+15
+542
+M
+70G
+707129 *
+1! !(.28:5B$
+
+
+11
+12
+
+
+13
+72
+
+
+15
+73
+T
+387M
+38738835 *
+1ë ë(/28:5B&
+
+
+11
+12
+
+13
+389
+
+15
+390
+T
+479M
+47948035 *
+1‘ ‘($28:5B&
+
+
+11
+12
+
+13
+481
+
+15
+482
+
+21
+212219
+T
+231M
+23123229 *
+1â! â(>28:5B&
+
+
+11
+30
+
+13
+233
+
+15
+234
+R
+151K
+15115235 *
+1J J( 28:5B&
+
+
+11
+12
+
+13
+153
+
+15
+154
+T
+451M
+45145229 *
+1¿  ¿(;28:5B&
+
+
+11
+12
+
+13
+453
+
+15
+454
+T
+563M
+56356429 *
+1¢! ¢(=28:5B&
+
+
+11
+30
+
+13
+565
+
+15
+566
+M
+94G
+949529 *
+1) )(*28:5B$
+
+
+11
+12
+
+
+13
+96
+
+
+15
+97
+
+267
+26726819
+T
+567M
+56756835 *
+1§ §()28:5B&
+
+
+11
+12
+
+13
+569
+
+15
+570
+T
+603M
+60360435 *
+1∆ ∆('28:5B&
+
+
+11
+12
+
+13
+605
+
+15
+606
+R
+209K
+20921035 *
+1m m(+28:5B&
+
+
+11
+30
+
+13
+211
+
+15
+212
+T
+515M
+51551629 *
+1¯! ¯(128:5B&
+
+
+11
+30
+
+13
+517
+
+15
+518
+T
+383M
+38338429 *
+1è! è(=28:5B&
+
+
+11
+30
+
+13
+385
+
+15
+386
+T
+251M
+25125235 *
+1• •('28:5B&
+
+
+11
+12
+
+13
+253
+
+15
+254
+T
+311M
+31131235 *
+1‘ ‘(128:5B&
+
+
+11
+12
+
+13
+313
+
+15
+314
+T
+607M
+60760829 *
+1Ã! Ã(.28:5B&
+
+
+11
+30
+
+13
+609
+
+15
+610
+
+46
+464719
+
+175
+17517619
+T
+307M
+30730829 *
+1“! “(F28:5B&
+
+
+11
+30
+
+13
+309
+
+15
+310
+T
+335M
+33533635 *
+1Ë Ë(.28:5B&
+
+
+11
+12
+
+13
+337
+
+15
+338
+R
+201K
+20120229 *
+1j! j(?28:5B&
+
+
+11
+30
+
+13
+203
+
+15
+204
+
+591
+59159219
+R
+147K
+14714829 *
+1H! H(328:5B&
+
+
+11
+30
+
+13
+149
+
+15
+150
+
+269
+26927019
+T
+455M
+45545629 *
+1¡  ¡(928:5B&
+
+
+11
+12
+
+13
+457
+
+15
+458
+T
+331M
+33133229 *
+1Ê! Ê(B28:5B&
+
+
+11
+30
+
+13
+333
+
+15
+334
+
+17
+171819
+R
+122K
+12212329 *
+16 6(,28:5B&
+
+
+11
+12
+
+13
+124
+
+15
+125
+T
+463M
+46346435 *
+1ƒ ƒ(328:5B&
+
+
+11
+12
+
+13
+465
+
+15
+466
+T
+623M
+62362435 *
+1‹ ‹()28:5B&
+
+
+11
+12
+
+13
+625
+
+15
+626
+T
+339M
+33934035 *
+1Ï Ï(128:5B&
+
+
+11
+12
+
+13
+341
+
+15
+342
+T
+371M
+37137235 *
+1Ü Ü(28:5B&
+
+
+11
+12
+
+13
+373
+
+15
+374
+T
+299M
+29930035 *
+1   (/28:5B&
+
+
+11
+12
+
+13
+301
+
+15
+302
+T
+583M
+58358429 *
+1∏! ∏(128:5B&
+
+
+11
+30
+
+13
+585
+
+15
+586
+T
+283M
+28328429 *
+1æ! æ(D28:5B&
+
+
+11
+30
+
+13
+285
+
+15
+286
+T
+575M
+57557635 *
+1Æ Æ(&28:5B&
+
+
+11
+12
+
+13
+577
+
+15
+578
+R
+213K
+21321435 *
+1y y(%28:5B&
+
+
+11
+12
+
+13
+215
+
+15
+216
+R
+142K
+14214335 *
+1D D()28:5B&
+
+
+11
+12
+
+13
+144
+
+15
+145
+M
+54G
+545529 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+56
+
+
+15
+57
+T
+435M
+43543629 *
+1º! º(728:5B&
+
+
+11
+30
+
+13
+437
+
+15
+438
+T
+227M
+22722829 *
+1à! à(<28:5B&
+
+
+11
+30
+
+13
+229
+
+15
+230
+T
+391M
+39139235 *
+1ï ï(-28:5B&
+
+
+11
+12
+
+13
+393
+
+15
+394
+T
+467M
+46746835 *
+1» »()28:5B&
+
+
+11
+12
+
+13
+469
+
+15
+470
+R
+114K
+11411529 *
+12 2(528:5B&
+
+
+11
+12
+
+13
+116
+
+15
+117
+T
+223M
+22322429 *
+1á! á(728:5B&
+
+
+11
+30
+
+13
+225
+
+15
+226
+T
+235M
+23523629 *
+1ä! ä(C28:5B&
+
+
+11
+30
+
+13
+237
+
+15
+238
+T
+243M
+24324435 *
+1ò ò($28:5B&
+
+
+11
+12
+
+13
+245
+
+15
+246
+T
+547M
+54754835 *
+1í í(#28:5B&
+
+
+11
+12
+
+13
+549
+
+15
+550
+T
+459M
+45946029 *
+1¬  ¬(;28:5B&
+
+
+11
+12
+
+13
+461
+
+15
+462
+R
+183K
+18318435 *
+1_ _(%28:5B&
+
+
+11
+12
+
+13
+185
+
+15
+186
+
+24
+242519
+R
+197K
+19719829 *
+1i! i(=28:5B&
+
+
+11
+30
+
+13
+199
+
+15
+200
+T
+587M
+58758835 *
+1ª ª("28:5B&
+
+
+11
+12
+
+13
+589
+
+15
+590
+T
+279M
+27928035 *
+1∫ ∫(-28:5B&
+
+
+11
+12
+
+13
+281
+
+15
+282r±#
+
+81720*
+1& (9
+
+82123*
+1 (
+
+82426*
+1 (
+
+81726*
+1& (9
+
+333739*
+1% (6
+
+334023*
+1 (
+
+334226*
+1 (
+
+33844*
+1 (
+
+333745*
+17 (H
+
+334623*
+1 ($
+
+334826*
+1 ($
+
+333726*
+1% (6
+
+142138146*
+1E E(3
+
+151147146*
+1K K(*
+
+15578146*
+1O O(2
+
+163159146*
+1U U(&
+
+16717139*
+1Y$ Y(+
+
+16717323*
+1X X(
+
+16717326*
+1X X(
+
+16717145*
+1Y, Y(3
+
+16717126*
+1Y$ Y(+
+
+167159146*
+1Z Z(-
+
+16717326*
+1ZP Z(X
+
+167175146*
+1ZY Z(f
+
+16717326*
+1Zi Z(q
+
+167177146*
+1Zr Z(|
+
+183179146*
+1` `('
+
+18717323*
+1c c(
+
+18717326*
+1c c(
+
+187179146*
+1e e(.
+
+18717326*
+1e0 e(8
+
+187191146*
+1e9 e(G
+
+20917139*
+1m, m(3
+
+20917145*
+1m4 m(;
+
+20917126*
+1m, m(3
+
+209193146*
+1n n(-
+
+209205146*
+1q4 q(W
+
+209197146*
+1qZ q(v
+
+209201146*
+1s7 s(U
+
+21317139*
+1y& y(-
+
+21317145*
+1y. y(5
+
+21317126*
+1y& y(-
+
+2138146*
+1z z('
+
+21320944*
+1z z('
+
+21717139*
+1}% }(,
+
+21717145*
+1}- }(4
+
+21717126*
+1}% }(,
+
+2178146*
+1~! ~(5
+
+21718744*
+1~! ~(5
+
+21717326*
+1Ä& Ä(.
+
+217221146*
+1Ä/ Ä(:
+
+21717326*
+1Å" Å(*
+
+217221146*
+1Å+ Å(6
+
+2178146*
+1Ñ Ñ(.
+
+21720944*
+1Ñ Ñ(.
+
+23917139*
+1å+ å(2
+
+23917145*
+1å3 å(:
+
+23917126*
+1å+ å(2
+
+239223146*
+1ç ç(,
+
+239235146*
+1ê4 ê(V
+
+239227146*
+1êY ê(t
+
+239231146*
+1í7 í(T
+
+24317139*
+1ò% ò(,
+
+24317145*
+1ò- ò(4
+
+24317126*
+1ò% ò(,
+
+2438146*
+1ô ô(&
+
+24323944*
+1ô ô(&
+
+24717139*
+1ú$ ú(+
+
+24717145*
+1ú, ú(3
+
+24717126*
+1ú$ ú(+
+
+2478146*
+1ù  ù(3
+
+24716744*
+1ù  ù(3
+
+24717326*
+1û4 û(<
+
+247177146*
+1û= û(G
+
+24717326*
+1ü! ü()
+
+247177146*
+1ü* ü(4
+
+2478146*
+1¢ ¢(-
+
+24723944*
+1¢ ¢(-
+
+259255146*
+1¨ ¨($
+
+26326723*
+1Ø Ø(
+
+26326926*
+1Ø Ø(
+
+263255146*
+1± ±(+
+
+275271146*
+1∑ ∑(1
+
+279271146*
+1ª ª(8
+
+287283146*
+1¡ ¡(6
+
+291283146*
+1≈ ≈(=
+
+299295146*
+1À À(3
+
+303295146*
+1œ œ(:
+
+311307146*
+1’ ’(8
+
+315307146*
+1Ÿ Ÿ(?
+
+323319146*
+1ﬂ ﬂ(5
+
+327319146*
+1„ „(<
+
+335331146*
+1È È(2
+
+339331146*
+1Ì Ì(9
+
+347343146*
+1Û Û( 
+
+3478146*
+1Û" Û(0
+
+34735144*
+1Û" Û(0
+
+351343146*
+1˜ ˜('
+
+359355146*
+1˝ ˝(%
+
+363355146*
+1Å Å(,
+
+371367146*
+1á á(
+
+375367146*
+1ã ã(%
+
+387379146*
+1í í(6
+
+391383146*
+1ñ ñ(4
+
+39598146*
+1ú ú((
+
+399102146*
+1† †(9
+
+40394146*
+1§ §((
+
+40786146*
+1® ®(&
+
+41186146*
+1¨ ¨(-
+
+41590146*
+1∞ ∞(%
+
+41990146*
+1¥ ¥(,
+
+463423146*
+1≈ ≈(2
+
+467459146*
+1… …(3
+
+471427146*
+1Õ Õ(2
+
+475431146*
+1— —()
+
+479435146*
+1’ ’(.
+
+483435146*
+1Ÿ Ÿ('
+
+487443146*
+1› ›((
+
+491447146*
+1· ·(1
+
+495455146*
+1Â Â(1
+
+499451146*
+1È È(3
+
+507503146*
+1Ô Ô(6
+
+511503146*
+1Û Û(/
+
+519515146*
+1˚ ˚(!
+
+523515146*
+1ˇ ˇ((
+
+531527146*
+1Ö Ö(#
+
+535527146*
+1â â(*
+
+543539146*
+1è è("
+
+547539146*
+1ì ì()
+
+555551146*
+1õ õ( 
+
+559551146*
+1ü ü('
+
+567563146*
+1• •(-
+
+571563146*
+1© ©(4
+
+575126146*
+1Ø Ø(1
+
+579126146*
+1≥ ≥(*
+
+58759123*
+1∫ ∫(
+
+58759326*
+1∫ ∫(
+
+58759326*
+1∫ ∫(
+
+587583146*
+1º º('
+
+59559123*
+1ø$ ø(6
+
+59559326*
+1ø% ø(1
+
+59559326*
+1ø2 ø(6
+
+595583146*
+1¿ ¿( 
+
+603599146*
+1« «($
+
+611607146*
+1œ œ($
+
+615607146*
+1” ”(
+
+619439146*
+1Ÿ Ÿ(-
+
+623439146*
+1› ›(&

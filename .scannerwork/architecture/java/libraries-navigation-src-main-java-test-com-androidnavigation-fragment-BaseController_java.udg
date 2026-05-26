@@ -1,0 +1,236 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791700332*java2.B›
+_
+Zlibraries/navigation/src/main/java/test/com/androidnavigation/fragment/BaseController.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#test.com.androidnavigation.fragment7
+7
+2test.com.androidnavigation.fragment.BaseController9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(47:2)14
+
+simple-name15
+
+BaseController16
+&
+ Recovered#typeBindingLFragment;018
+
+unknown19
+
+extends20
+(
+"Recovered#typeBindingLController;022
+
+
+implements23
+
+
+uses24
+â
+Çtest.com.androidnavigation.fragment.BaseController#getNavigationController()Ltest/com/androidnavigation/base/NavigationController;26
+
+method27
+
+(15:5)-(19:6)28
+
+getNavigationController29
+:
+4test.com.androidnavigation.base.NavigationController31
+
+returns32
+
+NonNull34
+
+annotated by35
+%
+Recovered#typeBindingLNonNull;037
+
+
+references38
+î
+çtest.com.androidnavigation.fragment.BaseController#findNavigationController(LFragment;)Ltest/com/androidnavigation/base/NavigationController;40
+
+calls41
+
+(28:5)-(46:6)42
+
+findNavigationController43
+
+	has param44
+
+is type45J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÀ
+
+21
+212219
+
+30
+303119
+G
+8B
+8910 *
+1 (%:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+M
+25G
+252627 *
+1+ (B28:5B$
+
+
+11
+12
+
+
+13
+28
+
+
+15
+29
+M
+39G
+394027 *
+12 (J28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+43
+
+33
+333419
+
+36
+363719rÜ
+
+81720*
+1. (6
+
+82123*
+1B (V
+
+81724*
+1. (6
+
+82124*
+1B (L
+
+81724*
+1M (U
+
+253032*
+1 (*
+
+253335*
+1 (
+
+253624*
+1 (
+
+253024*
+1 ( 
+
+251724*
+1! ()
+
+253032*
+1 ((
+
+25838*
+1 ((
+
+253941*
+1 ((
+
+25824*
+1) (-
+
+25838*
+1) (-
+
+393032*
+1 (1
+
+391744*
+1T (\
+
+393335*
+1 (
+
+393624*
+1 (
+
+393024*
+1 ('
+
+391724*
+1( (0
+
+391745*
+1] (e
+
+393335*
+1K (S
+
+393624*
+1L (S
+
+391724*
+1T (\
+
+391745*
+1 (
+
+391724*
+1	 (
+
+393032*
+1& &(,
+
+39838*
+1& &(,

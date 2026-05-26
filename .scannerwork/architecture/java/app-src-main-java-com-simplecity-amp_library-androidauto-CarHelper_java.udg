@@ -1,0 +1,142 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791699972*java2.Bÿ
+L
+Gapp/src/main/java/com/simplecity/amp_library/androidauto/CarHelper.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.simplecity.amp_library.androidauto7
+5
+0com.simplecity.amp_library.androidauto.CarHelper9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(22:1)-(30:2)14
+
+simple-name15
+
+	CarHelper16
+:
+4com.simplecity.amp_library.androidauto.CarHelper.TAG18
+
+field19
+
+private20
+
+(24:5)-(24:51)21
+	
+TAG22
+N
+Hcom.simplecity.amp_library.androidauto.CarHelper#isCarUiMode(LContext;)Z24
+
+method25
+
+(26:5)-(29:6)26
+
+isCarUiMode27
+%
+Recovered#typeBindingLContext;029
+
+unknown30
+
+	has param31
+
+is type32
+
+
+uses33
++
+%Recovered#typeBindingLUiModeManager;035J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jè
+
+28
+282930
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+17G
+171819 *
+1! ($28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+M
+23G
+232425 *
+1 (&28:5B$
+
+
+11
+12
+
+
+13
+26
+
+
+15
+27
+
+34
+343530r¢
+
+232831*
+1' (.
+
+232832*
+1/ (0
+
+232833*
+1' (.
+
+233432*
+1 ($
+
+233433*
+1	 (
+
+233433*
+1( (5

@@ -1,0 +1,37 @@
+
+fcom.afollestad.aesthetic.LightDarkColorState#create(IIZ)Lcom/afollestad/aesthetic/LightDarkColorState;]
+Slibraries\aesthetic\src\main\java\com\afollestad\aesthetic\LightDarkColorState.java (%"1*ô
+1' (1nl
+ (&2
+%0,com.afollestad.aesthetic.LightDarkColorState",com.afollestad.aesthetic.LightDarkColorState²
+¯
+ (E
+%1"9com.afollestad.aesthetic.LightDarkColorState#<init>(IIZ)V*P
+
+__unknown_file (4
+2
+%0,com.afollestad.aesthetic.LightDarkColorState*/
+
+__unknown_file (
+
+
+lightColorint*.
+
+__unknown_file (
+
+	darkColorint*/
+
+__unknown_file (
+
+isDarkboolean"@
+ (F4
+2
+%0,com.afollestad.aesthetic.LightDarkColorState:
+& (5
+
+lightColorint:
+6 (D
+	darkColorint:
+E (S
+isDarkbooleanB0".
+,com.afollestad.aesthetic.LightDarkColorState

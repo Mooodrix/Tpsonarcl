@@ -1,0 +1,392 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701309*java2.Bø
+U
+Plibraries/aesthetic/src/main/java/com/afollestad/aesthetic/ColorIsDarkState.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+.
+)com.afollestad.aesthetic.ColorIsDarkState9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(43:2)14
+
+simple-name15
+
+ColorIsDarkState16
+
+
+RestrictTo18
+
+unknown19
+
+annotated by20
+(
+"Recovered#typeBindingLRestrictTo;022
+
+
+uses23
+5
+/com.afollestad.aesthetic.ColorIsDarkState.color25
+
+field26
+
+private27
+
+(14:3)-(14:37)28
+
+color29
+
+ColorInt31
+&
+ Recovered#typeBindingLColorInt;033
+6
+0com.afollestad.aesthetic.ColorIsDarkState.isDark35
+
+(15:3)-(15:32)36
+
+isDark37
+;
+5com.afollestad.aesthetic.ColorIsDarkState#<init>(IZ)V39
+
+method40
+
+(17:3)-(20:4)41
+
+calls42
+
+
+references43
+e
+_com.afollestad.aesthetic.ColorIsDarkState#create(IZ)Lcom/afollestad/aesthetic/ColorIsDarkState;45
+
+	protected46
+
+(22:3)-(24:4)47
+
+create48
+
+returns49
+E
+?com.afollestad.aesthetic.ColorIsDarkState#creator()LBiFunction;51
+
+(26:3)-(33:4)52
+
+creator53
+
+
+BiFunction55
+1
++com.afollestad.aesthetic.ColorIsDarkState$157
+
+(27:65)-(32:6)58
+‹
+„com.afollestad.aesthetic.ColorIsDarkState$1#apply(Ljava/lang/Integer;Ljava/lang/Boolean;)Lcom/afollestad/aesthetic/ColorIsDarkState;60
+
+(28:7)-(31:8)61
+
+apply62
+8
+2com.afollestad.aesthetic.ColorIsDarkState#color()I64
+
+(35:3)-(38:4)65
+9
+3com.afollestad.aesthetic.ColorIsDarkState#isDark()Z67
+
+(40:3)-(42:4)68J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jê
+
+17
+171819
+N
+59H
+596040 *
+1 ($256:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+G
+8B
+8910 *
+1 ($:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+21
+212219
+M
+34G
+343526 *
+1 (28:5B$
+
+
+11
+27
+
+
+13
+36
+
+
+15
+37
+M
+38G
+383940 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+16
+
+30
+303119
+M
+50G
+505140 *
+1@ (G28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+44G
+444540 *
+1 (!28:5B$
+
+
+11
+46
+
+
+13
+47
+
+
+15
+48
+B
+56<
+565710 *
+1A  (250:5B
+
+
+11
+46
+
+
+13
+58
+M
+24G
+242526 *
+1 ($28:5B$
+
+
+11
+27
+
+
+13
+28
+
+
+15
+29
+
+54
+545519
+
+32
+323319
+M
+66G
+666740 *
+1( ((28:5B$
+
+
+11
+12
+
+
+13
+68
+
+
+15
+37
+M
+63G
+636440 *
+1$ $(28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+29rÏ
+
+81720*
+1 (
+
+82123*
+1 (
+
+243020*
+1 (
+
+243223*
+1 (
+
+38842*
+1
+ (
+
+383020*
+1 ($
+
+383223*
+1 ($
+
+38823*
+1 (	
+
+38843*
+1 (	
+
+382443*
+1
+ (
+
+38823*
+1 (	
+
+38843*
+1 (	
+
+383443*
+1
+ (
+
+44849*
+1
+ (
+
+44823*
+1
+ (
+
+443020*
+1" (+
+
+443223*
+1# (+
+
+44842*
+1 ( 
+
+505449*
+1 (?
+
+505423*
+1 (
+
+50823*
+1. (>
+
+50823*
+1- (=
+
+59849*
+1 (
+
+59823*
+1 (
+
+59849*
+1 ('
+
+59843*
+1 ('
+
+594442*
+1! ('
+
+59823*
+1 ( 
+
+633020*
+1# #(
+
+633223*
+1# #(
+
+632443*
+1% %(
+
+663443*
+1) )(

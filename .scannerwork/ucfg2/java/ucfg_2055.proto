@@ -1,0 +1,55 @@
+
+?__sonar_lambda_175$com.simplecity.amp_library.utils.FileBrowserO
+Capp\src\main\java\com\simplecity\amp_library\utils\FileBrowser.java‚, ‚(U"1*§
+1
+‚A ‚(D€
+~
+
+‚A ‚(I
+
+%1long"__id*^
+
+__unknown_file (B*@
+6
+rhs/com.simplecity.amp_library.model.BaseFileObject"
+size€
+~
+
+‚L ‚(T
+
+%2long"__id*^
+
+__unknown_file (B*@
+6
+lhs/com.simplecity.amp_library.model.BaseFileObject"
+sizet
+r
+
+‚A ‚(T
+
+%3long"__calculate*
+
+‚J ‚(K
+-*
+
+‚A ‚(I
+
+
+%1long*
+
+‚L ‚(T
+
+
+%2long"
+
+‚: ‚(U
+
+
+%3long:D
+
+‚- ‚(16
+lhs/com.simplecity.amp_library.model.BaseFileObject:D
+
+‚2 ‚(56
+rhs/com.simplecity.amp_library.model.BaseFileObjectB0.
+,com.simplecity.amp_library.utils.FileBrowser

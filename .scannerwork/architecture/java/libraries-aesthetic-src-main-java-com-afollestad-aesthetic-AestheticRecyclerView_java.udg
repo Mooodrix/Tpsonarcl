@@ -1,0 +1,482 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791706197*java2.Bº
+Z
+Ulibraries/aesthetic/src/main/java/com/afollestad/aesthetic/AestheticRecyclerView.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+3
+.com.afollestad.aesthetic.AestheticRecyclerView9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(55:2)14
+
+simple-name15
+
+AestheticRecyclerView16
+*
+$Recovered#typeBindingLRecyclerView;018
+
+unknown19
+
+extends20
+
+
+uses21
+A
+;com.afollestad.aesthetic.AestheticRecyclerView.subscription23
+
+field24
+
+private25
+
+(15:3)-(15:35)26
+
+subscription27
+
+
+Disposable29
+
+is type30
+G
+Acom.afollestad.aesthetic.AestheticRecyclerView#<init>(LContext;)V32
+
+method33
+
+(17:3)-(19:4)34
+%
+Recovered#typeBindingLContext;036
+
+	has param37
+
+calls38
+U
+Ocom.afollestad.aesthetic.AestheticRecyclerView#<init>(LContext;LAttributeSet;)V40
+
+(21:3)-(23:4)41
+*
+$Recovered#typeBindingLAttributeSet;043
+V
+Pcom.afollestad.aesthetic.AestheticRecyclerView#<init>(LContext;LAttributeSet;I)V45
+
+(25:3)-(27:4)46
+I
+Ccom.afollestad.aesthetic.AestheticRecyclerView#invalidateColors(I)V48
+
+(29:3)-(31:4)49
+
+invalidateColors50
+
+
+references51
+J
+Dcom.afollestad.aesthetic.AestheticRecyclerView#onAttachedToWindow()V53
+
+	protected54
+
+(33:3)-(48:4)55
+
+onAttachedToWindow56
+
+RecyclerView58
+
+ObservableTransformer60
+
+returns61
+!
+com.afollestad.aesthetic.Rx63
+O
+Icom.afollestad.aesthetic.Rx#distinctToMainThread()LObservableTransformer;65
+6
+0com.afollestad.aesthetic.AestheticRecyclerView$167
+
+(41:41)-(46:18)68
+S
+Mcom.afollestad.aesthetic.AestheticRecyclerView$1#accept(Ljava/lang/Integer;)V70
+
+(42:19)-(45:20)71
+
+accept72
+
+NonNull74
+
+annotated by75
+%
+Recovered#typeBindingLNonNull;077
+
+Consumer79
+B
+<com.afollestad.aesthetic.Rx#onErrorLogAndRethrow()LConsumer;81
+L
+Fcom.afollestad.aesthetic.AestheticRecyclerView#onDetachedFromWindow()V83
+
+(50:3)-(54:4)84
+
+onDetachedFromWindow85J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jö
+
+28
+282919
+
+35
+353619
+M
+82G
+828333 *
+13 3(&28:5B$
+
+
+11
+54
+
+
+13
+84
+
+
+15
+85
+M
+44G
+444533 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+46
+
+
+15
+16
+N
+69H
+697033 *
+1+ +(%266:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72
+
+62
+626319
+
+17
+171819
+M
+22G
+222324 *
+1 ("28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+M
+39G
+394033 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+16
+
+80
+808119
+
+64
+646519
+
+78
+787919
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+59
+596019
+
+73
+737419
+M
+31G
+313233 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+
+57
+575819
+B
+66<
+666710 *
+1)) .(252:5B
+
+
+11
+54
+
+
+13
+68
+M
+47G
+474833 *
+1 ( 28:5B$
+
+
+11
+25
+
+
+13
+49
+
+
+15
+50
+
+76
+767719
+
+42
+424319
+M
+52G
+525333 *
+1" "($28:5B$
+
+
+11
+54
+
+
+13
+55
+
+
+15
+56ré	
+
+81720*
+1, (8
+
+81721*
+1, (8
+
+222830*
+1 (
+
+222821*
+1 (
+
+222821*
+1 ("
+
+313537*
+1  ('
+
+31838*
+1
+ (
+
+313530*
+1( (/
+
+313521*
+1  ('
+
+393537*
+1  ('
+
+394237*
+11 (=
+
+39838*
+1
+ (
+
+393530*
+1( (/
+
+393521*
+1  ('
+
+394230*
+1> (C
+
+394221*
+11 (=
+
+443537*
+1  ('
+
+444237*
+11 (=
+
+44838*
+1
+ (
+
+443530*
+1( (/
+
+443521*
+1  ('
+
+444230*
+1> (C
+
+444221*
+11 (=
+
+47821*
+1# ('
+
+47851*
+1# ('
+
+52851*
+1# #(
+
+
+525721*
+1# #(
+
+
+52851*
+1# #(
+
+
+522821*
+1$ $(
+
+522251*
+1$ $(
+
+525961*
+1' '(6
+
+526251*
+1' '(6
+
+526438*
+1'" '(6
+
+526221*
+1' '(
+
+697375*
+1+& +(.
+
+697621*
+1+' +(.
+
+69851*
+1, ,(%
+
+694738*
+1, ,(%
+
+527861*
+1/ /(%
+
+526251*
+1/ /(%
+
+528038*
+1/ /(%
+
+822251*
+14 4(
+
+822821*
+14 4(
+
+822251*
+14 4(
+
+82851*
+15 5(
+
+
+825721*
+15 5(
+
+
+82851*
+15 5(

@@ -1,0 +1,918 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701098*java2.BÀ
+X
+Sapp/src/main/java/com/simplecity/amp_library/ui/modelviews/SuggestedHeaderView.java2
+	
+type3
+	
+MAIN4
+
+package6
+-
+(com.simplecity.amp_library.ui.modelviews7
+A
+<com.simplecity.amp_library.ui.modelviews.SuggestedHeaderView9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(15:1)-(109:2)14
+
+simple-name15
+
+SuggestedHeaderView16
++
+%Recovered#typeBindingLBaseViewModel;018
+
+unknown19
+
+extends20
+
+
+uses21
+M
+Gcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder23
+
+
+references24
+P
+Jcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ClickListener26
+
+	interface27
+
+(17:5)-(19:6)28
+
+ClickListener29
+{
+ucom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ClickListener#onSuggestedHeaderClick(LSuggestedHeader;)V31
+
+method32
+
+(18:9)-(18:70)33
+
+onSuggestedHeaderClick34
+-
+'Recovered#typeBindingLSuggestedHeader;036
+
+	has param37
+
+is type38
+R
+Lcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView.suggestedHeader40
+
+field41
+
+private42
+
+(21:5)-(21:45)43
+
+suggestedHeader44
+
+SuggestedHeader46
+K
+Ecom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView.listener48
+
+(23:5)-(24:36)49
+
+listener50
+
+Nullable52
+
+annotated by53
+&
+ Recovered#typeBindingLNullable;055
+]
+Wcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#<init>(LSuggestedHeader;)V57
+
+(26:5)-(28:6)58
+
+calls59
+£
+œcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#setClickListener(Lcom/simplecity/amp_library/ui/modelviews/SuggestedHeaderView$ClickListener;)V61
+
+(30:5)-(32:6)62
+
+setClickListener63
+M
+Gcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#onClick()V65
+
+	protected66
+
+(34:5)-(38:6)67
+
+onClick68
+Q
+Kcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#getViewType()I70
+
+(40:5)-(43:6)71
+
+getViewType72
+5
+/com.simplecity.amp_library.ui.adapters.ViewType74
+F
+@com.simplecity.amp_library.ui.adapters.ViewType.SUGGESTED_HEADER76
+T
+Ncom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#getLayoutResId()I78
+
+(45:5)-(48:6)79
+
+getLayoutResId80
+˜
+‘com.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#bindView(Lcom/simplecity/amp_library/ui/modelviews/SuggestedHeaderView$ViewHolder;)V82
+
+(50:5)-(63:6)83
+
+bindView84
+
+BaseViewModel86
+
+TextView88
+V
+Pcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder.titleOne90
+V
+Pcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder.titleTwo92
+ª
+£com.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#createViewHolder(LViewGroup;)Lcom/simplecity/amp_library/ui/modelviews/SuggestedHeaderView$ViewHolder;94
+
+(65:5)-(68:6)95
+
+createViewHolder96
+
+returns97
+'
+!Recovered#typeBindingLViewGroup;099
+
+(70:5)-(93:6)100
+
+
+ViewHolder101
+-
+&Recovered#typeBindingLBaseViewHolder;0103
+
+(72:9)-(73:27)104
+
+titleOne105
+
+BindView107
+'
+ Recovered#typeBindingLBindView;0109
+
+(75:9)-(76:27)110
+
+titleTwo111
+U
+Ncom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder.button113
+
+(78:9)-(79:25)114
+
+button115
+^
+Wcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder#<init>(LView;)V117
+
+(81:9)-(87:10)118
+#
+Recovered#typeBindingLView;0120
+k
+dcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView$ViewHolder#toString()Ljava/lang/String;122
+
+(89:9)-(92:10)123
+
+toString124
+_
+Xcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#equals(Ljava/lang/Object;)Z126
+
+(95:5)-(103:6)127
+
+equals128
+O
+Hcom.simplecity.amp_library.ui.modelviews.SuggestedHeaderView#hashCode()I130
+
+(105:5)-(108:6)131
+
+hashCode132J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jï
+
+35
+353619
+P
+91J
+919241 *
+1L L(222:5B&
+
+
+11
+66
+
+13
+110
+
+15
+111
+O
+22I
+222310 *
+1F F(#28:5B&
+
+
+11
+12
+
+13
+100
+
+15
+101
+
+73
+737419
+N
+30H
+303132 *
+1 ($225:5B$
+
+
+11
+12
+
+
+13
+33
+
+
+15
+34
+S
+116L
+11611732 *
+1Q Q(222:5B&
+
+
+11
+12
+
+13
+118
+
+15
+101
+
+98
+989919
+
+54
+545519
+M
+60G
+606132 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+62
+
+
+15
+63
+
+119
+11912019
+M
+47G
+474841 *
+1 (#28:5B$
+
+
+11
+42
+
+
+13
+49
+
+
+15
+50
+S
+121L
+12112232 *
+1Z Z(222:5B&
+
+
+11
+12
+
+13
+123
+
+15
+124
+M
+77G
+777832 *
+1. .(28:5B$
+
+
+11
+12
+
+
+13
+79
+
+
+15
+80
+M
+69G
+697032 *
+1) )(28:5B$
+
+
+11
+12
+
+
+13
+71
+
+
+15
+72
+
+87
+878819
+M
+64G
+646532 *
+1"
+ "(28:5B$
+
+
+11
+66
+
+
+13
+67
+
+
+15
+68
+P
+89J
+899041 *
+1I I(222:5B&
+
+
+11
+66
+
+13
+104
+
+15
+105
+
+102
+10210319
+M
+93G
+939432 *
+1B B('28:5B$
+
+
+11
+12
+
+
+13
+95
+
+
+15
+96
+M
+25G
+252627 *
+1 (#28:5B$
+
+
+11
+12
+
+
+13
+28
+
+
+15
+29
+S
+112L
+11211341 *
+1O O(222:5B&
+
+
+11
+66
+
+13
+114
+
+15
+115
+
+85
+858619
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+81G
+818232 *
+13 3(28:5B$
+
+
+11
+12
+
+
+13
+83
+
+
+15
+84
+M
+56G
+565732 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+58
+
+
+15
+16
+M
+39G
+394041 *
+1 (,28:5B$
+
+
+11
+42
+
+
+13
+43
+
+
+15
+44
+
+75
+757619
+
+106
+10610719
+R
+129K
+12913032 *
+1j j(28:5B&
+
+
+11
+12
+
+13
+131
+
+15
+132
+
+17
+171819
+
+45
+454619
+R
+125K
+12512632 *
+1` `(28:5B&
+
+
+11
+12
+
+13
+127
+
+15
+128
+
+51
+515219
+
+108
+10810919rÀ
+
+81720*
+1* (W
+
+81721*
+1* (7
+
+82221*
+1L (V
+
+82224*
+1L (V
+
+303537*
+1% (4
+
+303538*
+15 (D
+
+303521*
+1% (4
+
+394538*
+1 (
+
+394521*
+1 (
+
+394521*
+1 (,
+
+472538*
+1 (
+
+475153*
+1 (
+
+475421*
+1 (
+
+472521*
+1 (
+
+472524*
+1 (
+
+472521*
+1 (#
+
+563537*
+1  (/
+
+56859*
+1 (
+
+563538*
+10 (?
+
+563521*
+1  (/
+
+56821*
+1	 (
+
+56824*
+1	 (
+
+564521*
+1 (
+
+563924*
+1 (
+
+602537*
+1, (9
+
+602538*
+1: (B
+
+605153*
+1" (+
+
+605421*
+1# (+
+
+602521*
+1, (9
+
+602524*
+1, (9
+
+60821*
+1	 (
+
+60824*
+1	 (
+
+602521*
+1 (
+
+604724*
+1 (
+
+642521*
+1# #(
+
+644724*
+1# #(
+
+642524*
+1$ $(,
+
+643059*
+1$ $(,
+
+644724*
+1$ $(
+
+642521*
+1$ $(
+
+644724*
+1$ $(
+
+644521*
+1$- $(<
+
+643924*
+1$- $(<
+
+697321*
+1* *(
+
+697524*
+1* *()
+
+812237*
+13 3($
+
+812238*
+13% 3(+
+
+812221*
+13 3($
+
+812224*
+13 3($
+
+81824*
+14	 4(
+
+818521*
+14	 4(
+
+81824*
+14	 4(
+
+818721*
+16 6(
+
+818924*
+16 6(
+
+814521*
+16! 6(0
+
+813924*
+16! 6(0
+
+818721*
+17 7(
+
+819124*
+17 7(
+
+814521*
+17! 7(0
+
+813924*
+17! 7(0
+
+814521*
+18 8(
+
+813924*
+18 8(
+
+814521*
+181 8(@
+
+813924*
+181 8(@
+
+818721*
+19 9(
+
+819124*
+19 9(
+
+818721*
+1; ;(
+
+819124*
+1; ;(
+
+814521*
+1>/ >(>
+
+813924*
+1>/ >(>
+
+932297*
+1B B(
+
+939837*
+1B( B(1
+
+932221*
+1B B(
+
+932224*
+1B B(
+
+939838*
+1B2 B(8
+
+939821*
+1B( B(1
+
+932259*
+1C C(
+
+2210220*
+1F, F(O
+
+2210221*
+1F, F(:
+
+22821*
+1F; F(N
+
+898738*
+1I	 I(
+
+8910653*
+1H	 H(
+
+8910821*
+1H
+ H(
+
+898721*
+1I	 I(
+
+898721*
+1I I(
+
+918738*
+1L	 L(
+
+9110653*
+1K	 K(
+
+9110821*
+1K
+ K(
+
+918721*
+1L	 L(
+
+918721*
+1L L(
+
+1128738*
+1O	 O(
+
+11210653*
+1N	 N(
+
+11210821*
+1N
+ N(
+
+1128721*
+1O	 O(
+
+1128721*
+1O O(
+
+11611937*
+1Q Q(
+
+1162259*
+1Q Q(
+
+11611938*
+1Q  Q((
+
+11611921*
+1Q Q(
+
+1162221*
+1T T("
+
+1162224*
+1T T("
+
+125821*
+1a a(
+
+125824*
+1a a(
+
+125838*
+1d d(!
+
+125821*
+1d	 d(
+
+125821*
+1d% d(8
+
+1254521*
+1f f(
+
+1253924*
+1f f(
+
+1253924*
+1f* f(9
+
+1254521*
+1f* f(9
+
+1253924*
+1f* f(9
+
+1254521*
+1fF f(U
+
+1253924*
+1fF f(U
+
+1254521*
+1f^ f(m
+
+1253924*
+1f^ f(m
+
+1294521*
+1k k(
+
+1293924*
+1k k(
+
+1293924*
+1k* k(9
+
+1294521*
+1k* k(9
+
+1293924*
+1k* k(9

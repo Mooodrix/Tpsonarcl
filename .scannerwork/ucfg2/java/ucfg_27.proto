@@ -1,0 +1,49 @@
+
+lcom.github.florent37.glidepalette.GlidePalette#crossfade(ZI)Lcom/github/florent37/glidepalette/GlidePalette;b
+Xlibraries\glidepalette\src\main\java\com\github\florent37\glidepalette\GlidePalette.java92 9(;"startingBlock*à
+startingBlock9; 9(b‡
+„
+8 8(
+%0"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*2
+
+__unknown_file (
+
+	crossfadebooleanT
+R
+9D 9(M
+	crossfadeboolean"__annotation*"
+
+__unknown_file (
+
+%0ˆ
+…
+8 8(
+%1"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*3
+
+__unknown_file (
+
+crossfadeSpeedintU
+S
+9S 9(a
+crossfadeSpeedint"__annotation*"
+
+__unknown_file (
+
+%1*
+1*M
+1: :(">
+; ;(20
+.com.github.florent37.glidepalette.GlidePalette: 
+9< 9(N
+	crossfadeboolean:!
+9O 9(a
+crossfadeSpeedintB20
+.com.github.florent37.glidepalette.GlidePaletteH

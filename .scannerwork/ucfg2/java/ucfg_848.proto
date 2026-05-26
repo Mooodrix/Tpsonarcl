@@ -1,0 +1,94 @@
+
+Pcom.afollestad.aesthetic.Aesthetic#isDark(Z)Lcom/afollestad/aesthetic/Aesthetic;U
+Ilibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Aesthetic.java´ ´("startingBlock*õ
+startingBlock
+´ ´()~
+|
+
+³ ³(
+%5"
+__annotate*+
+
+__unknown_file (
+CheckResult*/
+
+__unknown_file (
+
+isDarkbooleanS
+Q
+
+´" ´((
+isDarkboolean"__annotation*"
+
+__unknown_file (
+
+%5*
+1*†
+1
+µ µ(X
+V
+
+µ µ(*
+%0java.lang.String"__id**
+
+__unknown_file (
+
+is_dark_%sk
+i
+
+µ0 µ(7
+%1"__id*O
+
+__unknown_file (3*1$
+"com.afollestad.aesthetic.Aesthetic"	
+contextÂ
+¿
+
+µ, µ(8
+%2"Ccom.afollestad.aesthetic.Aesthetic#key(LContext;)Ljava/lang/String;*B
+
+__unknown_file (&"$
+"com.afollestad.aesthetic.Aesthetic*"
+
+__unknown_file (
+
+%1ó
+ð
+
+µ µ(9
+%3"Pjava.lang.String#format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;*0
+
+__unknown_file ("
+java.lang.String*4
+
+__unknown_file (
+
+%0java.lang.String*"
+
+__unknown_file (
+
+%2Q
+O
+
+µ µ(:
+keyjava.lang.String"__id*"
+
+__unknown_file (
+
+%3j
+h
+
+¶ ¶(
+
+%4"__id*N
+
+__unknown_file (2*0$
+"com.afollestad.aesthetic.Aesthetic"
+editor"4
+
+· ·(&$
+"com.afollestad.aesthetic.Aesthetic:
+
+´ ´((
+isDarkbooleanB&$
+"com.afollestad.aesthetic.AestheticH

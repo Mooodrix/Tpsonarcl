@@ -1,0 +1,260 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701139*java2.B›
+
+f
+alibraries/recycler-adapter/src/main/java/com/simplecityapps/recycler_adapter/model/ViewModel.java2
+	
+type3
+	
+MAIN4
+
+package6
+.
+)com.simplecityapps.recycler_adapter.model7
+8
+3com.simplecityapps.recycler_adapter.model.ViewModel9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(19:2)14
+
+simple-name15
+
+	ViewModel16
+0
+*Recovered#typeBindingLContentsComparator;018
+
+unknown19
+
+
+implements20
+
+RecyclerView.ViewHolder22
+
+	has param23
+
+VH25
+
+
+uses26
+*
+$Recovered#typeBindingLRecyclerView;028
+H
+Bcom.simplecityapps.recycler_adapter.model.ViewModel#getViewType()I30
+
+method31
+
+(10:5)-(10:23)32
+
+getViewType33
+^
+Xcom.simplecityapps.recycler_adapter.model.ViewModel#bindView(LRecyclerView/ViewHolder;)V35
+
+(12:5)-(12:30)36
+
+bindView37
+
+is type38
+o
+icom.simplecityapps.recycler_adapter.model.ViewModel#bindView(LRecyclerView/ViewHolder;ILjava/util/List;)V40
+
+(14:5)-(14:59)41
+p
+jcom.simplecityapps.recycler_adapter.model.ViewModel#createViewHolder(LViewGroup;)LRecyclerView/ViewHolder;43
+
+(16:5)-(16:43)44
+
+createViewHolder45
+
+returns46
+'
+!Recovered#typeBindingLViewGroup;048
+I
+Ccom.simplecityapps.recycler_adapter.model.ViewModel#getSpanSize(I)I50
+
+(18:5)-(18:36)51
+
+getSpanSize52J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¸
+
+24
+242519
+M
+39G
+394031 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+37
+M
+49G
+495031 *
+1	 (28:5B$
+
+
+11
+12
+
+
+13
+51
+
+
+15
+52
+M
+29G
+293031 *
+1
+	 
+(28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+
+17
+171819
+M
+34G
+343531 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+27
+272819
+
+21
+212219
+M
+42G
+424331 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+
+47
+474819rÅ
+
+81720*
+1H (Z
+
+82123*
+1' (>
+
+82426*
+1 (
+
+82726*
+1' (3
+
+82126*
+14 (>
+
+81726*
+1H (Z
+
+342423*
+1 (
+
+342438*
+1 (
+
+342426*
+1 (
+
+392423*
+1 (
+
+392438*
+1 (
+
+392426*
+1 (
+
+422446*
+1 (
+
+424723*
+1 ("
+
+422426*
+1 (
+
+424738*
+1# ()
+
+424726*
+1 ("

@@ -1,0 +1,296 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791708153*java2.Bö
+d
+_app/src/main/java/com/simplecity/amp_library/ui/widgets/WidgetConfigureActivityLargeModule.java2
+	
+type3
+	
+MAIN4
+
+package6
+*
+%com.simplecity.amp_library.ui.widgets7
+M
+Hcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLargeModule9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(14:1)-(29:2)14
+
+simple-name15
+(
+"WidgetConfigureActivityLargeModule16
+î
+çcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLargeModule#appCompatActivity(LWidgetConfigureActivityLarge;)LAppCompatActivity;18
+
+method19
+
+	protected20
+
+(17:5)-(19:89)21
+
+appCompatActivity22
+
+AppCompatActivity24
+
+unknown25
+
+returns26
+:
+4Recovered#typeBindingLWidgetConfigureActivityLarge;028
+
+	has param29
+
+Binds31
+
+annotated by32
+#
+Recovered#typeBindingLBinds;034
+
+
+uses35
+
+ActivityScope37
++
+%Recovered#typeBindingLActivityScope;039
+
+is type40
+◊
+–com.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLargeModule#provideBillingUpdatesListener(LWidgetConfigureActivityLarge;)Lcom/simplecity/amp_library/billing/BillingManager$BillingUpdatesListener;42
+
+(21:5)-(24:6)43
+#
+provideBillingUpdatesListener44
+N
+Hcom.simplecity.amp_library.billing.BillingManager$BillingUpdatesListener46
+
+Provides48
+&
+ Recovered#typeBindingLProvides;050
+7
+1com.simplecity.amp_library.billing.BillingManager52
+
+
+references53
+w
+qcom.simplecity.amp_library.ui.widgets.WidgetConfigureActivityLargeModule#widgetFragmentInjector()LWidgetFragment;55
+
+(26:5)-(28:54)56
+
+widgetFragmentInjector57
+
+WidgetFragment59
+
+FragmentScope61
++
+%Recovered#typeBindingLFragmentScope;063
+ 
+ContributesAndroidInjector65
+8
+2Recovered#typeBindingLContributesAndroidInjector;067
+2
+,Recovered#typeBindingLWidgetFragmentModule;069J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jˆ
+
+49
+495025
+
+30
+303125
+
+23
+232425
+
+36
+363725
+
+58
+585925
+
+33
+333425
+
+66
+666725
+G
+8B
+8910 *
+1 (9:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+47
+474825
+
+64
+646525
+M
+41G
+414219 *
+12 (O28:5B$
+
+
+11
+20
+
+
+13
+43
+
+
+15
+44
+
+51
+515225
+
+27
+272825
+
+38
+383925
+M
+54G
+545519 *
+1 (328:5B$
+
+
+11
+20
+
+
+13
+56
+
+
+15
+57
+M
+17G
+171819 *
+1  (128:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+
+60
+606125
+
+68
+686925
+
+45
+454625
+
+62
+626325r£
+
+172326*
+1 (
+
+172729*
+12 (N
+
+173032*
+1 (
+
+173335*
+1 (
+
+173632*
+1 (
+
+173835*
+1 (
+
+172335*
+1 (
+
+172740*
+1O (W
+
+172735*
+12 (N
+
+414526*
+1 (1
+
+412729*
+1P (l
+
+414732*
+1 (
+
+414935*
+1 (
+
+415135*
+1 (
+
+414535*
+1 (1
+
+414553*
+1 (1
+
+412740*
+1m (u
+
+412735*
+1P (l
+
+545826*
+1 (
+
+546032*
+1 (
+
+546235*
+1 (
+
+546432*
+1 (F
+
+546635*
+1 ( 
+
+546835*
+1+ (?
+
+545835*
+1 (

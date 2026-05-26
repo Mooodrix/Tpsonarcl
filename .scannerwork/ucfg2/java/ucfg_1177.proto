@@ -1,0 +1,36 @@
+
+Pcom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter#getItemViewType(I)It
+jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.java( (("startingBlock*ó
+startingBlock( ((,
+
+' '(
+%1"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*-
+
+__unknown_file (
+
+positionintO
+M
+(# ((+
+positionint"__annotation*"
+
+__unknown_file (
+
+%1*
+1*¥
+1) )(
+
+) )(
+%0"__id*g
+
+__unknown_file (K*I>
+<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"
+items"
+) )(1
+"":
+( ((+
+positionintB@>
+<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapterHX

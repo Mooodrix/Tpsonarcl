@@ -1,0 +1,128 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791704803*java2.Bì
+t
+olibraries/recycler-adapter/src/main/java/com/simplecityapps/recycler_adapter/recyclerview/RecyclerListener.java2
+	
+type3
+	
+MAIN4
+
+package6
+5
+0com.simplecityapps.recycler_adapter.recyclerview7
+F
+Acom.simplecityapps.recycler_adapter.recyclerview.RecyclerListener9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(8:1)-(16:2)14
+
+simple-name15
+
+RecyclerListener16
+*
+$Recovered#typeBindingLRecyclerView;018
+
+unknown19
+
+
+implements20
+
+
+uses21
+r
+lcom.simplecityapps.recycler_adapter.recyclerview.RecyclerListener#onViewRecycled(LRecyclerView/ViewHolder;)V23
+
+method24
+
+(10:5)-(15:6)25
+
+onViewRecycled26
+
+	has param27
+
+is type28
+1
++Recovered#typeBindingLRecyclingViewHolder;030J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÀ
+
+29
+293019
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+22G
+222324 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+25
+
+
+15
+26
+
+17
+171819rð
+
+81720*
+1* (G
+
+81721*
+1* (6
+
+81721*
+17 (G
+
+221727*
+1  (7
+
+221728*
+18 (>
+
+221721*
+1  (,
+
+221721*
+1- (7
+
+222921*
+1 (2
+
+222921*
+1 ("

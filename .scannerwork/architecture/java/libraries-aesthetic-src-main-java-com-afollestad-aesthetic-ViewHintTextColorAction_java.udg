@@ -1,0 +1,319 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791707102*java2.B˜
+
+\
+Wlibraries/aesthetic/src/main/java/com/afollestad/aesthetic/ViewHintTextColorAction.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+5
+0com.afollestad.aesthetic.ViewHintTextColorAction9
+
+class10
+
+access11
+
+	protected12
+
+
+full-range13
+
+(11:1)-(30:2)14
+
+simple-name15
+
+ViewHintTextColorAction16
+&
+ Recovered#typeBindingLConsumer;018
+
+unknown19
+
+
+implements20
+
+
+RestrictTo22
+
+annotated by23
+(
+"Recovered#typeBindingLRestrictTo;025
+
+
+uses26
+;
+5com.afollestad.aesthetic.ViewHintTextColorAction.view28
+
+field29
+
+private30
+
+(14:3)-(14:31)31
+
+
+view32
+
+TextView34
+
+is type35
+J
+Dcom.afollestad.aesthetic.ViewHintTextColorAction#<init>(LTextView;)V37
+
+method38
+
+(16:3)-(18:4)39
+&
+ Recovered#typeBindingLTextView;041
+
+	has param42
+
+calls43
+
+
+references44
+{
+ucom.afollestad.aesthetic.ViewHintTextColorAction#create(LTextView;)Lcom/afollestad/aesthetic/ViewHintTextColorAction;46
+
+public47
+
+(20:3)-(22:4)48
+
+create49
+
+returns50
+
+NonNull52
+%
+Recovered#typeBindingLNonNull;054
+S
+Mcom.afollestad.aesthetic.ViewHintTextColorAction#accept(Ljava/lang/Integer;)V56
+
+(24:3)-(29:4)57
+
+accept58
+&
+ io.reactivex.annotations.NonNull60
+ 
+Recovered#typeBindingLio;062J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¹
+M
+45G
+454638 *
+1) (/28:5B$
+
+
+11
+47
+
+
+13
+48
+
+
+15
+49
+
+59
+596019
+
+40
+404119
+M
+27G
+272829 *
+1 (28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+
+61
+616219
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+21
+212219
+
+17
+171819
+
+24
+242519
+
+51
+515219
+M
+55G
+555638 *
+1 (28:5B$
+
+
+11
+47
+
+
+13
+57
+
+
+15
+58
+
+33
+333419
+M
+36G
+363738 *
+1 ("28:5B$
+
+
+11
+30
+
+
+13
+39
+
+
+15
+16
+
+53
+535419rñ
+
+81720*
+1* (;
+
+82123*
+1 (
+
+82426*
+1 (
+
+81726*
+1* (2
+
+273335*
+1 (
+
+273326*
+1 (
+
+273326*
+1 (
+
+364042*
+1# (+
+
+36843*
+1 ("
+
+364035*
+1, (0
+
+364026*
+1# (+
+
+36826*
+1 (	
+
+36844*
+1 (	
+
+363326*
+1
+ (
+
+362744*
+1
+ (
+
+45850*
+1 ((
+
+454042*
+19 (A
+
+45826*
+1 ((
+
+454035*
+1B (F
+
+455123*
+10 (8
+
+455326*
+11 (8
+
+454026*
+19 (A
+
+45843*
+1 ('
+
+555923*
+1 (7
+
+556126*
+1 (
+
+556126*
+1 (#
+
+556126*
+1$ (/
+
+556126*
+10 (7
+
+553326*
+1	 (
+
+552744*
+1	 (
+
+552744*
+1 (
+
+553326*
+1 (
+
+552744*
+1 (

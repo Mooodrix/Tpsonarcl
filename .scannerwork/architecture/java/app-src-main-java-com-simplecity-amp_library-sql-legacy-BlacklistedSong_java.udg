@@ -1,0 +1,268 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701291*java2.B„	
+Q
+Lapp/src/main/java/com/simplecity/amp_library/sql/legacy/BlacklistedSong.java2
+	
+type3
+	
+MAIN4
+
+package6
+*
+%com.simplecity.amp_library.sql.legacy7
+:
+5com.simplecity.amp_library.sql.legacy.BlacklistedSong9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(37:2)14
+
+simple-name15
+
+BlacklistedSong16
+>
+8com.simplecity.amp_library.sql.legacy.BlacklistedSong.id18
+
+field19
+
+(7:5)-(7:20)20
+
+id21
+B
+<com.simplecity.amp_library.sql.legacy.BlacklistedSong.songId23
+
+(9:5)-(9:24)24
+
+songId25
+M
+Gcom.simplecity.amp_library.sql.legacy.BlacklistedSong#<init>(LCursor;)V27
+
+method28
+
+(11:5)-(14:6)29
+$
+Recovered#typeBindingLCursor;031
+
+unknown32
+
+	has param33
+
+calls34
+
+is type35
+
+
+uses36
+
+
+references37
+X
+Rcom.simplecity.amp_library.sql.legacy.BlacklistedSong#toString()Ljava/lang/String;39
+
+(16:5)-(19:6)40
+
+toString41
+W
+Qcom.simplecity.amp_library.sql.legacy.BlacklistedSong#equals(Ljava/lang/Object;)Z43
+
+(21:5)-(29:6)44
+
+equals45
+G
+Acom.simplecity.amp_library.sql.legacy.BlacklistedSong#hashCode()I47
+
+(31:5)-(36:6)48
+
+hashCode49J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j·
+M
+22G
+222319 *
+1	 	(28:5B$
+
+
+11
+12
+
+
+13
+24
+
+
+15
+25
+M
+26G
+262728 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+29
+
+
+15
+16
+M
+42G
+424328 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+30
+303132
+M
+38G
+383928 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+M
+46G
+464728 *
+1   (28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49r–
+
+263033*
+1 ("
+
+26834*
+1 (
+
+263035*
+1# ()
+
+263036*
+1 ("
+
+261737*
+1	 (
+
+262237*
+1	 (
+
+382237*
+1 (%
+
+42836*
+1 (
+
+42837*
+1 (
+
+42835*
+1 (
+
+42836*
+1	 (
+
+42836*
+1! (0
+
+421737*
+1 (
+
+421737*
+1 (
+
+422237*
+1! ('
+
+422237*
+10 (6
+
+461737*
+1! !(
+
+461737*
+1!# !(%
+
+462237*
+1"' "(-
+
+462237*
+1"1 "(7

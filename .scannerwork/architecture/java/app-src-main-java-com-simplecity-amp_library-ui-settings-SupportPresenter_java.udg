@@ -1,0 +1,584 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701893*java2.Bœ
+S
+Napp/src/main/java/com/simplecity/amp_library/ui/settings/SupportPresenter.java2
+	
+type3
+	
+MAIN4
+
+package6
++
+&com.simplecity.amp_library.ui.settings7
+<
+7com.simplecity.amp_library.ui.settings.SupportPresenter9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(66:2)14
+
+simple-name15
+
+SupportPresenter16
+4
+.com.simplecity.amp_library.ui.common.Presenter18
+
+unknown19
+
+extends20
+
+
+uses21
+)
+#Recovered#typeBindingLSupportView;023
+I
+Ccom.simplecity.amp_library.ui.settings.SupportPresenter.application25
+
+field26
+
+private27
+
+(15:5)-(15:44)28
+
+application29
+3
+-com.simplecity.amp_library.ShuttleApplication31
+
+is type32
+M
+Gcom.simplecity.amp_library.ui.settings.SupportPresenter.settingsManager34
+
+(17:5)-(17:45)35
+
+settingsManager36
+
+SettingsManager38
+à
+Åcom.simplecity.amp_library.ui.settings.SupportPresenter#<init>(Lcom/simplecity/amp_library/ShuttleApplication;LSettingsManager;)V40
+
+method41
+
+(19:5)-(23:6)42
+
+	has param43
+-
+'Recovered#typeBindingLSettingsManager;045
+
+Inject47
+
+annotated by48
+$
+Recovered#typeBindingLInject;050
+
+calls51
+
+
+references52
+V
+Pcom.simplecity.amp_library.ui.settings.SupportPresenter#bindView(LSupportView;)V54
+
+(25:5)-(30:6)55
+
+bindView56
+
+NonNull58
+%
+Recovered#typeBindingLNonNull;060
+R
+Lcom.simplecity.amp_library.ui.common.Presenter#bindView(Ljava/lang/Object;)V62
+N
+Hcom.simplecity.amp_library.ui.settings.SupportPresenter#setAppVersion()V64
+
+(32:5)-(37:6)65
+
+setAppVersion66
+
+SupportView68
+
+returns69
+P
+Jcom.simplecity.amp_library.ui.common.Presenter#getView()Ljava/lang/Object;71
+3
+-com.simplecity.amp_library.utils.ShuttleUtils73
+Å
+{com.simplecity.amp_library.utils.ShuttleUtils#isUpgraded(Lcom/simplecity/amp_library/ShuttleApplication;LSettingsManager;)Z75
+K
+Ecom.simplecity.amp_library.ui.settings.SupportPresenter#faqClicked()V77
+
+(39:5)-(46:6)78
+
+
+faqClicked79
+$
+Recovered#typeBindingLIntent;081
+L
+Fcom.simplecity.amp_library.ui.settings.SupportPresenter#helpClicked()V83
+
+(48:5)-(54:6)84
+
+helpClicked85
+L
+Fcom.simplecity.amp_library.ui.settings.SupportPresenter#rateClicked()V87
+
+(56:5)-(65:6)88
+
+rateClicked89
+
+Intent91
+e
+_com.simplecity.amp_library.utils.ShuttleUtils#getShuttleStoreIntent(Ljava/lang/String;)LIntent;93J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jï
+M
+39G
+394041 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+42
+
+
+15
+16
+M
+53G
+535441 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+55
+
+
+15
+56
+
+92
+929319
+M
+63G
+636441 *
+1   (28:5B$
+
+
+11
+27
+
+
+13
+65
+
+
+15
+66
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242526 *
+1  (+28:5B$
+
+
+11
+27
+
+
+13
+28
+
+
+15
+29
+
+57
+575819
+
+22
+222319
+
+72
+727319
+
+44
+444519
+
+46
+464719
+M
+86G
+868741 *
+18 8(28:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+89
+
+37
+373819
+
+61
+616219
+
+67
+676819
+
+49
+495019
+
+80
+808119
+M
+82G
+828341 *
+10 0(28:5B$
+
+
+11
+12
+
+
+13
+84
+
+
+15
+85
+M
+76G
+767741 *
+1' '(28:5B$
+
+
+11
+12
+
+
+13
+78
+
+
+15
+79
+
+90
+909119
+M
+33G
+333426 *
+1 (,28:5B$
+
+
+11
+27
+
+
+13
+35
+
+
+15
+36
+
+74
+747519
+
+30
+303119
+
+17
+171819
+
+70
+707119
+
+59
+596019rÇ
+
+81720*
+1' (=
+
+81721*
+1' (0
+
+82221*
+11 (<
+
+243032*
+1 (
+
+243021*
+1 (
+
+243021*
+1  (+
+
+333732*
+1 (
+
+333721*
+1 (
+
+333721*
+1 (,
+
+393043*
+1 (/
+
+394443*
+1= (L
+
+394648*
+1 (
+
+394921*
+1 (
+
+39851*
+1 (
+
+393032*
+10 (;
+
+393021*
+1 (/
+
+394432*
+1M (\
+
+394421*
+1= (L
+
+39821*
+1	 (
+
+39852*
+1	 (
+
+393021*
+1 (
+
+392452*
+1 (
+
+39821*
+1	 (
+
+39852*
+1	 (
+
+393721*
+1 (
+
+393352*
+1 (
+
+532243*
+1# (.
+
+532232*
+1/ (3
+
+535748*
+1 ("
+
+535921*
+1 ("
+
+532221*
+1# (.
+
+531752*
+1	 (
+
+536151*
+1 (
+
+53852*
+1	 (
+
+531721*
+1	 (
+
+53852*
+1	 (
+
+53852*
+1	 (
+
+536351*
+1	 (
+
+632232*
+1! !( 
+
+632221*
+1!	 !(
+
+636769*
+1!# !(*
+
+631752*
+1!# !(*
+
+637051*
+1!# !(*
+
+637252*
+1#Z #(q
+
+637451*
+1#g #(q
+
+637221*
+1#Z #(f
+
+633021*
+1#r #(}
+
+632452*
+1#r #(}
+
+633721*
+1# #(é
+
+633352*
+1# #(é
+
+768032*
+1( ((
+
+768021*
+1(	 ((
+
+762232*
+1* *( 
+
+762221*
+1*	 *(
+
+766769*
+1*# *(*
+
+761752*
+1*# *(*
+
+767051*
+1*# *(*
+
+828032*
+11 1(
+
+828021*
+11	 1(
+
+822232*
+12 2( 
+
+822221*
+12	 2(
+
+826769*
+12# 2(*
+
+821752*
+12# 2(*
+
+827051*
+12# 2(*
+
+863352*
+1:	 :(
+
+863721*
+1:	 :(
+
+863352*
+1:	 :(
+
+862232*
+1< <( 
+
+862221*
+1<	 <(
+
+866769*
+1<# <(*
+
+861752*
+1<# <(*
+
+867051*
+1<# <(*
+
+868032*
+1> >(
+
+868021*
+1> >(
+
+869069*
+1> >(?
+
+867252*
+1> >(?
+
+869251*
+1>* >(?
+
+867221*
+1> >()
+
+862452*
+1>@ >(K
+
+863021*
+1>@ >(K
+
+862452*
+1>@ >(K

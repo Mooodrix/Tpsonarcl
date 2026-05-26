@@ -1,0 +1,160 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791704367*java2.Bã
+J
+Eapp/src/main/java/com/simplecity/amp_library/interfaces/FileType.java2
+	
+type3
+	
+MAIN4
+
+package6
+*
+%com.simplecity.amp_library.interfaces7
+3
+.com.simplecity.amp_library.interfaces.FileType9
+
+
+annotation10
+
+access11
+
+public12
+
+
+full-range13
+
+(5:1)-(10:2)14
+
+simple-name15
+
+FileType16
+
+IntDef18
+
+unknown19
+
+annotated by20
+$
+Recovered#typeBindingLIntDef;022
+
+
+uses23
+;
+5com.simplecity.amp_library.interfaces.FileType.PARENT25
+
+
+references26
+;
+5com.simplecity.amp_library.interfaces.FileType.FOLDER28
+9
+3com.simplecity.amp_library.interfaces.FileType.FILE30
+
+field31
+
+(7:5)-(7:20)32
+
+PARENT33
+
+(8:5)-(8:20)34
+
+FOLDER35
+
+(9:5)-(9:18)36
+
+
+FILE37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÞ
+
+17
+171819
+M
+24G
+242531 *
+1	 (28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+
+21
+212219
+M
+29G
+293031 *
+1		 	(28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+M
+27G
+272831 *
+1	 (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+35
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16r‚
+
+81720*
+1 (=
+
+82123*
+1 (
+
+82426*
+1 (
+
+82726*
+1% (+
+
+82926*
+16 (:

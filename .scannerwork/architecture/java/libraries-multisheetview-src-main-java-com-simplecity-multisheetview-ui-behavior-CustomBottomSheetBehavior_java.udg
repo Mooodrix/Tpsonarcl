@@ -1,0 +1,350 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701738*java2.BÁ
+t
+olibraries/multisheetview/src/main/java/com/simplecity/multisheetview/ui/behavior/CustomBottomSheetBehavior.java2
+	
+type3
+	
+MAIN4
+
+package6
+.
+)com.simplecity.multisheetview.ui.behavior7
+H
+Ccom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(10:1)-(37:2)14
+
+simple-name15
+
+CustomBottomSheetBehavior16
+1
++Recovered#typeBindingLBottomSheetBehavior;018
+
+unknown19
+
+extends20
+
+
+View22
+
+	has param23
+
+V25
+
+
+uses26
+M
+Gcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior.TAG28
+
+field29
+
+private30
+
+(12:5)-(12:65)31
+	
+TAG32
+W
+Qcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior.allowDragging34
+
+(14:5)-(14:42)35
+
+allowDragging36
+S
+Mcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior#<init>()V38
+
+method39
+
+(16:5)-(17:6)40
+
+calls41
+j
+dcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior#<init>(LContext;LAttributeSet;)V43
+
+(19:5)-(21:6)44
+%
+Recovered#typeBindingLContext;046
+*
+$Recovered#typeBindingLAttributeSet;048
+
+is type49
+^
+Xcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior#setAllowDragging(Z)V51
+
+(23:5)-(25:6)52
+
+setAllowDragging53
+
+
+references54
+â
+Çcom.simplecity.multisheetview.ui.behavior.CustomBottomSheetBehavior#onInterceptTouchEvent(LCoordinatorLayout;LView;LMotionEvent;)Z56
+
+(27:5)-(34:6)57
+
+onInterceptTouchEvent58
+/
+)Recovered#typeBindingLCoordinatorLayout;060
+)
+#Recovered#typeBindingLMotionEvent;062
+
+BottomSheetBehavior64J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j√
+M
+55G
+555639 *
+1 ()28:5B$
+
+
+11
+12
+
+
+13
+57
+
+
+15
+58
+
+45
+454619
+M
+50G
+505139 *
+1 (!28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+27G
+272829 *
+1! ($28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+
+59
+596019
+
+17
+171819
+
+21
+212219
+M
+33G
+333429 *
+1 ("28:5B$
+
+
+11
+30
+
+
+13
+35
+
+
+15
+36
+
+63
+636419
+M
+42G
+424339 *
+1 (%28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+16
+
+24
+242519
+
+61
+616219
+G
+8B
+8910 *
+1
+ 
+(':5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+37G
+373839 *
+1 (%28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+16
+
+47
+474819rû
+
+81720*
+1
+@ 
+(V
+
+82123*
+1
+2 
+(6
+
+82426*
+1
+( 
+()
+
+82126*
+1
+2 
+(6
+
+81726*
+1
+@ 
+(S
+
+82426*
+1
+T 
+(U
+
+37841*
+1 (%
+
+424523*
+1& (-
+
+424723*
+17 (C
+
+42841*
+1 (%
+
+424549*
+1. (5
+
+424526*
+1& (-
+
+424749*
+1D (I
+
+424726*
+17 (C
+
+50826*
+1	 (
+
+50854*
+1	 (
+
+503354*
+1 (
+
+555923*
+1* (;
+
+552423*
+1D (E
+
+556123*
+1M (X
+
+555949*
+1< (B
+
+555926*
+1* (;
+
+552449*
+1F (K
+
+552426*
+1D (E
+
+556149*
+1Y (^
+
+556126*
+1M (X
+
+553354*
+1 (
+
+55854*
+1! !(
+
+556326*
+1! !(
+
+55854*
+1! !(

@@ -1,0 +1,42 @@
+
+Bcom.github.florent37.glidepalette.BitmapPalette#%field_initializerc
+Ylibraries\glidepalette\src\main\java\com\github\florent37\glidepalette\BitmapPalette.java (#"1*¶
+1
+__unknown_file (><
+=6 =(B
+%0java.util.LinkedList"java.util.LinkedListl
+j
+=2 =(D
+%1"java.util.LinkedList#<init>()V*8
+
+__unknown_file (
+
+%0java.util.LinkedList
+Š
+= =(E>1
+/com.github.florent37.glidepalette.BitmapPalette"	
+targets"__id*8
+
+__unknown_file (
+
+%0java.util.LinkedList<:
+>@ >(K
+%2java.util.ArrayList"java.util.ArrayListj
+h
+>< >(M
+%3"java.util.ArrayList#<init>()V*7
+
+__unknown_file (
+
+%2java.util.ArrayListŽ
+‹
+> >(N@1
+/com.github.florent37.glidepalette.BitmapPalette"
+	callbacks"__id*7
+
+__unknown_file (
+
+%2java.util.ArrayList"
+ ï(
+implicit returnB31
+/com.github.florent37.glidepalette.BitmapPalette

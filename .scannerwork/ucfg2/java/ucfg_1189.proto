@@ -1,0 +1,145 @@
+
+^com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#areItemsTheSame(II)Zv
+jlibraries\recycler-adapter\src\main\java\com\simplecityapps\recycler_adapter\adapter\ViewModelAdapter.javaÅ Å(&"startingBlock*ı
+2
+Ü< Ü(Cﬁ€
+
+Ü< Ü(S
+%4boolean",java.lang.Object#equals(Ljava/lang/Object;)Z*9
+
+__unknown_file (
+
+oldItemjava.lang.Object*9
+
+__unknown_file (
+
+newItemjava.lang.Object2equals(Ljava/lang/Object;)*
+1*
+startingBlock
+Å& Å(Pã
+à
+
+Ä Ä(
+%5"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*4
+
+__unknown_file (
+
+oldItemPositionintX
+V
+
+Å+ Å(:
+oldItemPositionint"__annotation*"
+
+__unknown_file (
+
+%5ã
+à
+
+Ä Ä(
+%6"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*4
+
+__unknown_file (
+
+newItemPositionintX
+V
+
+Å@ Å(O
+newItemPositionint"__annotation*"
+
+__unknown_file (
+
+%6*
+5*õ
+4
+Ü( Ü(/Å
+
+
+Ü( Ü(7
+%3boolean"	__compare*
+
+Ü0 Ü(2
+==*+
+
+Ü( Ü(/
+
+newItemjava.lang.Object*
+
+Ü3 Ü(7
+""*
+2
+1*˙
+5
+É É('¬ø
+
+É É(8
+%0java.lang.Object"icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#getOldItem(I)Ljava/lang/Object;*i
+
+__unknown_file (MK
+Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback*4
+
+__unknown_file (
+
+oldItemPositionint2getOldItem(I)g
+e
+
+É É(9
+oldItemjava.lang.Object"__id*4
+
+__unknown_file (
+
+%0java.lang.Object¬ø
+
+Ñ Ñ(8
+%1java.lang.Object"icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback#getNewItem(I)Ljava/lang/Object;*i
+
+__unknown_file (MK
+Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallback*4
+
+__unknown_file (
+
+newItemPositionint2getNewItem(I)g
+e
+
+Ñ Ñ(9
+newItemjava.lang.Object"__id*4
+
+__unknown_file (
+
+%1java.lang.ObjectÅ
+
+
+Ü Ü($
+%2boolean"	__compare*
+
+Ü Ü(
+==*+
+
+Ü Ü(
+
+oldItemjava.lang.Object*
+
+Ü  Ü($
+""*	
+2
+4
+1*%
+1
+Ü Ü(T"
+
+Ü Ü(T
+"":$
+
+Å' Å(;
+oldItemPositionint:$
+
+Å< Å(O
+newItemPositionintBMK
+Icom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter$DiffCallbackHX

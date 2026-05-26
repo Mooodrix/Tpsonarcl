@@ -1,0 +1,880 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791706890*java2.Bµ
+i
+dlibraries/navigation/src/main/java/test/com/androidnavigation/fragment/BaseNavigationController.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#test.com.androidnavigation.fragment7
+A
+<test.com.androidnavigation.fragment.BaseNavigationController9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(24:1)-(139:2)14
+
+simple-name15
+
+BaseNavigationController16
+,
+&Recovered#typeBindingLBaseController;018
+
+unknown19
+
+extends20
+2
+,Recovered#typeBindingLNavigationController;022
+
+
+implements23
+
+
+uses24
+&
+ Recovered#typeBindingLFragment;026
+F
+@test.com.androidnavigation.fragment.BaseNavigationController.TAG28
+
+field29
+
+private30
+
+(27:5)-(27:65)31
+	
+TAG32
+l
+ftest.com.androidnavigation.fragment.BaseNavigationController#getRootViewControllerInfo()LFragmentInfo;34
+
+method35
+
+(29:5)-(29:62)36
+
+getRootViewControllerInfo37
+
+FragmentInfo39
+
+returns40
+U
+Otest.com.androidnavigation.fragment.BaseNavigationController.backPressListeners42
+
+(31:5)-(31:76)43
+
+backPressListeners44
+/
+)Recovered#typeBindingLBackPressListener;046
+V
+Ptest.com.androidnavigation.fragment.BaseNavigationController#onCreate(LBundle;)V48
+
+(33:5)-(36:6)49
+
+onCreate50
+$
+Recovered#typeBindingLBundle;052
+
+	has param53
+
+is type54
+
+Nullable56
+
+annotated by57
+&
+ Recovered#typeBindingLNullable;059
+
+
+references60
+
+BaseController62
+z
+ttest.com.androidnavigation.fragment.BaseNavigationController#onCreateView(LLayoutInflater;LViewGroup;LBundle;)LView;64
+
+(38:5)-(42:6)65
+
+onCreateView66
+
+
+View68
+,
+&Recovered#typeBindingLLayoutInflater;070
+'
+!Recovered#typeBindingLViewGroup;072
+a
+[test.com.androidnavigation.fragment.BaseNavigationController#onViewCreated(LView;LBundle;)V74
+
+(44:5)-(51:6)75
+
+onViewCreated76
+"
+Recovered#typeBindingLView;078
+U
+Otest.com.androidnavigation.fragment.BaseNavigationController#addRootFragment()V80
+
+calls81
+
+	protected82
+
+(53:5)-(58:6)83
+
+addRootFragment84
+N
+Htest.com.androidnavigation.fragment.BaseNavigationController#onResume()V86
+
+(60:5)-(67:6)87
+
+onResume88
+:
+4test.com.androidnavigation.fragment.BackPressHandler90
+e
+_test.com.androidnavigation.fragment.BackPressHandler#addBackPressListener(LBackPressListener;)V92
+M
+Gtest.com.androidnavigation.fragment.BaseNavigationController#onPause()V94
+
+(69:5)-(76:6)95
+
+onPause96
+h
+btest.com.androidnavigation.fragment.BackPressHandler#removeBackPressListener(LBackPressListener;)V98
+W
+Ptest.com.androidnavigation.fragment.BaseNavigationController#consumeBackPress()Z100
+
+(78:5)-(93:6)101
+
+consumeBackPress102
+X
+Qtest.com.androidnavigation.fragment.BaseNavigationController#popViewController()V104
+Ö
+~test.com.androidnavigation.fragment.BaseNavigationController#pushViewController(LFragment;Ljava/lang/String;Ljava/util/List;)V106
+
+(95:5)-(109:6)107
+
+pushViewController108
+
+NonNull110
+&
+Recovered#typeBindingLNonNull;0112
+#
+Recovered#typeBindingLPair;0114
+2
++Recovered#typeBindingLFragmentTransaction;0116
+u
+ntest.com.androidnavigation.fragment.BaseNavigationController#pushViewController(LFragment;Ljava/lang/String;)V118
+
+(111:5)-(114:6)119
+
+(116:5)-(119:6)120
+
+popViewController121
+^
+Wtest.com.androidnavigation.fragment.BaseNavigationController#popToRootViewController()V123
+
+(121:5)-(124:6)124
+
+popToRootViewController125
+n
+gtest.com.androidnavigation.fragment.BaseNavigationController#addBackPressListener(LBackPressListener;)V127
+
+(126:5)-(131:6)128
+
+addBackPressListener129
+q
+jtest.com.androidnavigation.fragment.BaseNavigationController#removeBackPressListener(LBackPressListener;)V131
+
+(133:5)-(138:6)132
+
+removeBackPressListener133J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¯
+
+91
+919219
+P
+99J
+9910035 *
+1O O($28:5B&
+
+
+11
+12
+
+13
+101
+
+15
+102
+
+61
+616219
+M
+93G
+939435 *
+1F F(28:5B$
+
+
+11
+12
+
+
+13
+95
+
+
+15
+96
+
+115
+11511619
+
+38
+383919
+M
+41G
+414229 *
+1% (728:5B$
+
+
+11
+30
+
+
+13
+43
+
+
+15
+44
+
+71
+717219
+M
+79G
+798035 *
+15 5(#28:5B$
+
+
+11
+82
+
+
+13
+83
+
+
+15
+84
+R
+105K
+10510635 *
+1` `(#28:5B&
+
+
+11
+12
+
+13
+107
+
+15
+108
+R
+126K
+12612735 *
+1 (%28:5B&
+
+
+11
+12
+
+13
+128
+
+15
+129
+
+17
+171819
+
+58
+585919
+
+77
+777819
+
+45
+454619
+
+109
+10911019
+M
+27G
+272829 *
+1! ($28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+R
+117K
+11711835 *
+1p p(#28:5B&
+
+
+11
+12
+
+13
+119
+
+15
+108
+
+89
+899019
+
+25
+252619
+
+21
+212219
+M
+47G
+474835 *
+1" "(28:5B$
+
+
+11
+12
+
+
+13
+49
+
+
+15
+50
+M
+85G
+858635 *
+1= =(28:5B$
+
+
+11
+12
+
+
+13
+87
+
+
+15
+88
+M
+33G
+333435 *
+1" (;28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+T
+130M
+13013135 *
+1Ü Ü((28:5B&
+
+
+11
+12
+
+13
+132
+
+15
+133
+
+67
+676819
+M
+63G
+636435 *
+1( ((28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+M
+73G
+737435 *
+1- -(28:5B$
+
+
+11
+12
+
+
+13
+75
+
+
+15
+76
+
+113
+11311419
+
+51
+515219
+
+97
+979819
+G
+8B
+8910 *
+1 (/:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+R
+103K
+10310435 *
+1u u("28:5B&
+
+
+11
+12
+
+13
+120
+
+15
+121
+
+69
+697019
+R
+122K
+12212335 *
+1z z((28:5B&
+
+
+11
+12
+
+13
+124
+
+15
+125
+
+55
+555619
+
+111
+11111219rŒ
+
+81720*
+18 (F
+
+82123*
+1 (2
+
+81724*
+18 (F
+
+82124*
+1 ((
+
+82524*
+1) (1
+
+333840*
+1 (!
+
+333824*
+1 (!
+
+414524*
+1 (#
+
+475153*
+1"$ "(*
+
+475154*
+1"+ "(=
+
+475557*
+1" "(#
+
+475824*
+1" "(#
+
+475124*
+1"$ "(*
+
+47860*
+1#	 #(
+
+476124*
+1#	 #(
+
+47860*
+1#	 #(
+
+636740*
+1( ((
+
+636953*
+1( ((,
+
+637153*
+1(A ((J
+
+635153*
+1(` ((f
+
+635557*
+1& &(
+
+635824*
+1& &(
+
+636724*
+1( ((
+
+636954*
+1(- ((5
+
+636924*
+1( ((,
+
+637154*
+1(K ((T
+
+635557*
+1(7 ((@
+
+635824*
+1(8 ((@
+
+637124*
+1(A ((J
+
+635154*
+1(g ((y
+
+635557*
+1(V ((_
+
+635824*
+1(W ((_
+
+635124*
+1(` ((f
+
+737753*
+1- -(#
+
+735153*
+1-4 -(:
+
+737754*
+1-$ -((
+
+737724*
+1- -(#
+
+735154*
+1-; -(M
+
+735557*
+1-* -(3
+
+735824*
+1-+ -(3
+
+735124*
+1-4 -(:
+
+73860*
+1.	 .(
+
+736124*
+1.	 .(
+
+73860*
+1.	 .(
+
+73860*
+11 1(
+
+737981*
+11 1(
+
+793840*
+18* 8(C
+
+79860*
+18* 8(C
+
+793381*
+18* 8(C
+
+793840*
+18i 8(Ç
+
+79860*
+18i 8(Ç
+
+793381*
+18i 8(Ç
+
+85860*
+1>	 >(
+
+856124*
+1>	 >(
+
+85860*
+1>	 >(
+
+858924*
+1@& @(6
+
+858960*
+1A A(D
+
+859181*
+1A0 A(D
+
+858924*
+1A A(
+
+85824*
+1AE A(I
+
+85860*
+1AE A(I
+
+93860*
+1G	 G(
+
+936124*
+1G	 G(
+
+93860*
+1G	 G(
+
+938924*
+1I& I(6
+
+938960*
+1J J(G
+
+939781*
+1J0 J(G
+
+938924*
+1J J(
+
+93824*
+1JH J(L
+
+93860*
+1JH J(L
+
+994160*
+1Q Q((
+
+994160*
+1Q Q((
+
+994160*
+1R R(#
+
+994160*
+1R R(#
+
+99860*
+1X X(
+
+9910381*
+1X X(
+
+1052553*
+1`- `(5
+
+1052554*
+1`6 `(>
+
+10510957*
+1`$ `(,
+
+10511124*
+1`% `(,
+
+1052524*
+1`- `(5
+
+1055557*
+1`@ `(I
+
+1055824*
+1`A `(I
+
+1055557*
+1`V `(_
+
+1055824*
+1`W `(_
+
+10511324*
+1`e `(i
+
+1057724*
+1`j `(n
+
+10511554*
+1a a(0
+
+10511524*
+1a	 a(
+
+10511354*
+1e% e()
+
+10511324*
+1e e(
+
+1057724*
+1e e(
+
+1172553*
+1p- p(5
+
+1172554*
+1p6 p(@
+
+11710957*
+1p$ p(,
+
+11711124*
+1p% p(,
+
+1172524*
+1p- p(5
+
+1175557*
+1pB p(K
+
+1175824*
+1pC p(K
+
+117860*
+1q	 q(
+
+11710581*
+1q	 q(
+
+1264553*
+1/ (@
+
+1264554*
+1A (I
+
+12610957*
+1& (.
+
+12611124*
+1' (.
+
+1264524*
+1/ (@
+
+1264160*
+1Ä Ä( 
+
+1264160*
+1Ä Ä( 
+
+1264160*
+1Å Å(
+
+1264160*
+1Å Å(
+
+1304553*
+1Ü2 Ü(C
+
+1304554*
+1ÜD Ü(L
+
+13010957*
+1Ü) Ü(1
+
+13011124*
+1Ü* Ü(1
+
+1304524*
+1Ü2 Ü(C
+
+1304160*
+1á á(
+
+1304160*
+1á á(
+
+1304160*
+1à à(
+
+1304160*
+1à à(

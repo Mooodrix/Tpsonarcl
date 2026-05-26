@@ -1,0 +1,299 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791699905*java2.Bò
+a
+\libraries/navigation/src/main/java/test/com/androidnavigation/base/NavigationController.java2
+	
+type3
+	
+MAIN4
+
+package6
+$
+test.com.androidnavigation.base7
+9
+4test.com.androidnavigation.base.NavigationController9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(49:2)14
+
+simple-name15
+
+NavigationController16
+(
+"Recovered#typeBindingLController;018
+
+unknown19
+
+
+implements20
+.
+(Recovered#typeBindingLBackPressHandler;022
+/
+)Recovered#typeBindingLBackPressListener;024
+
+
+uses25
+N
+Htest.com.androidnavigation.base.NavigationController#consumeBackPress()Z27
+
+method28
+
+(20:5)-(21:32)29
+
+consumeBackPress30
+t
+ntest.com.androidnavigation.base.NavigationController#pushViewController(Ljava/lang/Object;Ljava/lang/String;)V32
+
+(29:5)-(29:74)33
+
+pushViewController34
+
+T36
+
+	has param37
+
+is type38
+
+NonNull40
+
+annotated by41
+%
+Recovered#typeBindingLNonNull;043
+
+Nullable45
+&
+ Recovered#typeBindingLNullable;047
+„
+~test.com.androidnavigation.base.NavigationController#pushViewController(Ljava/lang/Object;Ljava/lang/String;Ljava/util/List;)V49
+
+(38:5)-(38:121)50
+"
+Recovered#typeBindingLPair;052
+"
+Recovered#typeBindingLView;054
+O
+Itest.com.androidnavigation.base.NavigationController#popViewController()V56
+
+(43:5)-(43:30)57
+
+popViewController58
+U
+Otest.com.androidnavigation.base.NavigationController#popToRootViewController()V60
+
+(48:5)-(48:36)61
+
+popToRootViewController62J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jœ
+M
+55G
+555628 *
+1+
+ +(28:5B$
+
+
+11
+12
+
+
+13
+57
+
+
+15
+58
+M
+59G
+596028 *
+10
+ 0(!28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+
+17
+171819
+M
+26G
+262728 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+29
+
+
+15
+30
+M
+48G
+484928 *
+1&
+ &(28:5B$
+
+
+11
+12
+
+
+13
+50
+
+
+15
+34
+
+51
+515219
+G
+8B
+8910 *
+1 (&:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+35
+353619
+
+46
+464719
+
+21
+212219
+
+53
+535419
+
+23
+232419
+
+39
+394019
+M
+31G
+313228 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+33
+
+
+15
+34
+
+42
+424319
+
+44
+444519rÌ
+
+81720*
+12 (?
+
+82120*
+1A (Q
+
+82320*
+1S (d
+
+81725*
+12 (<
+
+82125*
+1A (Q
+
+82325*
+1S (d
+
+313537*
+1& ('
+
+313538*
+1( (2
+
+313941*
+1 (%
+
+314225*
+1 (%
+
+314441*
+14 (=
+
+314625*
+15 (=
+
+483537*
+1&& &('
+
+483538*
+1&( &(2
+
+483941*
+1& &(%
+
+484225*
+1& &(%
+
+484441*
+1&4 &(=
+
+484625*
+1&5 &(=
+
+483941*
+1&J &(R
+
+484225*
+1&K &(R
+
+485125*
+1&X &(\
+
+485325*
+1&] &(a

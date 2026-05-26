@@ -1,0 +1,462 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791709024*java2.B
+U
+Papp/src/main/java/com/simplecity/amp_library/ui/widgets/WidgetProviderSmall.java2
+	
+type3
+	
+MAIN4
+
+package6
+*
+%com.simplecity.amp_library.ui.widgets7
+>
+9com.simplecity.amp_library.ui.widgets.WidgetProviderSmall9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(18:1)-(181:2)14
+
+simple-name15
+
+WidgetProviderSmall16
+0
+*Recovered#typeBindingLBaseWidgetProvider;018
+
+unknown19
+
+extends20
+
+	Singleton22
+
+annotated by23
+'
+!Recovered#typeBindingLSingleton;025
+
+
+uses26
+C
+=com.simplecity.amp_library.ui.widgets.WidgetProviderSmall.TAG28
+
+field29
+
+private30
+
+(21:5)-(21:64)31
+	
+TAG32
+S
+Mcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall.ARG_SMALL_LAYOUT_ID34
+
+(23:5)-(23:80)35
+
+ARG_SMALL_LAYOUT_ID36
+R
+Lcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall.CMDAPPWIDGETUPDATE38
+
+(25:5)-(25:77)39
+
+CMDAPPWIDGETUPDATE40
+I
+Ccom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#<init>()V42
+
+method43
+
+(27:5)-(29:6)44
+
+Inject46
+$
+Recovered#typeBindingLInject;048
+
+calls49
+j
+dcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getUpdateCommandString()Ljava/lang/String;51
+
+(31:5)-(34:6)52
+
+getUpdateCommandString53
+
+
+references54
+e
+_com.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getLayoutIdString()Ljava/lang/String;56
+
+(36:5)-(39:6)57
+
+getLayoutIdString58
+T
+Ncom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getWidgetLayoutId()I60
+
+(41:5)-(44:6)61
+
+getWidgetLayoutId62
+P
+Jcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#getRootViewId()I64
+
+(46:5)-(49:6)65
+
+getRootViewId66
+p
+jcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#initialiseWidget(LContext;LSharedPreferences;I)V68
+
+	protected69
+
+(51:5)-(77:6)70
+
+initialiseWidget71
+%
+Recovered#typeBindingLContext;073
+
+	has param74
+/
+)Recovered#typeBindingLSharedPreferences;076
+
+is type77
+'
+!Recovered#typeBindingLResources;079
+)
+#Recovered#typeBindingLRemoteViews;081
+m
+gcom.simplecity.amp_library.ui.widgets.WidgetProviderSmall#update(LMusicService;LSharedPreferences;[IZ)V83
+
+(79:5)-(180:6)84
+
+update85
+*
+$Recovered#typeBindingLMusicService;087
+"
+Recovered#typeBindingLSong;089J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jª
+M
+33G
+333429 *
+1  (328:5B$
+
+
+11
+12
+
+
+13
+35
+
+
+15
+36
+
+45
+454619
+M
+67G
+676843 *
+13 3($28:5B$
+
+
+11
+69
+
+
+13
+70
+
+
+15
+71
+
+72
+727319
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+17
+171819
+M
+27G
+272829 *
+1! ($28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+M
+55G
+555643 *
+1% %($28:5B$
+
+
+11
+12
+
+
+13
+57
+
+
+15
+58
+
+47
+474819
+
+86
+868719
+
+88
+888919
+M
+41G
+414243 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+16
+M
+50G
+505143 *
+1   ()28:5B$
+
+
+11
+12
+
+
+13
+52
+
+
+15
+53
+M
+82G
+828343 *
+1O O(28:5B$
+
+
+11
+12
+
+
+13
+84
+
+
+15
+85
+M
+37G
+373829 *
+1  (228:5B$
+
+
+11
+12
+
+
+13
+39
+
+
+15
+40
+
+78
+787919
+
+21
+212219
+M
+59G
+596043 *
+1* *(!28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+M
+63G
+636443 *
+1/ /(28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+
+24
+242519
+
+75
+757619
+
+80
+808119r…
+
+81720*
+1* (<
+
+82123*
+1 (
+
+82426*
+1 (
+
+81726*
+1* (<
+
+414523*
+1 (
+
+414726*
+1 (
+
+41849*
+1 (
+
+503754*
+1! !("
+
+553354*
+1& &(#
+
+677274*
+13% 3(,
+
+677574*
+136 3(G
+
+677277*
+13- 3(4
+
+677226*
+13% 3(,
+
+677577*
+13H 3(Y
+
+677526*
+136 3(G
+
+677877*
+14 4(
+
+677826*
+14 4(
+
+678077*
+15 5( 
+
+678026*
+15 5(
+
+67854*
+1K3 K(@
+
+676349*
+1K3 K(@
+
+828674*
+1O O($
+
+827574*
+1O. O(?
+
+828677*
+1O% O(,
+
+828626*
+1O O($
+
+827577*
+1O@ O(Q
+
+827526*
+1O. O(?
+
+823354*
+1Y2 Y(E
+
+827877*
+1[ [( 
+
+827826*
+1[ [(
+
+828077*
+1\ \($
+
+828026*
+1\ \(
+
+828877*
+1b b(
+
+828826*
+1b b(
+
+82854*
+1™7 ™(D
+
+826349*
+1™7 ™(D

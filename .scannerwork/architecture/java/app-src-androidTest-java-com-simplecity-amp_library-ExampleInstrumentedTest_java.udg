@@ -1,0 +1,143 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791700049*java2.B“
+U
+Papp/src/androidTest/java/com/simplecity/amp_library/ExampleInstrumentedTest.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.simplecity.amp_library7
+7
+2com.simplecity.amp_library.ExampleInstrumentedTest9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(17:1)-(29:2)14
+
+simple-name15
+
+ExampleInstrumentedTest16
+
+RunWith18
+
+unknown19
+
+annotated by20
+%
+Recovered#typeBindingLRunWith;022
+
+
+uses23
++
+%Recovered#typeBindingLAndroidJUnit4;025
+I
+Ccom.simplecity.amp_library.ExampleInstrumentedTest#useAppContext()V27
+
+method28
+
+(19:5)-(28:6)29
+
+useAppContext30
+
+
+Test32
+"
+Recovered#typeBindingLTest;034
+%
+Recovered#typeBindingLContext;036
+
+is type37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jê
+
+21
+212219
+
+35
+353619
+M
+26G
+262728 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+29
+
+
+15
+30
+
+31
+313219
+G
+8B
+8910 *
+1 (%:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+24
+242519
+
+33
+333419
+
+17
+171819r∫
+
+81720*
+1 (
+
+82123*
+1 (	
+
+82423*
+1
+ (
+
+263120*
+1 (
+
+
+263323*
+1 (
+
+
+263537*
+1 (
+
+263523*
+1	 (

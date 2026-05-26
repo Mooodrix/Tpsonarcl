@@ -1,0 +1,32 @@
+
+Gcom.simplecity.amp_library.playback.PlaybackManager#getNextPosition(Z)IV
+Japp\src\main\java\com\simplecity\amp_library\playback\PlaybackManager.javaÛ Û("1*Þ
+1
+Ü Ü(´
+±
+
+Ü Ü(6
+%00com.simplecity.amp_library.playback.QueueManager"__id*e
+
+__unknown_file (I*G5
+3com.simplecity.amp_library.playback.PlaybackManager"
+queueManagerú÷
+
+Ü Ü(2	
+%1int"Dcom.simplecity.amp_library.playback.QueueManager#getNextPosition(Z)I*T
+
+__unknown_file (8
+6
+%00com.simplecity.amp_library.playback.QueueManager*.
+
+__unknown_file (
+
+forceboolean2getNextPosition(Z)"
+
+Ü Ü(3
+	
+%1int:
+
+Û  Û(-
+forcebooleanB75
+3com.simplecity.amp_library.playback.PlaybackManagerX

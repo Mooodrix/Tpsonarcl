@@ -1,0 +1,1042 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791698218*java2.B™!
+H
+Capp/src/main/java/com/simplecity/amp_library/model/AlbumArtist.java2
+	
+type3
+	
+MAIN4
+
+package6
+%
+ com.simplecity.amp_library.model7
+1
+,com.simplecity.amp_library.model.AlbumArtist9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(21:1)-(164:2)14
+
+simple-name15
+
+AlbumArtist16
+-
+'Recovered#typeBindingLArtworkProvider;018
+
+unknown19
+
+
+implements20
+/
+)com.simplecity.amp_library.model.Sortable22
+
+
+uses23
+7
+1com.simplecity.amp_library.model.AlbumArtist.name25
+
+field26
+
+(27:5)-(27:24)27
+
+
+name28
+9
+3com.simplecity.amp_library.model.AlbumArtist.albums30
+
+(29:5)-(29:51)31
+
+albums32
+,
+&com.simplecity.amp_library.model.Album34
+:
+4com.simplecity.amp_library.model.AlbumArtist.sortKey36
+
+private37
+
+(31:5)-(31:28)38
+
+sortKey39
+^
+Xcom.simplecity.amp_library.model.AlbumArtist#<init>(Ljava/lang/String;Ljava/util/List;)V41
+
+method42
+
+(33:5)-(36:6)43
+
+calls44
+
+
+references45
+g
+acom.simplecity.amp_library.model.AlbumArtist#getSongsSingle(LRepository/SongsRepository;)LSingle;47
+
+(38:5)-(43:6)48
+
+getSongsSingle49
+
+Single51
+
+returns52
+(
+"Recovered#typeBindingLRepository;054
+
+	has param55
+"
+Recovered#typeBindingLSong;057
+
+is type58
+Q
+Kcom.simplecity.amp_library.model.AlbumArtist#getSortKey()Ljava/lang/String;60
+
+(45:5)-(51:6)61
+
+
+getSortKey62
+@
+:com.simplecity.amp_library.model.AlbumArtist#setSortKey()V64
+
+(53:5)-(56:6)65
+
+
+setSortKey66
+T
+Ncom.simplecity.amp_library.model.AlbumArtist#getArtworkKey()Ljava/lang/String;68
+
+(58:5)-(62:6)69
+
+getArtworkKey70
+
+NonNull72
+
+annotated by73
+%
+Recovered#typeBindingLNonNull;075
+:
+4com.simplecity.amp_library.model.AlbumArtist$Builder77
+
+(64:5)-(86:6)78
+
+Builder79
+?
+9com.simplecity.amp_library.model.AlbumArtist$Builder.name81
+
+(65:9)-(65:29)82
+A
+;com.simplecity.amp_library.model.AlbumArtist$Builder.albums84
+
+(66:9)-(66:56)85
+Š
+ƒcom.simplecity.amp_library.model.AlbumArtist$Builder#name(Ljava/lang/String;)Lcom/simplecity/amp_library/model/AlbumArtist$Builder;87
+
+(68:9)-(71:10)88
+Š
+ƒcom.simplecity.amp_library.model.AlbumArtist$Builder#albums(Ljava/util/List;)Lcom/simplecity/amp_library/model/AlbumArtist$Builder;90
+
+(73:9)-(76:10)91
+¡
+šcom.simplecity.amp_library.model.AlbumArtist$Builder#album(Lcom/simplecity/amp_library/model/Album;)Lcom/simplecity/amp_library/model/AlbumArtist$Builder;93
+
+(78:9)-(81:10)94
+
+album95
+p
+jcom.simplecity.amp_library.model.AlbumArtist$Builder#build()Lcom/simplecity/amp_library/model/AlbumArtist;97
+
+(83:9)-(85:10)98
+
+build99
+C
+<com.simplecity.amp_library.model.AlbumArtist#getNumAlbums()I101
+
+(88:5)-(90:6)102
+
+getNumAlbums103
+B
+;com.simplecity.amp_library.model.AlbumArtist#getNumSongs()I105
+
+(92:5)-(98:6)106
+
+getNumSongs107
+6
+/com.simplecity.amp_library.model.Album.numSongs109
+P
+Icom.simplecity.amp_library.model.AlbumArtist#toString()Ljava/lang/String;111
+
+(100:5)-(106:6)112
+
+toString113
+O
+Hcom.simplecity.amp_library.model.AlbumArtist#equals(Ljava/lang/Object;)Z115
+
+(108:5)-(117:6)116
+
+equals117
+?
+8com.simplecity.amp_library.model.AlbumArtist#hashCode()I119
+
+(119:5)-(124:6)120
+
+hashCode121
+[
+Tcom.simplecity.amp_library.model.AlbumArtist#getRemoteArtworkUrl()Ljava/lang/String;123
+
+(126:5)-(134:6)124
+
+getRemoteArtworkUrl125
+
+Nullable127
+'
+ Recovered#typeBindingLNullable;0129
+h
+acom.simplecity.amp_library.model.AlbumArtist#getMediaStoreArtwork(LContext;)Ljava/io/InputStream;131
+
+(136:5)-(140:6)132
+
+getMediaStoreArtwork133
+&
+Recovered#typeBindingLContext;0135
+[
+Tcom.simplecity.amp_library.model.AlbumArtist#getFolderArtwork()Ljava/io/InputStream;137
+
+(142:5)-(146:6)138
+
+getFolderArtwork139
+X
+Qcom.simplecity.amp_library.model.AlbumArtist#getTagArtwork()Ljava/io/InputStream;141
+
+(148:5)-(152:6)142
+
+getTagArtwork143
+[
+Tcom.simplecity.amp_library.model.AlbumArtist#getFolderArtworkFiles()Ljava/util/List;145
+
+(154:5)-(158:6)146
+
+getFolderArtworkFiles147
+n
+gcom.simplecity.amp_library.model.AlbumArtist#compareTo(Lcom/simplecity/amp_library/model/AlbumArtist;)I149
+
+(160:5)-(163:6)150
+
+	compareTo151J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j”
+
+134
+13413519
+T
+144M
+14414542 *
+1œ œ(,28:5B&
+
+
+11
+12
+
+13
+146
+
+15
+147
+N
+86H
+868742 *
+1D D(276:5B$
+
+
+11
+12
+
+
+13
+88
+
+
+15
+28
+
+33
+333419
+R
+114K
+11411542 *
+1m m(28:5B&
+
+
+11
+12
+
+13
+116
+
+15
+117
+T
+140M
+14014142 *
+1– –(%28:5B&
+
+
+11
+12
+
+13
+142
+
+15
+143
+M
+76G
+767710 *
+1@ @( 28:5B$
+
+
+11
+12
+
+
+13
+78
+
+
+15
+79
+R
+100K
+10010142 *
+1X X(28:5B&
+
+
+11
+12
+
+13
+102
+
+15
+103
+T
+122M
+12212342 *
+1€ €(&28:5B&
+
+
+11
+12
+
+13
+124
+
+15
+125
+M
+59G
+596042 *
+1. .(28:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+M
+35G
+353626 *
+1 (28:5B$
+
+
+11
+37
+
+
+13
+38
+
+
+15
+39
+
+17
+171819
+
+56
+565719
+R
+104K
+10410542 *
+1\ \(28:5B&
+
+
+11
+12
+
+13
+106
+
+15
+107
+M
+40G
+404142 *
+1! !(28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+16
+N
+80H
+808126 *
+1A A(276:5B$
+
+
+11
+37
+
+
+13
+82
+
+
+15
+28
+
+21
+212219
+M
+46G
+464742 *
+1& &(-28:5B$
+
+
+11
+12
+
+
+13
+48
+
+
+15
+49
+M
+24G
+242526 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+128
+12812919
+
+71
+717219
+
+53
+535419
+N
+96H
+969742 *
+1S S(!276:5B$
+
+
+11
+12
+
+
+13
+98
+
+
+15
+99
+T
+136M
+13613742 *
+1 ((28:5B&
+
+
+11
+12
+
+13
+138
+
+15
+139
+
+108
+10810919
+N
+83H
+838426 *
+1B B(#276:5B$
+
+
+11
+37
+
+
+13
+85
+
+
+15
+32
+R
+118K
+11811942 *
+1x x(28:5B&
+
+
+11
+12
+
+13
+120
+
+15
+121
+N
+89H
+899042 *
+1I I(276:5B$
+
+
+11
+12
+
+
+13
+91
+
+
+15
+32
+N
+92H
+929342 *
+1N N(276:5B$
+
+
+11
+12
+
+
+13
+94
+
+
+15
+95
+T
+130M
+13013142 *
+1Š Š(,28:5B&
+
+
+11
+12
+
+13
+132
+
+15
+133
+T
+148M
+14814942 *
+1¡ ¡(28:5B&
+
+
+11
+12
+
+13
+150
+
+15
+151
+R
+110K
+11011142 *
+1e e(28:5B&
+
+
+11
+12
+
+13
+112
+
+15
+113
+
+50
+505119
+M
+29G
+293026 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+31
+
+
+15
+32
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+67G
+676842 *
+1< <( 28:5B$
+
+
+11
+12
+
+
+13
+69
+
+
+15
+70
+M
+63G
+636442 *
+16 6(28:5B$
+
+
+11
+12
+
+
+13
+65
+
+
+15
+66
+
+74
+747519
+
+126
+12612719râ
+
+81720*
+1	 (
+
+82120*
+1	 (
+
+81723*
+1	 (
+
+82123*
+1	 (
+
+293323*
+1 (
+
+40844*
+1! !(
+
+403323*
+1!* !(/
+
+40823*
+1"	 "(
+
+40845*
+1"	 "(
+
+402445*
+1" "(
+
+40823*
+1#	 #(
+
+40845*
+1#	 #(
+
+402945*
+1# #(
+
+465052*
+1& &(
+
+465355*
+1&. &(H
+
+465023*
+1& &(
+
+465623*
+1& &(
+
+465358*
+1&I &(X
+
+465323*
+1&. &(8
+
+465323*
+1&9 &(H
+
+593545*
+1/ /(
+
+59845*
+10 0(
+
+596344*
+10 0(
+
+593545*
+12 2(
+
+633545*
+17	 7(
+
+632445*
+17& 7(*
+
+677173*
+1; ;(
+
+677423*
+1; ;(
+
+672445*
+1= =(
+
+833323*
+1B B(
+
+867652*
+1D D(
+
+867623*
+1D D(
+
+867645*
+1D D(
+
+867623*
+1E E(
+
+867645*
+1E E(
+
+868045*
+1E E(
+
+867623*
+1F F(
+
+867645*
+1F F(
+
+897652*
+1I I(
+
+897623*
+1I I(
+
+897645*
+1I I(
+
+893323*
+1I$ I()
+
+897623*
+1J J(
+
+897645*
+1J J(
+
+898345*
+1J J(
+
+897623*
+1K K(
+
+897645*
+1K K(
+
+927652*
+1N N(
+
+923355*
+1N N(#
+
+927623*
+1N N(
+
+927645*
+1N N(
+
+923358*
+1N$ N()
+
+923323*
+1N N(#
+
+927623*
+1O O(
+
+927645*
+1O O(
+
+928345*
+1O O(
+
+927623*
+1P P(
+
+927645*
+1P P(
+
+96852*
+1S S(
+
+96823*
+1S S(
+
+96844*
+1T T(#
+
+967623*
+1T$ T((
+
+967645*
+1T$ T((
+
+968045*
+1T) T(-
+
+967623*
+1T/ T(3
+
+967645*
+1T/ T(3
+
+968345*
+1T4 T(:
+
+1002945*
+1Y Y(
+
+1002945*
+1Y Y(
+
+1043358*
+1^ ^(
+
+1043323*
+1^ ^(
+
+1042945*
+1^ ^("
+
+10410845*
+1_ _('
+
+1102445*
+1g g( 
+
+1102945*
+1h h(%
+
+114823*
+1n n(
+
+114845*
+1n n(
+
+114858*
+1q q(
+
+114823*
+1q	 q(
+
+114823*
+1q q((
+
+1142445*
+1s s(
+
+1142445*
+1s s(!
+
+1142445*
+1s s(!
+
+1142445*
+1s. s(2
+
+1142445*
+1s; s(?
+
+1142945*
+1t t(
+
+1142945*
+1t! t('
+
+1142945*
+1t! t('
+
+1142945*
+1t4 t(:
+
+1142945*
+1tC t(I
+
+1182445*
+1y y(
+
+1182445*
+1y% y()
+
+1182445*
+1y% y()
+
+1182945*
+1z! z('
+
+1182945*
+1z2 z(8
+
+1182945*
+1z2 z(8
+
+12212673*
+1~ ~(
+
+12212823*
+1~ ~(
+
+1222445*
+1‚h ‚(l
+
+13013455*
+1Š- Š(4
+
+13012673*
+1ˆ ˆ(
+
+13012823*
+1ˆ ˆ(
+
+13013458*
+1Š5 Š(<
+
+13013423*
+1Š- Š(4
+
+13612673*
+1Ž Ž(
+
+13612823*
+1Ž Ž(
+
+14012673*
+1” ”(
+
+14012823*
+1” ”(
+
+14412673*
+1š š(
+
+14412823*
+1š š(
+
+148855*
+1¡# ¡(.
+
+148858*
+1¡/ ¡(:
+
+1487173*
+1¡ ¡("
+
+1487423*
+1¡ ¡("
+
+148823*
+1¡# ¡(.
+
+148845*
+1¢( ¢(2
+
+1485944*
+1¢( ¢(2
+
+148845*
+1¢6 ¢(L
+
+1485944*
+1¢B ¢(L

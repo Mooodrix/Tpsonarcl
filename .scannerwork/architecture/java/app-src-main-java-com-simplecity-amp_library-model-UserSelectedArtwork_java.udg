@@ -1,0 +1,216 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791704207*java2.B™
+P
+Kapp/src/main/java/com/simplecity/amp_library/model/UserSelectedArtwork.java2
+	
+type3
+	
+MAIN4
+
+package6
+%
+ com.simplecity.amp_library.model7
+9
+4com.simplecity.amp_library.model.UserSelectedArtwork9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(21:2)14
+
+simple-name15
+
+UserSelectedArtwork16
+?
+9com.simplecity.amp_library.model.UserSelectedArtwork.type18
+
+field19
+
+(5:5)-(6:21)20
+
+ArtworkProvider.Type22
+
+unknown23
+
+annotated by24
+-
+'Recovered#typeBindingLArtworkProvider;026
+
+
+uses27
+?
+9com.simplecity.amp_library.model.UserSelectedArtwork.path29
+
+(7:5)-(7:24)30
+
+
+path31
+W
+Qcom.simplecity.amp_library.model.UserSelectedArtwork#<init>(ILjava/lang/String;)V33
+
+method34
+
+(9:5)-(12:6)35
+
+calls36
+
+
+references37
+W
+Qcom.simplecity.amp_library.model.UserSelectedArtwork#toString()Ljava/lang/String;39
+
+(14:5)-(20:6)40
+
+toString41J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¨
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+L
+17F
+171819 *
+1 (28:5B#
+
+
+11
+12
+
+
+13
+20
+	
+15
+3
+
+21
+212223
+M
+38G
+383934 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+32G
+323334 *
+1	 	(28:5B$
+
+
+11
+12
+
+
+13
+35
+
+
+15
+16
+
+25
+252623
+M
+28G
+282919 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31rê
+
+172124*
+1 (
+
+172527*
+1 (
+
+172527*
+1 (
+
+32836*
+1	 	(
+
+322124*
+1	  	(5
+
+322527*
+1	! 	(0
+
+322527*
+1	1 	(5
+
+32827*
+1
+	 
+(
+
+32837*
+1
+	 
+(
+
+321737*
+1
+ 
+(
+
+32827*
+1	 (
+
+32837*
+1	 (
+
+322837*
+1 (
+
+381737*
+1 (
+
+382837*
+1 ("

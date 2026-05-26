@@ -1,0 +1,697 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791704001*java2.BÀ
+_
+Zapp/src/main/java/com/simplecity/amp_library/ui/views/multisheet/CustomMultiSheetView.java2
+	
+type3
+	
+MAIN4
+
+package6
+3
+.com.simplecity.amp_library.ui.views.multisheet7
+H
+Ccom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(16:1)-(99:2)14
+
+simple-name15
+
+CustomMultiSheetView16
+,
+&Recovered#typeBindingLMultiSheetView;018
+
+unknown19
+
+extends20
+
+
+uses21
+M
+Gcom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.TAG23
+
+field24
+
+private25
+
+(18:5)-(18:62)26
+	
+TAG27
+^
+Xcom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.multiSheetEventRelay29
+
+	protected30
+
+(20:5)-(20:47)31
+
+multiSheetEventRelay32
+I
+Ccom.simplecity.amp_library.ui.views.multisheet.MultiSheetEventRelay34
+
+is type35
+c
+]com.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.multiSheetSlideEventRelay37
+
+(22:5)-(22:57)38
+
+multiSheetSlideEventRelay39
+
+MultiSheetSlideEventRelay41
+U
+Ocom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.disposables43
+
+(24:5)-(24:45)44
+
+disposables45
+
+CompositeDisposable47
+T
+Ncom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.sheet1Lock49
+
+(26:5)-(26:63)50
+
+
+sheet1Lock51
+"
+DrawerLockManager.DrawerLock53
+/
+)Recovered#typeBindingLDrawerLockManager;055
+T
+Ncom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView.sheet2Lock57
+
+(27:5)-(27:63)58
+
+
+sheet2Lock59
+j
+dcom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView#<init>(LContext;LAttributeSet;)V61
+
+method62
+
+(29:5)-(64:6)63
+%
+Recovered#typeBindingLContext;065
+
+	has param66
+*
+$Recovered#typeBindingLAttributeSet;068
+
+calls69
+
+NonNull71
+
+annotated by72
+%
+Recovered#typeBindingLNonNull;074
+
+Nullable76
+&
+ Recovered#typeBindingLNullable;078
+
+
+references79
+K
+Ecom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView$181
+
+(34:68)-(63:10)82
+d
+^com.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView$1#onSheetStateChanged(II)V84
+
+(35:13)-(57:14)85
+
+onSheetStateChanged86
+X
+Rcom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView$1#onSlide(IF)V88
+
+(59:13)-(62:14)89
+
+onSlide90
+ª
+£com.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView#setMultiSheetEventRelay(Lcom/simplecity/amp_library/ui/views/multisheet/MultiSheetEventRelay;)V92
+
+(66:5)-(68:6)93
+
+setMultiSheetEventRelay94
+„
+~com.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView#setMultiSheetSlideEventRelay(LMultiSheetSlideEventRelay;)V96
+
+(70:5)-(72:6)97
+"
+setMultiSheetSlideEventRelay98
+8
+1Recovered#typeBindingLMultiSheetSlideEventRelay;0100
+`
+Ycom.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView#onAttachedToWindow()V102
+
+(74:5)-(91:6)103
+
+onAttachedToWindow104
+
+MultiSheetView106
+
+
+Observable108
+
+returns109
+b
+[com.simplecity.amp_library.ui.views.multisheet.MultiSheetEventRelay#getEvents()LObservable;111
+b
+[com.simplecity.amp_library.ui.views.multisheet.CustomMultiSheetView#onDetachedFromWindow()V113
+
+(93:5)-(98:6)114
+
+onDetachedFromWindow115J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jæ
+
+52
+525319
+
+64
+646519
+M
+36G
+363724 *
+1 (828:5B$
+
+
+11
+30
+
+
+13
+38
+
+
+15
+39
+M
+56G
+565724 *
+1" (,28:5B$
+
+
+11
+30
+
+
+13
+58
+
+
+15
+59
+M
+48G
+484924 *
+1" (,28:5B$
+
+
+11
+30
+
+
+13
+50
+
+
+15
+51
+M
+22G
+222324 *
+1! ($28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+N
+83H
+838462 *
+1$ $(,280:5B$
+
+
+11
+12
+
+
+13
+85
+
+
+15
+86
+
+54
+545519
+
+33
+333419
+M
+28G
+282924 *
+1 (.28:5B$
+
+
+11
+30
+
+
+13
+31
+
+
+15
+32
+M
+60G
+606162 *
+1 ( 28:5B$
+
+
+11
+12
+
+
+13
+63
+
+
+15
+16
+
+77
+777819
+M
+95G
+959662 *
+1F F(-28:5B$
+
+
+11
+12
+
+
+13
+97
+
+
+15
+98
+
+70
+707119
+
+99
+9910019
+M
+91G
+919262 *
+1B B((28:5B$
+
+
+11
+12
+
+
+13
+93
+
+
+15
+94
+
+105
+10510619
+R
+112K
+11211362 *
+1^ ^(%28:5B&
+
+
+11
+12
+
+13
+114
+
+15
+115
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+40
+404119
+B
+80<
+808110 *
+1"D ?(
+260:5B
+
+
+11
+30
+
+
+13
+82
+
+107
+10710819
+N
+87H
+878862 *
+1< <( 280:5B$
+
+
+11
+12
+
+
+13
+89
+
+
+15
+90
+
+110
+11011119
+
+17
+171819
+M
+42G
+424324 *
+1! (,28:5B$
+
+
+11
+25
+
+
+13
+44
+
+
+15
+45
+R
+101K
+10110262 *
+1K K(#28:5B&
+
+
+11
+12
+
+13
+103
+
+15
+104
+
+46
+464719
+
+73
+737419
+
+75
+757619
+
+67
+676819rÆ
+
+81720*
+1+ (9
+
+81721*
+1+ (9
+
+283335*
+1 (
+
+283321*
+1 (
+
+283321*
+1 (.
+
+364035*
+1 (
+
+364021*
+1 (
+
+364021*
+1 (8
+
+424635*
+1 ( 
+
+424621*
+1 ( 
+
+424621*
+1! (,
+
+485235*
+1 (!
+
+485421*
+1 (
+
+485221*
+1 (!
+
+485221*
+1" (,
+
+565235*
+1 (!
+
+565421*
+1 (
+
+565221*
+1 (!
+
+565221*
+1" (,
+
+606466*
+1* (1
+
+606766*
+1E (Q
+
+60869*
+1 ( 
+
+606435*
+12 (9
+
+607072*
+1! ()
+
+607321*
+1" ()
+
+606421*
+1* (1
+
+606735*
+1R (W
+
+607572*
+1; (D
+
+607721*
+1< (D
+
+606721*
+1E (Q
+
+604621*
+1 	  (
+
+604279*
+1 	  (
+
+835221*
+1(N ((X
+
+834879*
+1(N ((X
+
+835221*
+1+N +(X
+
+835679*
+1+N +(X
+
+835221*
+11K 1(U
+
+834879*
+11K 1(U
+
+835221*
+14K 4(U
+
+835679*
+14K 4(U
+
+833679*
+18 8(*
+
+834021*
+18 8(*
+
+833679*
+18 8(*
+
+873679*
+1= =(*
+
+874021*
+1= =(*
+
+873679*
+1= =(*
+
+913366*
+1B) B(=
+
+913335*
+1B> B(R
+
+913321*
+1B) B(=
+
+91821*
+1C	 C(
+
+91879*
+1C	 C(
+
+913321*
+1C C("
+
+912879*
+1C C("
+
+959966*
+1F. F(G
+
+959935*
+1FH F(a
+
+959921*
+1F. F(G
+
+95821*
+1G	 G(
+
+95879*
+1G	 G(
+
+954021*
+1G G('
+
+953679*
+1G G('
+
+101879*
+1L	 L(
+
+10110521*
+1L	 L(
+
+101879*
+1L	 L(
+
+1014279*
+1N	 N(
+
+1014621*
+1N	 N(
+
+1014279*
+1N	 N(
+
+101107109*
+1N N(7
+
+1013379*
+1N N(7
+
+10111069*
+1N. N(7
+
+1012879*
+1N N(-
+
+1013321*
+1N N(-
+
+1012879*
+1N N(-
+
+112879*
+1_	 _(
+
+11210521*
+1_	 _(
+
+112879*
+1_	 _(
+
+1124279*
+1a	 a(
+
+1124621*
+1a	 a(
+
+1124279*
+1a	 a(

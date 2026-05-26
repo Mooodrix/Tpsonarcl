@@ -1,0 +1,391 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791708686*java2.B≤
+W
+Rlibraries/aesthetic/src/main/java/com/afollestad/aesthetic/AestheticViewPager.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+0
++com.afollestad.aesthetic.AestheticViewPager9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(51:2)14
+
+simple-name15
+
+AestheticViewPager16
+'
+!Recovered#typeBindingLViewPager;018
+
+unknown19
+
+extends20
+
+
+uses21
+>
+8com.afollestad.aesthetic.AestheticViewPager.subscription23
+
+field24
+
+private25
+
+(15:3)-(15:35)26
+
+subscription27
+
+
+Disposable29
+
+is type30
+D
+>com.afollestad.aesthetic.AestheticViewPager#<init>(LContext;)V32
+
+method33
+
+(17:3)-(19:4)34
+%
+Recovered#typeBindingLContext;036
+
+	has param37
+
+calls38
+R
+Lcom.afollestad.aesthetic.AestheticViewPager#<init>(LContext;LAttributeSet;)V40
+
+(21:3)-(23:4)41
+*
+$Recovered#typeBindingLAttributeSet;043
+F
+@com.afollestad.aesthetic.AestheticViewPager#invalidateColors(I)V45
+
+(25:3)-(27:4)46
+
+invalidateColors47
+
+
+references48
+G
+Acom.afollestad.aesthetic.AestheticViewPager#onAttachedToWindow()V50
+
+	protected51
+
+(29:3)-(44:4)52
+
+onAttachedToWindow53
+
+	ViewPager55
+3
+-com.afollestad.aesthetic.AestheticViewPager$157
+
+(37:41)-(42:18)58
+P
+Jcom.afollestad.aesthetic.AestheticViewPager$1#accept(Ljava/lang/Integer;)V60
+
+(38:19)-(41:20)61
+
+accept62
+
+NonNull64
+
+annotated by65
+%
+Recovered#typeBindingLNonNull;067
+I
+Ccom.afollestad.aesthetic.AestheticViewPager#onDetachedFromWindow()V69
+
+(46:3)-(50:4)70
+
+onDetachedFromWindow71J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j√
+
+28
+282919
+M
+68G
+686933 *
+1/ /(&28:5B$
+
+
+11
+51
+
+
+13
+70
+
+
+15
+71
+
+35
+353619
+M
+31G
+313233 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+16
+N
+59H
+596033 *
+1' '(%256:5B$
+
+
+11
+12
+
+
+13
+61
+
+
+15
+62
+M
+22G
+222324 *
+1 ("28:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+17
+171819
+M
+49G
+495033 *
+1 ($28:5B$
+
+
+11
+51
+
+
+13
+52
+
+
+15
+53
+
+54
+545519
+M
+44G
+444533 *
+1 ( 28:5B$
+
+
+11
+25
+
+
+13
+46
+
+
+15
+47
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+63
+636419
+M
+39G
+394033 *
+1
+ (28:5B$
+
+
+11
+12
+
+
+13
+41
+
+
+15
+16
+B
+56<
+565710 *
+1%) *(249:5B
+
+
+11
+51
+
+
+13
+58
+
+66
+666719
+
+42
+424319r
+
+81720*
+1) (2
+
+81721*
+1) (2
+
+222830*
+1 (
+
+222821*
+1 (
+
+222821*
+1 ("
+
+313537*
+1 ($
+
+31838*
+1
+ (
+
+313530*
+1% (,
+
+313521*
+1 ($
+
+393537*
+1 ($
+
+394237*
+1. (:
+
+39838*
+1
+ (
+
+393530*
+1% (,
+
+393521*
+1 ($
+
+394230*
+1; (@
+
+394221*
+1. (:
+
+44821*
+1# ('
+
+44848*
+1# ('
+
+49848*
+1 (
+
+
+495421*
+1 (
+
+
+49848*
+1 (
+
+
+492821*
+1   (
+
+492248*
+1   (
+
+596365*
+1'& '(.
+
+596621*
+1'' '(.
+
+59848*
+1( ((%
+
+594438*
+1( ((%
+
+682248*
+10 0(
+
+682821*
+10 0(
+
+682248*
+10 0(
+
+68848*
+11 1(
+
+
+685421*
+11 1(
+
+
+68848*
+11 1(

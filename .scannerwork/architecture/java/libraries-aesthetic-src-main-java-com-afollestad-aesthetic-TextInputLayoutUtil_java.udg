@@ -1,0 +1,208 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791707529*java2.Bõ
+X
+Slibraries/aesthetic/src/main/java/com/afollestad/aesthetic/TextInputLayoutUtil.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+1
+,com.afollestad.aesthetic.TextInputLayoutUtil9
+
+class10
+
+access11
+
+	protected12
+
+
+full-range13
+
+(14:1)-(47:2)14
+
+simple-name15
+
+TextInputLayoutUtil16
+
+
+RestrictTo18
+
+unknown19
+
+annotated by20
+(
+"Recovered#typeBindingLRestrictTo;022
+
+
+uses23
+O
+Icom.afollestad.aesthetic.TextInputLayoutUtil#setHint(LTextInputLayout;I)V25
+
+method26
+
+(17:3)-(31:4)27
+
+setHint28
+-
+'Recovered#typeBindingLTextInputLayout;030
+
+	has param31
+
+is type32
+
+NonNull34
+%
+Recovered#typeBindingLNonNull;036
+
+ColorInt38
+&
+ Recovered#typeBindingLColorInt;040
+Q
+Kcom.afollestad.aesthetic.TextInputLayoutUtil#setAccent(LTextInputLayout;I)V42
+
+(33:3)-(46:4)43
+
+	setAccent44J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jó
+G
+8B
+8910 *
+1 ( :5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+37
+373819
+M
+24G
+242526 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+27
+
+
+15
+28
+
+33
+333419
+
+39
+394019
+
+17
+171819
+
+29
+293019
+M
+41G
+414226 *
+1! !(28:5B$
+
+
+11
+12
+
+
+13
+43
+
+
+15
+44
+
+21
+212219
+
+35
+353619rš
+
+81720*
+1 (
+
+82123*
+1 (
+
+242931*
+1  (/
+
+242932*
+10 (4
+
+243320*
+1 (
+
+243523*
+1 (
+
+242923*
+1  (/
+
+243720*
+16 (?
+
+243923*
+17 (?
+
+242923*
+1 ((
+
+242923*
+1 (
+
+412931*
+1!" !(1
+
+412932*
+1!2 !(6
+
+413320*
+1! !(!
+
+413523*
+1! !(!
+
+412923*
+1!" !(1
+
+413720*
+1!8 !(A
+
+413923*
+1!9 !(A
+
+412923*
+1#; #(J
+
+412923*
+1' '(

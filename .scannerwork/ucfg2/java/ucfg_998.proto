@@ -1,0 +1,173 @@
+
+-com.afollestad.aesthetic.Util#shiftColor(IF)IP
+Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.javaÌ Ì("startingBlock*-
+2
+Í Í("
+
+Í Í(
+
+colorint*Š
+3
+Í Í(
+q
+o
+
+Í Í(
+%0boolean"	__compare*
+
+Í Í(
+==*
+
+Í Í(
+
+
+byfloat*
+
+Í Í(
+""*
+2
+1*ç
+startingBlock
+Ì Ì(av
+t
+
+Ë Ë(
+%5"
+__annotate*(
+
+__unknown_file (
+
+ColorInt**
+
+__unknown_file (
+
+colorintv
+t
+
+Ì Ì((
+%6"
+__annotate*(
+
+__unknown_file (
+
+ColorInt**
+
+__unknown_file (
+
+colorintr
+p
+
+Ì- Ì(2
+colorint"__annotation*"
+
+__unknown_file (
+
+%5*"
+
+__unknown_file (
+
+%6u
+s
+
+Ë Ë(
+%7"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*)
+
+__unknown_file (
+
+byfloatw
+u
+
+Ì4 Ì(W
+%8"
+__annotate**
+
+__unknown_file (
+
+FloatRange*)
+
+__unknown_file (
+
+byfloatq
+o
+
+Ì^ Ì(`
+byfloat"__annotation*"
+
+__unknown_file (
+
+%7*"
+
+__unknown_file (
+
+%8*
+3*¤
+1
+Î Î(&$
+
+Î Î(
+%1float[]"float[]Q
+O
+
+Î Î(
+hsvfloat[]"__id*+
+
+__unknown_file (
+
+%1float[]w
+u
+
+Ð Ð(
+
+%2float"
+__arrayGet*,
+
+__unknown_file (
+
+hsvfloat[]* 
+
+__unknown_file (2q
+o
+
+Ð Ð(
+%3"__calculate*
+
+Ð Ð(
+*=*
+
+Ð Ð(
+
+%2float*
+
+Ð Ð(
+
+byfloat•
+’
+
+Ð Ð(
+%4"
+__arraySet*,
+
+__unknown_file (
+
+hsvfloat[]* 
+
+__unknown_file (2*"
+
+__unknown_file (
+
+%3"
+
+Ñ Ñ(!
+"":
+
+Ì Ì(3
+colorint:
+
+Ì4 Ì(`
+byfloatB!"
+com.afollestad.aesthetic.UtilHX

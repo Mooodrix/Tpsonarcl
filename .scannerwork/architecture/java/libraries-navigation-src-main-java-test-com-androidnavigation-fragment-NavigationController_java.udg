@@ -1,0 +1,211 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791698653*java2.B’	
+e
+`libraries/navigation/src/main/java/test/com/androidnavigation/fragment/NavigationController.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#test.com.androidnavigation.fragment7
+=
+8test.com.androidnavigation.fragment.NavigationController9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(9:1)-(28:2)14
+
+simple-name15
+
+NavigationController16
+6
+0Recovered#typeBindingLBaseNavigationController;018
+
+unknown19
+
+extends20
+
+
+uses21
+P
+Jtest.com.androidnavigation.fragment.NavigationController.ARG_FRAGMENT_INFO23
+
+field24
+
+private25
+
+(11:5)-(11:69)26
+
+ARG_FRAGMENT_INFO27
+π
+≤test.com.androidnavigation.fragment.NavigationController#newInstance(Ltest/com/androidnavigation/fragment/FragmentInfo;)Ltest/com/androidnavigation/fragment/NavigationController;29
+
+method30
+
+(16:5)-(22:6)31
+
+newInstance32
+
+returns33
+6
+0test.com.androidnavigation.fragment.FragmentInfo35
+
+	has param36
+
+is type37
+$
+Recovered#typeBindingLBundle;039
+
+
+references40
+
+calls41
+ç
+Ütest.com.androidnavigation.fragment.NavigationController#getRootViewControllerInfo()Ltest/com/androidnavigation/fragment/FragmentInfo;43
+
+(24:5)-(27:6)44
+
+getRootViewControllerInfo45J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÚ
+M
+22G
+222324 *
+1! (228:5B$
+
+
+11
+25
+
+
+13
+26
+
+
+15
+27
+
+17
+171819
+
+38
+383919
+M
+42G
+424330 *
+1 (228:5B$
+
+
+11
+12
+
+
+13
+44
+
+
+15
+45
+G
+8B
+8910 *
+1	 	(":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+
+34
+343519
+M
+28G
+282930 *
+1( (328:5B$
+
+
+11
+12
+
+
+13
+31
+
+
+15
+32rƒ
+
+81720*
+1	+ 	(C
+
+81721*
+1	+ 	(C
+
+28833*
+1 ('
+
+283436*
+14 (@
+
+28821*
+1 ('
+
+283437*
+1A (M
+
+283421*
+14 (@
+
+283837*
+1 (
+
+283821*
+1	 (
+
+282240*
+1 (-
+
+28837*
+1 (&
+
+28821*
+1	 (
+
+28841*
+1- (A
+
+423433*
+1 (
+
+423421*
+1 (
+
+423421*
+1 (
+
+422240*
+1= (N

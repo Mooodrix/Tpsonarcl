@@ -1,0 +1,31 @@
+û
+)Config#getVersionName()Ljava/lang/String;
+__unknown_file ("0* 
+0 (h
+f
+ (
+fieldjava.lang.Object"__id*9
+ (-*+
+Config"
+versionNamejava.lang.Object"'
+ (
+
+fieldjava.lang.ObjectB
+
+ConfigH`›
+*Config#setVersionName(Ljava/lang/String;)V
+__unknown_file ("0*˜
+0 (h
+f
+ (+
+Config"
+versionNamejava.lang.Object"__id*'
+ (
+
+valuejava.lang.Object"
+ (
+implicit return:%
+ (
+valuejava.lang.ObjectB
+
+ConfigH`

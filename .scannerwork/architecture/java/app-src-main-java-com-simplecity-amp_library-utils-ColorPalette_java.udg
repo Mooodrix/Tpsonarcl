@@ -1,0 +1,281 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791706354*java2.BÕ
+
+I
+Dapp/src/main/java/com/simplecity/amp_library/utils/ColorPalette.java2
+	
+type3
+	
+MAIN4
+
+package6
+%
+ com.simplecity.amp_library.utils7
+2
+-com.simplecity.amp_library.utils.ColorPalette9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(7:1)-(366:2)14
+
+simple-name15
+
+ColorPalette16
+b
+\com.simplecity.amp_library.utils.ColorPalette#getPrimaryColors(LContext;LSettingsManager;)[I18
+
+method19
+
+(9:5)-(11:6)20
+
+getPrimaryColors21
+%
+Recovered#typeBindingLContext;023
+
+unknown24
+
+	has param25
+-
+'Recovered#typeBindingLSettingsManager;027
+
+is type28
+
+
+uses29
+0
+*Recovered#typeBindingLShuttleApplication;031
+B
+<com.simplecity.amp_library.utils.ColorPalette.PRIMARY_COLORS33
+
+
+references34
+G
+Acom.simplecity.amp_library.utils.ColorPalette.PRIMARY_COLORS_FREE36
+f
+`com.simplecity.amp_library.utils.ColorPalette#getPrimaryColorsSub(LContext;LSettingsManager;)[[I38
+
+(13:5)-(15:6)39
+
+getPrimaryColorsSub40
+F
+@com.simplecity.amp_library.utils.ColorPalette.PRIMARY_COLORS_SUB42
+K
+Ecom.simplecity.amp_library.utils.ColorPalette.PRIMARY_COLORS_SUB_FREE44
+
+field45
+
+private46
+
+(17:5)-(37:7)47
+
+PRIMARY_COLORS48
+
+(39:5)-(268:7)49
+
+PRIMARY_COLORS_SUB50
+
+(270:5)-(278:7)51
+
+PRIMARY_COLORS_FREE52
+
+(280:5)-(365:7)53
+
+PRIMARY_COLORS_SUB_FREE54J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j„
+M
+17G
+171819 *
+1	 	()28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+
+26
+262724
+
+22
+222324
+O
+35I
+353645 *
+1é  é(328:5B$
+
+
+11
+46
+
+
+13
+51
+
+
+15
+52
+O
+43I
+434445 *
+1ò" ò(928:5B$
+
+
+11
+46
+
+
+13
+53
+
+
+15
+54
+M
+37G
+373819 *
+1 (.28:5B$
+
+
+11
+12
+
+
+13
+39
+
+
+15
+40
+G
+8B
+8910 *
+1 (:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+32G
+323345 *
+1  (.28:5B$
+
+
+11
+46
+
+
+13
+47
+
+
+15
+48
+M
+41G
+414245 *
+1'" '(428:5B$
+
+
+11
+46
+
+
+13
+49
+
+
+15
+50
+
+30
+303124rÎ
+
+172225*
+1	* 	(1
+
+172625*
+1	; 	(J
+
+172228*
+1	2 	(9
+
+172229*
+1	* 	(1
+
+172628*
+1	K 	(Z
+
+172629*
+1	; 	(J
+
+173029*
+1
+) 
+(;
+
+173234*
+1
+q 
+(
+
+173534*
+1
+Ç 
+(ï
+
+372225*
+1/ (6
+
+372625*
+1@ (O
+
+372228*
+17 (>
+
+372229*
+1/ (6
+
+372628*
+1P (_
+
+372629*
+1@ (O
+
+373029*
+1) (;
+
+374134*
+1q (É
+
+374334*
+1Ü (ù

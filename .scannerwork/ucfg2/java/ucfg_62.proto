@@ -1,0 +1,151 @@
+
+8com.simplecity.amp_library.model.AlbumArtist#hashCode()IM
+Capp\src\main\java\com\simplecity\amp_library\model\AlbumArtist.javax x("7*[
+2zE z(FG
+E
+zE z(F	
+%9int"__id*(
+
+__unknown_file (
+
+
+%11int*
+1*Ÿ
+3z1 z(7Ñ
+Å
+z1 z(7
+%12java.util.List"__id*X
+
+__unknown_file (<*:.
+,com.simplecity.amp_library.model.AlbumArtist"
+albumsus
+z1 z(B
+
+%10int"java.util.List#hashCode()I*3
+
+__unknown_file (
+
+%12java.util.List2
+hashCode()G
+E
+z1 z(B	
+%9int"__id*(
+
+__unknown_file (
+
+
+%10int*
+1*√
+4y y(8J
+H
+y y(8
+resultint"__id*'
+
+__unknown_file (
+	
+%2intf
+d
+z z(	
+%6int"__calculate*
+z z(
+**
+z z(2*
+z z(
+
+resultintÉ
+Ä
+z  z(&
+%7java.util.List"__id*X
+
+__unknown_file (<*:.
+,com.simplecity.amp_library.model.AlbumArtist"
+albumsr
+p
+z  z(.
+%8boolean"	__compare*
+z' z()
+!=*"
+z  z(&
+
+%7java.util.List*
+z* z(.
+""*
+2
+3*Z
+5y6 y(7F
+D
+y6 y(7	
+%2int"__id*'
+
+__unknown_file (
+	
+%4int*
+4*Ÿ
+6y$ y((É
+Ä
+y$ y((
+%5java.lang.String"__id*V
+
+__unknown_file (:*8.
+,com.simplecity.amp_library.model.AlbumArtist"
+namewu
+y$ y(3	
+%3int"java.lang.String#hashCode()I*4
+
+__unknown_file (
+
+%5java.lang.String2
+hashCode()F
+D
+y$ y(3	
+%2int"__id*'
+
+__unknown_file (
+	
+%3int*
+4*ë
+7y y(É
+Ä
+y y(
+%0java.lang.String"__id*V
+
+__unknown_file (:*8.
+,com.simplecity.amp_library.model.AlbumArtist"
+namet
+r
+y y(!
+%1boolean"	__compare*
+y y(
+!=*$
+y y(
+
+%0java.lang.String*
+y y(!
+""*
+5
+6*„
+1z z(Gj
+h
+z z(G
+
+%13int"__calculate*
+z z(
++*
+z z(
+	
+%6int*
+z z(G
+	
+%9intK
+I
+z z(G
+resultint"__id*(
+
+__unknown_file (
+
+
+%13int"
+{ {(
+
+resultintB0.
+,com.simplecity.amp_library.model.AlbumArtistHX

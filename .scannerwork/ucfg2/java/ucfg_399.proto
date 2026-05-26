@@ -1,0 +1,85 @@
+
+†com.afollestad.aesthetic.AestheticBottomNavigationView$State#create(IIZ)Lcom/afollestad/aesthetic/AestheticBottomNavigationView$State;i
+]libraries\aesthetic\src\main\java\com\afollestad\aesthetic\AestheticBottomNavigationView.java» »("startingBlock*Ö
+startingBlock
+» ¼(]~
+|
+
+¼ ¼(
+%2"
+__annotate*/
+
+__unknown_file (
+BottomNavBgMode*+
+
+__unknown_file (
+
+bgModeintO
+M
+
+¼ ¼(#
+bgModeint"__annotation*"
+
+__unknown_file (
+
+%2‹
+ˆ
+
+¼% ¼(;
+%3"
+__annotate*5
+
+__unknown_file (
+BottomNavIconTextMode*1
+
+__unknown_file (
+
+iconTextModeintU
+S
+
+¼@ ¼(L
+iconTextModeint"__annotation*"
+
+__unknown_file (
+
+%3*
+1*Í
+1
+½ ½(‘Ž
+
+½ ½(B
+%0<com.afollestad.aesthetic.AestheticBottomNavigationView$State"<com.afollestad.aesthetic.AestheticBottomNavigationView$StateÓ
+Ð
+
+½ ½(4
+%1"Icom.afollestad.aesthetic.AestheticBottomNavigationView$State#<init>(IIZ)V*`
+
+__unknown_file (D
+B
+%0<com.afollestad.aesthetic.AestheticBottomNavigationView$State*+
+
+__unknown_file (
+
+bgModeint*1
+
+__unknown_file (
+
+iconTextModeint*/
+
+__unknown_file (
+
+isDarkboolean"R
+
+½ ½(5D
+B
+%0<com.afollestad.aesthetic.AestheticBottomNavigationView$State:
+
+¼ ¼($
+bgModeint:!
+
+¼% ¼(M
+iconTextModeint:
+
+¼N ¼(\
+isDarkbooleanB@">
+<com.afollestad.aesthetic.AestheticBottomNavigationView$State

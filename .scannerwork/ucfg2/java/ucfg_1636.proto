@@ -1,0 +1,46 @@
+
+hcom.simplecity.amp_library.playback.QueueManager#getCurrentSong()Lcom/simplecity/amp_library/model/Song;S
+Gapp\src\main\java\com\simplecity\amp_library\playback\QueueManager.javaÖ	 Ö("3*%
+2
+Ù Ù(#"
+
+Ù Ù(.
+""*À
+3
+×% ×(8ÑÎ
+
+×% ×(:
+%0"Qcom.simplecity.amp_library.playback.QueueManager#getCurrentQueueItem()LQueueItem;*P
+
+__unknown_file (42
+0com.simplecity.amp_library.playback.QueueManager2getCurrentQueueItem()W
+U
+
+× ×(;
+currentQueueItem	QueueItem"__id*"
+
+__unknown_file (
+
+%0z
+x
+
+Ø Ø($
+%1"	__compare*
+
+Ø Ø(
+!=*-
+
+Ø Ø(
+
+currentQueueItem	QueueItem*
+
+Ø  Ø($
+""*
+2
+1*%
+1
+Û Û("
+
+Û Û(
+""B42
+0com.simplecity.amp_library.playback.QueueManager

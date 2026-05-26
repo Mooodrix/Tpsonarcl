@@ -1,0 +1,134 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791707665*java2.BÅ
+T
+Olibraries/aesthetic/src/main/java/com/afollestad/aesthetic/TabLayoutBgMode.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+-
+(com.afollestad.aesthetic.TabLayoutBgMode9
+
+
+annotation10
+
+access11
+
+public12
+
+
+full-range13
+
+(11:1)-(17:2)14
+
+simple-name15
+
+TabLayoutBgMode16
+
+IntDef18
+
+unknown19
+
+annotated by20
+$
+Recovered#typeBindingLIntDef;022
+
+
+uses23
+6
+0com.afollestad.aesthetic.TabLayoutBgMode.PRIMARY25
+
+
+references26
+5
+/com.afollestad.aesthetic.TabLayoutBgMode.ACCENT28
+
+field29
+
+(15:3)-(15:19)30
+
+PRIMARY31
+
+(16:3)-(16:18)32
+
+ACCENT33J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jè
+
+17
+171819
+M
+27G
+272829 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+
+21
+212219
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242529 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+30
+
+
+15
+31rh
+
+81720*
+1 (#
+
+82123*
+1 (
+
+82426*
+1 (
+
+82726*
+1 (!

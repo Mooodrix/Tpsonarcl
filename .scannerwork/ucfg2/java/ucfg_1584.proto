@@ -1,0 +1,59 @@
+
+Ocom.simplecity.amp_library.glide.fetcher.MultiFetcher#getId()Ljava/lang/String;X
+Lapp\src\main\java\com\simplecity\amp_library\glide\fetcher\MultiFetcher.javaè è("1*«
+1
+ê ê(π
+∂
+
+ê ê(6
+%00com.simplecity.amp_library.model.ArtworkProvider"__id*j
+
+__unknown_file (N*L7
+5com.simplecity.amp_library.glide.fetcher.MultiFetcher"
+artworkProvider‚ﬂ
+
+ê ê(.
+%1java.lang.String"Rcom.simplecity.amp_library.model.ArtworkProvider#getArtworkKey()Ljava/lang/String;*T
+
+__unknown_file (8
+6
+%00com.simplecity.amp_library.model.ArtworkProvider2getArtworkKey()ä
+á
+
+êH ê(Z
+%2"__id*m
+
+__unknown_file (Q*O7
+5com.simplecity.amp_library.glide.fetcher.MultiFetcher"
+applicationContext˚
+¯
+
+ê1 ê([
+%3"icom.simplecity.amp_library.glide.fetcher.MultiFetcher#getCustomArtworkSuffix(LContext;)Ljava/lang/String;*U
+
+__unknown_file (97
+5com.simplecity.amp_library.glide.fetcher.MultiFetcher*"
+
+__unknown_file (
+
+%2t
+r
+
+ê ê([
+%4"__calculate*
+
+ê/ ê(0
++*&
+
+ê ê(.
+
+%1java.lang.String*
+
+ê1 ê([
+
+%3"
+
+ê ê(\
+
+%4B97
+5com.simplecity.amp_library.glide.fetcher.MultiFetcherH

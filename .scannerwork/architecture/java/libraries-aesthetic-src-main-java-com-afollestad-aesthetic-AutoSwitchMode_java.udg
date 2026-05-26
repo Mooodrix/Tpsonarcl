@@ -1,0 +1,161 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791708796*java2.BÂ
+S
+Nlibraries/aesthetic/src/main/java/com/afollestad/aesthetic/AutoSwitchMode.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+,
+'com.afollestad.aesthetic.AutoSwitchMode9
+
+
+annotation10
+
+access11
+
+public12
+
+
+full-range13
+
+(12:1)-(19:2)14
+
+simple-name15
+
+AutoSwitchMode16
+
+IntDef18
+
+unknown19
+
+annotated by20
+$
+Recovered#typeBindingLIntDef;022
+
+
+uses23
+1
++com.afollestad.aesthetic.AutoSwitchMode.OFF25
+
+
+references26
+0
+*com.afollestad.aesthetic.AutoSwitchMode.ON28
+2
+,com.afollestad.aesthetic.AutoSwitchMode.AUTO30
+
+field31
+
+(16:3)-(16:15)32
+	
+OFF33
+
+(17:3)-(17:14)34
+
+ON35
+
+(18:3)-(18:16)36
+
+
+AUTO37J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768jÞ
+M
+29G
+293031 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37
+
+17
+171819
+G
+8B
+8910 *
+1 (!:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+24G
+242531 *
+1 (
+28:5B$
+
+
+11
+12
+
+
+13
+32
+
+
+15
+33
+M
+27G
+272831 *
+1 (	28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+35
+
+21
+212219r‚
+
+81720*
+1 (!
+
+82123*
+1 (
+
+82426*
+1 (
+
+82726*
+1 (
+
+82926*
+1 (

@@ -1,0 +1,344 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791699019*java2.B’
+^
+Ylibraries/glidepalette/src/main/java/com/github/florent37/glidepalette/PaletteTarget.java2
+	
+type3
+	
+MAIN4
+
+package6
+&
+!com.github.florent37.glidepalette7
+4
+/com.github.florent37.glidepalette.PaletteTarget9
+
+class10
+
+access11
+
+public12
+
+
+full-range13
+
+(9:1)-(35:2)14
+
+simple-name15
+
+PaletteTarget16
+D
+>com.github.florent37.glidepalette.PaletteTarget.paletteProfile18
+
+field19
+
+	protected20
+
+(11:5)-(12:65)21
+
+paletteProfile22
+
+BitmapPalette.Profile24
+
+unknown25
+
+annotated by26
++
+%Recovered#typeBindingLBitmapPalette;028
+
+
+uses29
+G
+Acom.github.florent37.glidepalette.PaletteTarget.targetsBackground31
+
+(14:5)-(14:84)32
+
+targetsBackground33
+"
+Recovered#typeBindingLPair;035
+"
+Recovered#typeBindingLView;037
+A
+;com.github.florent37.glidepalette.PaletteTarget.targetsText39
+
+(15:5)-(15:82)40
+
+targetsText41
+&
+ Recovered#typeBindingLTextView;043
+E
+?com.github.florent37.glidepalette.PaletteTarget.targetCrossfade45
+
+(17:5)-(17:47)46
+
+targetCrossfade47
+J
+Dcom.github.florent37.glidepalette.PaletteTarget.targetCrossfadeSpeed49
+
+(18:5)-(18:66)50
+
+targetCrossfadeSpeed51
+M
+Gcom.github.florent37.glidepalette.PaletteTarget.DEFAULT_CROSSFADE_SPEED53
+
+
+references54
+
+(19:5)-(19:62)55
+
+DEFAULT_CROSSFADE_SPEED56
+@
+:com.github.florent37.glidepalette.PaletteTarget#<init>(I)V58
+
+method59
+
+(21:5)-(23:6)60
+
+calls61
+>
+8com.github.florent37.glidepalette.PaletteTarget#clear()V63
+
+(25:5)-(34:6)64
+
+clear65J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j¥
+M
+57G
+575859 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+60
+
+
+15
+16
+
+42
+424325
+G
+8B
+8910 *
+1	 	(:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+48G
+484919 *
+1 ('28:5B$
+
+
+11
+20
+
+
+13
+50
+
+
+15
+51
+M
+62G
+626359 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+64
+
+
+15
+65
+
+23
+232425
+M
+17G
+171819 *
+1 (!28:5B$
+
+
+11
+20
+
+
+13
+21
+
+
+15
+22
+
+34
+343525
+
+27
+272825
+M
+44G
+444519 *
+1 (&28:5B$
+
+
+11
+20
+
+
+13
+46
+
+
+15
+47
+M
+38G
+383919 *
+12 (=28:5B$
+
+
+11
+20
+
+
+13
+40
+
+
+15
+41
+
+36
+363725
+M
+52G
+525319 *
+1  (728:5B$
+
+
+11
+20
+
+
+13
+55
+
+
+15
+56
+M
+30G
+303119 *
+1. (?28:5B$
+
+
+11
+20
+
+
+13
+32
+
+
+15
+33r…
+
+172326*
+1 (
+
+172729*
+1 (
+
+172729*
+1 (
+
+303429*
+1 (
+
+303629*
+1 ("
+
+383429*
+1 (
+
+384229*
+1 (&
+
+485254*
+1* (A
+
+57861*
+1 (
+
+572326*
+1 (0
+
+572729*
+1 ((
+
+572729*
+1) (0
+
+57829*
+1	 (
+
+57854*
+1	 (
+
+571754*
+1 (
+
+623054*
+1	 (
+
+623054*
+1	 (
+
+623854*
+1	 (
+
+623854*
+1	 (
+
+623054*
+1	 (
+
+623854*
+1	 (
+
+624454*
+1 	  (
+
+624854*
+1!	 !(
+
+625254*
+1!  !(7

@@ -1,0 +1,184 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791707069*java2.B×
+T
+Olibraries/aesthetic/src/main/java/com/afollestad/aesthetic/BottomNavBgMode.java2
+	
+type3
+	
+MAIN4
+
+package6
+
+com.afollestad.aesthetic7
+-
+(com.afollestad.aesthetic.BottomNavBgMode9
+
+
+annotation10
+
+access11
+
+public12
+
+
+full-range13
+
+(13:1)-(21:2)14
+
+simple-name15
+
+BottomNavBgMode16
+
+IntDef18
+
+unknown19
+
+annotated by20
+$
+Recovered#typeBindingLIntDef;022
+
+
+uses23
+?
+9com.afollestad.aesthetic.BottomNavBgMode.BLACK_WHITE_AUTO25
+
+
+references26
+6
+0com.afollestad.aesthetic.BottomNavBgMode.PRIMARY28
+;
+5com.afollestad.aesthetic.BottomNavBgMode.PRIMARY_DARK30
+5
+/com.afollestad.aesthetic.BottomNavBgMode.ACCENT32
+
+field33
+
+(17:3)-(17:28)34
+
+BLACK_WHITE_AUTO35
+
+(18:3)-(18:19)36
+
+PRIMARY37
+
+(19:3)-(19:24)38
+
+PRIMARY_DARK39
+
+(20:3)-(20:18)40
+
+ACCENT41J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j­
+G
+8B
+8910 *
+1 (":5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16
+M
+29G
+293033 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+38
+
+
+15
+39
+
+17
+171819
+M
+31G
+313233 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+40
+
+
+15
+41
+M
+24G
+242533 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+34
+
+
+15
+35
+
+21
+212219
+M
+27G
+272833 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+36
+
+
+15
+37rœ
+
+81720*
+1 (C
+
+82123*
+1 (
+
+82426*
+1 ("
+
+82726*
+1$ (+
+
+82926*
+1- (9
+
+83126*
+1; (A

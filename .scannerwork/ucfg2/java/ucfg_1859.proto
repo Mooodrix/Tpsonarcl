@@ -1,0 +1,35 @@
+
+ncom.github.florent37.glidepalette.BitmapPalette#crossfade(ZI)Lcom/github/florent37/glidepalette/BitmapPalette;c
+Ylibraries\glidepalette\src\main\java\com\github\florent37\glidepalette\BitmapPalette.java\ \(%"1*Ì
+1] ](¶
+³
+] ](!
+
+%0void"Jcom.github.florent37.glidepalette.BitmapPalette#assertTargetsIsNotEmpty()V*O
+
+__unknown_file (31
+/com.github.florent37.glidepalette.BitmapPalettev
+t
+_ _(
+%1"__id*\
+
+__unknown_file (@*>1
+/com.github.florent37.glidepalette.BitmapPalette"	
+targetsÆÃ
+` `((5
+%2/com.github.florent37.glidepalette.BitmapPalette"mcom.github.florent37.glidepalette.BitmapPalette#crossfade(Z)Lcom/github/florent37/glidepalette/BitmapPalette;*O
+
+__unknown_file (31
+/com.github.florent37.glidepalette.BitmapPalette*2
+
+__unknown_file (
+
+	crossfadeboolean2crossfade(Z)"C
+` `()7
+5
+%2/com.github.florent37.glidepalette.BitmapPalette: 
+\& \(8
+	crossfadeboolean:!
+\9 \(K
+crossfadeSpeedintB31
+/com.github.florent37.glidepalette.BitmapPalette

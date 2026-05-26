@@ -1,0 +1,106 @@
+
+/com.afollestad.aesthetic.Util#isColorLight(II)ZP
+Dlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\Util.javaç ç("startingBlock*ì
+2
+ê ê(»
+¸
+
+ê ë(
+%1boolean".com.afollestad.aesthetic.Util#isColorLight(I)Z*=
+
+__unknown_file (!"
+com.afollestad.aesthetic.Util*,
+
+__unknown_file (
+
+bgColorint"
+
+ê ë(
+
+%1boolean*x
+3
+è è(_
+]
+
+è é(
+%0"	__compare*
+
+é é(	
+<*
+
+è è(
+""*
+
+é
+ é(2€*
+2
+1*´
+startingBlock
+ç ç(Iv
+t
+
+ç ç('
+%3"
+__annotate*(
+
+__unknown_file (
+
+ColorInt**
+
+__unknown_file (
+
+colorintN
+L
+
+ç, ç(1
+colorint"__annotation*"
+
+__unknown_file (
+
+%3x
+v
+
+ç3 ç(<
+%4"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*,
+
+__unknown_file (
+
+bgColorintP
+N
+
+çA ç(H
+bgColorint"__annotation*"
+
+__unknown_file (
+
+%4*
+3*ê
+1
+í í(¹
+¶
+
+í í(
+%2boolean".com.afollestad.aesthetic.Util#isColorLight(I)Z*=
+
+__unknown_file (!"
+com.afollestad.aesthetic.Util**
+
+__unknown_file (
+
+colorint"
+
+í í(
+
+%2boolean:
+
+ç ç(2
+colorint:
+
+ç3 ç(H
+bgColorintB!"
+com.afollestad.aesthetic.UtilX

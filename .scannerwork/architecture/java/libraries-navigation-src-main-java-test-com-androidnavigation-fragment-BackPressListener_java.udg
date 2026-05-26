@@ -1,0 +1,79 @@
+
+1.0Mooodrix_TpsonarclJavaFrontend"1779791701790*java2.B÷
+b
+]libraries/navigation/src/main/java/test/com/androidnavigation/fragment/BackPressListener.java2
+	
+type3
+	
+MAIN4
+
+package6
+(
+#test.com.androidnavigation.fragment7
+:
+5test.com.androidnavigation.fragment.BackPressListener9
+
+	interface10
+
+access11
+
+public12
+
+
+full-range13
+
+(3:1)-(6:2)14
+
+simple-name15
+
+BackPressListener16
+O
+Itest.com.androidnavigation.fragment.BackPressListener#consumeBackPress()Z18
+
+method19
+
+(4:5)-(4:32)20
+
+consumeBackPress21J
+
+1
+12
+
+
+3
+4 Z
+
+5
+5768j˜
+M
+17G
+171819 *
+1 (28:5B$
+
+
+11
+12
+
+
+13
+20
+
+
+15
+21
+G
+8B
+8910 *
+1 (#:5B$
+
+
+11
+12
+
+
+13
+14
+
+
+15
+16

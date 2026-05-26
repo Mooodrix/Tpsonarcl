@@ -1,0 +1,60 @@
+
+^android.support.design.widget.CustomCollapsingToolbarLayout#getTitle()Ljava/lang/CharSequence;^
+Rapp\src\main\java\android\support\design\widget\CustomCollapsingToolbarLayout.javaâ â( "4*x
+2
+ãK ã(Ob
+`
+
+ãK ã(O
+%1java.lang.CharSequence"__id*.
+
+__unknown_file (
+
+%3
+<nulltype>*
+1*É
+3
+ã) ã(>Í
+Ê
+
+ã) ã(>>
+%48android.support.design.widget.CustomCollapsingTextHelper"__id*v
+
+__unknown_file (Z*X=
+;android.support.design.widget.CustomCollapsingToolbarLayout"
+mCollapsingTextHelperòï
+
+ã) ã(H
+%2java.lang.CharSequence"Zandroid.support.design.widget.CustomCollapsingTextHelper#getText()Ljava/lang/CharSequence;*\
+
+__unknown_file (@
+>
+%48android.support.design.widget.CustomCollapsingTextHelper2	getText()n
+l
+
+ã) ã(H
+%1java.lang.CharSequence"__id*:
+
+__unknown_file (
+
+%2java.lang.CharSequence*
+1*¸
+4
+ã ã(&ž
+›
+
+ã ã(&
+%0boolean"__id*x
+
+__unknown_file (\*Z=
+;android.support.design.widget.CustomCollapsingToolbarLayout"
+mCollapsingTitleEnabled*
+2
+3*=
+1
+ã ã(P",
+
+ã ã(P
+
+%1java.lang.CharSequenceB?=
+;android.support.design.widget.CustomCollapsingToolbarLayoutH

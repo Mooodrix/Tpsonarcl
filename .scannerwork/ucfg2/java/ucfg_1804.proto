@@ -1,0 +1,69 @@
+
+gcom.afollestad.aesthetic.ActiveInactiveColors#create(II)Lcom/afollestad/aesthetic/ActiveInactiveColors;^
+Tlibraries\aesthetic\src\main\java\com\afollestad\aesthetic\ActiveInactiveColors.java% (+"startingBlock*Â
+startingBlock+ (=z
+x
+ (
+%2"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*0
+
+__unknown_file (
+
+activeColorintR
+P
+ (
+activeColorint"__annotation*"
+
+__unknown_file (
+
+%2|
+z
+! (*
+%3"
+__annotate*(
+
+__unknown_file (
+
+ColorInt*2
+
+__unknown_file (
+
+inactiveColorintT
+R
+/ (<
+inactiveColorint"__annotation*"
+
+__unknown_file (
+
+%3*
+1*Ì
+1$ (/pn
+ (#3
+%0-com.afollestad.aesthetic.ActiveInactiveColors"-com.afollestad.aesthetic.ActiveInactiveColors‡
+„
+ (?
+%1"9com.afollestad.aesthetic.ActiveInactiveColors#<init>(II)V*Q
+
+__unknown_file (5
+3
+%0-com.afollestad.aesthetic.ActiveInactiveColors*0
+
+__unknown_file (
+
+activeColorint*2
+
+__unknown_file (
+
+inactiveColorint"A
+ (@5
+3
+%0-com.afollestad.aesthetic.ActiveInactiveColors:
+ ( 
+activeColorint: 
+! (<
+inactiveColorintB1"/
+-com.afollestad.aesthetic.ActiveInactiveColorsH

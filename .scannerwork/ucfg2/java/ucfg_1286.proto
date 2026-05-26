@@ -1,0 +1,21 @@
+
+Kcom.simplecity.amp_library.ui.modelviews.HorizontalRecyclerView#getCount()I`
+Vapp\src\main\java\com\simplecity\amp_library\ui\modelviews\HorizontalRecyclerView.java ("1*Ò
+1 (Î
+Ë
+ (B
+%0<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter"__id*u
+
+__unknown_file (Y*WA
+?com.simplecity.amp_library.ui.modelviews.HorizontalRecyclerView"
+viewModelAdapterØÕ
+ (.	
+%1int"Lcom.simplecityapps.recycler_adapter.adapter.ViewModelAdapter#getItemCount()I*`
+
+__unknown_file (D
+B
+%0<com.simplecityapps.recycler_adapter.adapter.ViewModelAdapter2getItemCount()"
+ (/
+	
+%1intBCA
+?com.simplecity.amp_library.ui.modelviews.HorizontalRecyclerViewHX

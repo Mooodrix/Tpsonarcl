@@ -1,0 +1,29 @@
+
+rcom.github.florent37.glidepalette.GlidePalette#skipPaletteCache(Z)Lcom/github/florent37/glidepalette/GlidePalette;b
+Xlibraries\glidepalette\src\main\java\com\github\florent37\glidepalette\GlidePalette.javaP2 P(B"startingBlock*þ
+startingBlockPB P(U‡
+„
+O O(
+%0"
+__annotate*2
+
+__unknown_file (
+java.lang.Override*2
+
+__unknown_file (
+
+	skipCachebooleanT
+R
+PK P(T
+	skipCacheboolean"__annotation*"
+
+__unknown_file (
+
+%0*
+1*M
+1Q Q(">
+R R(20
+.com.github.florent37.glidepalette.GlidePalette: 
+PC P(T
+	skipCachebooleanB20
+.com.github.florent37.glidepalette.GlidePaletteH
